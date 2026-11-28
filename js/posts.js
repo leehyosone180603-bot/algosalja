@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "joint-health-foods",
+    title: "관절에 좋은 음식과 피해야 할 음식 (오메가3·항염)",
+    summary:
+      "관절 건강에 좋은 음식(오메가3·칼슘·비타민D·비타민C·항산화 채소)과 피해야 할 음식(정제당·가공육·짠음식·튀김·술), 체중 관리의 중요성과 병원에 가야 하는 신호를 정리했습니다.",
+    category: "food",
+    date: "2026-11-28",
+    url: "/posts/joint-health-foods.html",
+    image: "/img/joint-health-foods-1.jpg",
+  },
+  {
     id: "hair-loss-foods",
     title: "탈모에 좋은 음식과 영양소 (단백질·철분·아연)",
     summary:
