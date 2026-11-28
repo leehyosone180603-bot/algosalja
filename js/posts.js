@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "hair-loss-foods",
+    title: "탈모에 좋은 음식과 영양소 (단백질·철분·아연)",
+    summary:
+      "탈모·모발 건강에 도움되는 음식(단백질·철분·아연·비오틴·오메가3·비타민D)과 음식의 한계, 주의할 음식(정제탄수·비타민A·셀레늄 과다), 병원에 가야 하는 신호를 정리했습니다.",
+    category: "food",
+    date: "2026-11-28",
+    url: "/posts/hair-loss-foods.html",
+    image: "/img/hair-loss-foods-1.jpg",
+  },
+  {
     id: "cracked-heels-care",
     title: "발뒤꿈치 갈라짐 원인과 관리법 (보습·각질)",
     summary:
