@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "cold-sore-herpes",
+    title: "입술 물집 원인과 관리법 (단순포진·재발)",
+    summary:
+      "입술 물집(단순포진)의 원인과 재발 유발 요인(피로·스트레스·햇빛), 집에서 할 수 있는 관리와 전염 주의, 눈 주위·잦은 재발 등 병원에 가야 하는 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-11-29",
+    url: "/posts/cold-sore-herpes.html",
+    image: "/img/cold-sore-herpes-1.jpg",
+  },
+  {
     id: "ear-fullness-causes",
     title: "귀 먹먹함 원인과 완화법 (이관장애·돌발성 난청 주의)",
     summary:
