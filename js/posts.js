@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "brain-memory-foods",
+    title: "기억력에 좋은 음식과 뇌 건강 식단 (오메가3·베리)",
+    summary:
+      "기억력·뇌 건강에 좋은 음식(오메가3 생선·블루베리·견과·달걀 콜린·녹색채소)과 피해야 할 음식, 수면·운동의 중요성, 치매 감별 등 병원에 가야 하는 신호를 정리했습니다.",
+    category: "food",
+    date: "2026-11-29",
+    url: "/posts/brain-memory-foods.html",
+    image: "/img/brain-memory-foods-1.jpg",
+  },
+  {
     id: "brittle-nails-causes",
     title: "손톱 깨짐·갈라짐 원인과 관리법 (건조·영양)",
     summary:
