@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "frequent-sneezing-causes",
+    title: "재채기 자주 나는 원인과 줄이는 법 (알레르기 비염)",
+    summary:
+      "재채기가 자주 나는 원인(알레르기 비염·집먼지진드기·온도차·자극물)과 알레르겐 관리·코세척·습도 등 줄이는 법, 감기와 구별, 병원에 가야 하는 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-11-29",
+    url: "/posts/frequent-sneezing-causes.html",
+    image: "/img/frequent-sneezing-causes-1.jpg",
+  },
+  {
     id: "empty-stomach-foods-avoid",
     title: "공복에 먹으면 안 좋은 음식과 괜찮은 음식 (속쓰림 주의)",
     summary:
