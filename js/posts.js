@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "ear-fullness-causes",
+    title: "귀 먹먹함 원인과 완화법 (이관장애·돌발성 난청 주의)",
+    summary:
+      "귀가 먹먹한 느낌의 원인(이관기능장애·귀지·중이염·돌발성 난청)과 침 삼키기 등 완화법, 갑작스런 난청·이명·어지럼 등 바로 병원에 가야 하는 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-11-29",
+    url: "/posts/ear-fullness-causes.html",
+    image: "/img/ear-fullness-causes-1.jpg",
+  },
+  {
     id: "prostate-health-foods",
     title: "전립선에 좋은 음식과 피해야 할 음식 (토마토·호박씨)",
     summary:
