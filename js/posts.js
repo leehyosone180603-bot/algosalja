@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "empty-stomach-foods-avoid",
+    title: "공복에 먹으면 안 좋은 음식과 괜찮은 음식 (속쓰림 주의)",
+    summary:
+      "공복에 먹으면 위를 자극할 수 있는 음식(커피·산성 과일·탄산·단 음식)과 비교적 괜찮은 음식, 근거의 한계, 위염·역류성 식도염이 있는 사람이 주의할 점을 정리했습니다.",
+    category: "food",
+    date: "2026-11-29",
+    url: "/posts/empty-stomach-foods-avoid.html",
+    image: "/img/empty-stomach-foods-avoid-1.jpg",
+  },
+  {
     id: "armpit-odor-causes",
     title: "겨드랑이 냄새 원인과 줄이는 법 (액취증·관리)",
     summary:
