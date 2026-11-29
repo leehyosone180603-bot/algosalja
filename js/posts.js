@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "throat-globus-causes",
+    title: "목 이물감 원인과 완화법 (역류·후비루·스트레스)",
+    summary:
+      "목에 뭔가 걸린 느낌(목 이물감)의 원인(역류성 후두염·후비루·인두신경증·스트레스)과 자극 음식 줄이기 등 관리법, 이비인후과에 가야 하는 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-11-29",
+    url: "/posts/throat-globus-causes.html",
+    image: "/img/throat-globus-causes-1.jpg",
+  },
+  {
     id: "brain-memory-foods",
     title: "기억력에 좋은 음식과 뇌 건강 식단 (오메가3·베리)",
     summary:
