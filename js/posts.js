@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "fatigue-recovery-foods",
+    title: "피로회복에 좋은 음식과 피해야 할 음식 (비타민B·복합탄수화물)",
+    summary:
+      "피로회복에 좋은 음식(비타민B·복합탄수화물·단백질·철분)과 피해야 할 음식(과한 카페인·과음·단 음식), 수면·운동의 중요성, 만성 피로 등 병원에 가야 하는 신호를 정리했습니다.",
+    category: "food",
+    date: "2026-11-29",
+    url: "/posts/fatigue-recovery-foods.html",
+    image: "/img/fatigue-recovery-foods-1.jpg",
+  },
+  {
     id: "cold-sore-herpes",
     title: "입술 물집 원인과 관리법 (단순포진·재발)",
     summary:
