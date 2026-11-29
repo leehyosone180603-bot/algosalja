@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "prostate-health-foods",
+    title: "전립선에 좋은 음식과 피해야 할 음식 (토마토·호박씨)",
+    summary:
+      "전립선 건강에 좋은 음식(토마토 리코펜·호박씨 아연·오메가3·녹차)과 피해야 할 음식·습관(술·카페인·야식·일부 감기약), 배뇨 증상 등 병원에 가야 하는 신호를 정리했습니다.",
+    category: "food",
+    date: "2026-11-29",
+    url: "/posts/prostate-health-foods.html",
+    image: "/img/prostate-health-foods-1.jpg",
+  },
+  {
     id: "throat-globus-causes",
     title: "목 이물감 원인과 완화법 (역류·후비루·스트레스)",
     summary:
