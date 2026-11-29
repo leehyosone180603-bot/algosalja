@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "armpit-odor-causes",
+    title: "겨드랑이 냄새 원인과 줄이는 법 (액취증·관리)",
+    summary:
+      "겨드랑이 냄새(암내)의 원인(아포크린샘·세균·땀·음식·액취증)과 위생·데오드란트·옷 등 줄이는 법, 자가 확인, 심한 액취증 등 병원에 가야 하는 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-11-29",
+    url: "/posts/armpit-odor-causes.html",
+    image: "/img/armpit-odor-causes-1.jpg",
+  },
+  {
     id: "fatigue-recovery-foods",
     title: "피로회복에 좋은 음식과 피해야 할 음식 (비타민B·복합탄수화물)",
     summary:
