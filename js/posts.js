@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "brittle-nails-causes",
+    title: "손톱 깨짐·갈라짐 원인과 관리법 (건조·영양)",
+    summary:
+      "손톱이 잘 깨지고 갈라지는 원인(건조·물세제·영양부족·매니큐어·갑상선/빈혈)과 장갑·보습·식단 등 관리법, 병원에 가야 하는 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-11-29",
+    url: "/posts/brittle-nails-causes.html",
+    image: "/img/brittle-nails-causes-1.jpg",
+  },
+  {
     id: "joint-health-foods",
     title: "관절에 좋은 음식과 피해야 할 음식 (오메가3·항염)",
     summary:
