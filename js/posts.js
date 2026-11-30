@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "indigestion-relief",
+    title: "소화불량 원인과 완화법 (기능성 소화불량·식습관)",
+    summary:
+      "소화불량(기능성 소화불량)의 원인(위 운동 저하·스트레스·식습관·헬리코박터)과 규칙적 소량 식사·자극 음식 줄이기 등 완화법, 체중감소·삼킴곤란·토혈 등 병원에 가야 할 경고 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-11-30",
+    url: "/posts/indigestion-relief.html",
+    image: "/img/indigestion-relief-1.jpg",
+  },
+  {
     id: "vitamin-e-foods",
     title: "비타민E 많은 음식 | 아몬드·씨앗·식물성 기름, 함량과 주의",
     summary:
