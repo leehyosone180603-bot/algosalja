@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "diarrhea-causes-care",
+    title: "설사 원인과 멈추는 법 (장염·식중독·수분 보충)",
+    summary:
+      "설사의 원인(바이러스 장염·식중독·과민성대장·약물)과 수분·전해질 보충·부드러운 음식 등 집에서 하는 관리, 지사제 주의점과 혈변·고열·탈수 등 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-11-30",
+    url: "/posts/diarrhea-causes-care.html",
+    image: "/img/diarrhea-causes-care-1.jpg",
+  },
+  {
     id: "indigestion-relief",
     title: "소화불량 원인과 완화법 (기능성 소화불량·식습관)",
     summary:
