@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "leg-swelling-edema",
+    title: "다리 붓기 원인과 빼는 법 (오래 앉기·염분·부종)",
+    summary:
+      "다리 붓기(하지부종)의 원인(오래 앉기·염분·정맥·심장/신장 질환)과 다리 올리기·저염·압박스타킹 등 빼는 법, 한쪽만 붓거나 숨찰 때 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-11-30",
+    url: "/posts/leg-swelling-edema.html",
+    image: "/img/leg-swelling-edema-1.jpg",
+  },
+  {
     id: "menstrual-cramps-relief",
     title: "생리통 원인과 완화법 (온찜질·진통제·산부인과)",
     summary:
