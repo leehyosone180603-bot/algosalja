@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "lower-back-pain",
+    title: "허리 통증 원인과 완화법 (자세·근육·디스크)",
+    summary:
+      "허리 통증의 원인(자세·근육 긴장·운동부족·디스크)과 집에서 할 수 있는 스트레칭·관리법, 다리 저림·대소변 장애 등 병원에 가야 할 경고 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-11-30",
+    url: "/posts/lower-back-pain.html",
+    image: "/img/lower-back-pain-1.jpg",
+  },
+  {
     id: "tmj-jaw-pain",
     title: "턱관절 통증·소리 원인과 관리법 (이갈이·스트레스)",
     summary:
