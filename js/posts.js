@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "sleep-foods",
+    title: "잠 잘 오는 음식 | 우유·바나나·키위, 수면에 좋은 식품",
+    summary:
+      "수면에 좋은 잠 잘 오는 음식(우유·바나나·체리·견과·키위)과 먹는 시점, 카페인·술·야식 등 피해야 할 음식, 음식의 한계와 규칙적인 수면 습관까지 정리했습니다.",
+    category: "food",
+    date: "2026-11-30",
+    url: "/posts/sleep-foods.html",
+    image: "/img/sleep-foods-1.jpg",
+  },
+  {
     id: "diarrhea-causes-care",
     title: "설사 원인과 멈추는 법 (장염·식중독·수분 보충)",
     summary:
