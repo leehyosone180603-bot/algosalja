@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "menstrual-cramps-relief",
+    title: "생리통 원인과 완화법 (온찜질·진통제·산부인과)",
+    summary:
+      "생리통의 원인(프로스타글란딘·일차성/이차성)과 온찜질·소염진통제 선제 복용 등 완화법, 자궁내막증 등 산부인과에 가야 할 경고 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-11-30",
+    url: "/posts/menstrual-cramps-relief.html",
+    image: "/img/menstrual-cramps-relief-1.jpg",
+  },
+  {
     id: "lower-back-pain",
     title: "허리 통증 원인과 완화법 (자세·근육·디스크)",
     summary:
