@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "hemorrhoids-care",
+    title: "치질 원인과 관리법 (치핵·변비·좌욕)",
+    summary:
+      "치질(치핵)의 원인·증상(힘주기·변비·임신·출혈·탈항)과 식이섬유·좌욕·배변습관 등 집에서 할 수 있는 관리법, 출혈 반복·3도 이상 등 병원·수술이 필요한 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-11-30",
+    url: "/posts/hemorrhoids-care.html",
+    image: "/img/hemorrhoids-care-1.jpg",
+  },
+  {
     id: "heart-palpitations-causes",
     title: "가슴 두근거림 원인과 완화법 (카페인·불안·부정맥)",
     summary:
