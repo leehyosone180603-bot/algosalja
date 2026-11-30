@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "heart-palpitations-causes",
+    title: "가슴 두근거림 원인과 완화법 (카페인·불안·부정맥)",
+    summary:
+      "가슴 두근거림(심계항진)의 원인(카페인·불안·부정맥·갑상선·빈혈)과 집에서 할 수 있는 관리법, 흉통·실신·호흡곤란 등 병원에 가야 할 경고 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-11-30",
+    url: "/posts/heart-palpitations-causes.html",
+    image: "/img/heart-palpitations-causes-1.jpg",
+  },
+  {
     id: "leg-swelling-edema",
     title: "다리 붓기 원인과 빼는 법 (오래 앉기·염분·부종)",
     summary:
