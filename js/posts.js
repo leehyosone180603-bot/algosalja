@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "tmj-jaw-pain",
+    title: "턱관절 통증·소리 원인과 관리법 (이갈이·스트레스)",
+    summary:
+      "턱에서 소리가 나고 아픈 턱관절 통증의 원인과 집에서 할 수 있는 관리법, 병원에 가야 할 신호를 정리했습니다. 이갈이·이악물기·스트레스 관리가 핵심입니다.",
+    category: "info",
+    date: "2026-11-30",
+    url: "/posts/tmj-jaw-pain.html",
+    image: "/img/tmj-jaw-pain-1.jpg",
+  },
+  {
     id: "frequent-sneezing-causes",
     title: "재채기 자주 나는 원인과 줄이는 법 (알레르기 비염)",
     summary:
