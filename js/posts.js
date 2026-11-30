@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "vitamin-e-foods",
+    title: "비타민E 많은 음식 | 아몬드·씨앗·식물성 기름, 함량과 주의",
+    summary:
+      "항산화 비타민E가 많은 음식(아몬드·해바라기씨·밀배아유·올리브유·시금치)과 함량, 지방과 함께 먹는 흡수법, 하루 섭취 기준, 고용량 보충제 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-11-30",
+    url: "/posts/vitamin-e-foods.html",
+    image: "/img/vitamin-e-foods-1.jpg",
+  },
+  {
     id: "hemorrhoids-care",
     title: "치질 원인과 관리법 (치핵·변비·좌욕)",
     summary:
