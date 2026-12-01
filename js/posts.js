@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "collagen-rich-foods",
+    title: "콜라겐 많은 음식과 제대로 챙기는 법 (비타민C·흡수)",
+    summary:
+      "콜라겐 많은 음식과 흡수의 진실, 단백질·비타민C를 함께 챙기는 법, 콜라겐을 지키는 생활 습관과 보충제 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-01",
+    url: "/posts/collagen-rich-foods.html",
+    image: "/img/collagen-rich-foods-1.jpg",
+  },
+  {
     id: "motion-sickness-remedies",
     title: "멀미 예방법과 멀미약 제대로 쓰는 법 (원인·생강·주의)",
     summary:
