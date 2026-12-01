@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "low-blood-pressure",
+    title: "저혈압 원인과 증상, 관리법 (기립성 저혈압·어지럼)",
+    summary:
+      "저혈압(90/60) 기준과 원인·증상(탈수·약물·심장·기립성 저혈압), 천천히 일어나기·수분·염분 주의 등 관리법, 실신·흉통 등 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-01",
+    url: "/posts/low-blood-pressure.html",
+    image: "/img/low-blood-pressure-1.jpg",
+  },
+  {
     id: "cystitis-care",
     title: "방광염 원인과 증상, 예방법 (빈뇨·배뇨통·재발)",
     summary:
