@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "motion-sickness-remedies",
+    title: "멀미 예방법과 멀미약 제대로 쓰는 법 (원인·생강·주의)",
+    summary:
+      "멀미가 생기는 원인부터 차에서 멀미를 줄이는 법, 먹는 약·붙이는 패치 복용 시점과 주의, 생강 등 보조법까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-01",
+    url: "/posts/motion-sickness-remedies.html",
+    image: "/img/motion-sickness-remedies-1.jpg",
+  },
+  {
     id: "hives-urticaria-causes",
     title: "두드러기 원인과 증상, 가라앉히는 법 (급성·만성·응급 신호)",
     summary:
