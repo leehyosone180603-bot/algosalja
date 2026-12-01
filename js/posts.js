@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "athletes-foot-tinea",
+    title: "무좀 원인과 치료, 재발 막는 법 (지간형·수포형·각화형)",
+    summary:
+      "무좀의 원인과 지간형·수포형·각화형 종류, 바르는 약·먹는 약 치료와 손발톱 무좀 차이, 재발을 막는 생활수칙까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-01",
+    url: "/posts/athletes-foot-tinea.html",
+    image: "/img/athletes-foot-tinea-1.jpg",
+  },
+  {
     id: "hyperhidrosis-sweating",
     title: "다한증 원인과 관리법 (손·발·겨드랑이 땀, 치료)",
     summary:
