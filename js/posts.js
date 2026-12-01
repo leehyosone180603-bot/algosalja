@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "cystitis-care",
+    title: "방광염 원인과 증상, 예방법 (빈뇨·배뇨통·재발)",
+    summary:
+      "방광염의 원인·증상(세균·빈뇨·요절박·배뇨통·혈뇨)과 수분 섭취·소변 참지 않기·올바른 위생 등 예방·관리법, 고열·옆구리 통증(신우신염)·재발 등 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-01",
+    url: "/posts/cystitis-care.html",
+    image: "/img/cystitis-care-1.jpg",
+  },
+  {
     id: "sleep-foods",
     title: "잠 잘 오는 음식 | 우유·바나나·키위, 수면에 좋은 식품",
     summary:
