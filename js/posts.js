@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "easy-bruising-causes",
+    title: "멍이 잘 드는 이유와 빨리 빼는 법 (냉·온찜질·병원 신호)",
+    summary:
+      "멍이 잘 드는 이유(나이·약물·영양·질환)와 냉찜질·온찜질로 빨리 빼는 법, 병원에 가야 하는 위험 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-01",
+    url: "/posts/easy-bruising-causes.html",
+    image: "/img/easy-bruising-causes-1.jpg",
+  },
+  {
     id: "collagen-rich-foods",
     title: "콜라겐 많은 음식과 제대로 챙기는 법 (비타민C·흡수)",
     summary:
