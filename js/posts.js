@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "angular-cheilitis",
+    title: "입꼬리 갈라짐(구각염) 원인과 관리법 (연고·비타민·병원)",
+    summary:
+      "입꼬리 갈라짐(구각염)의 원인과 보습·자극 줄이기, 원인별 연고 사용과 비타민 관리, 병원에 가야 하는 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-01",
+    url: "/posts/angular-cheilitis.html",
+    image: "/img/angular-cheilitis-1.jpg",
+  },
+  {
     id: "frequent-burping-causes",
     title: "트림이 자주 나오는 이유와 줄이는 법 (원인·병원 신호)",
     summary:
