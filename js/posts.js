@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "hyperhidrosis-sweating",
+    title: "다한증 원인과 관리법 (손·발·겨드랑이 땀, 치료)",
+    summary:
+      "다한증(손·발·겨드랑이 땀)의 원인과 집에서의 생활관리, 바르는 약·이온영동·보톡스·수술 치료, 병원에 가야 하는 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-01",
+    url: "/posts/hyperhidrosis-sweating.html",
+    image: "/img/hyperhidrosis-sweating-1.jpg",
+  },
+  {
     id: "easy-bruising-causes",
     title: "멍이 잘 드는 이유와 빨리 빼는 법 (냉·온찜질·병원 신호)",
     summary:
