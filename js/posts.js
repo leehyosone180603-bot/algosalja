@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "frequent-burping-causes",
+    title: "트림이 자주 나오는 이유와 줄이는 법 (원인·병원 신호)",
+    summary:
+      "트림이 자주 나오는 이유(공기 삼킴·음식·위장 질환)와 줄이는 생활습관, 병원에 가야 하는 위험 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-01",
+    url: "/posts/frequent-burping-causes.html",
+    image: "/img/frequent-burping-causes-1.jpg",
+  },
+  {
     id: "athletes-foot-tinea",
     title: "무좀 원인과 치료, 재발 막는 법 (지간형·수포형·각화형)",
     summary:
