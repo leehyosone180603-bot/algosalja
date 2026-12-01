@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "hives-urticaria-causes",
+    title: "두드러기 원인과 증상, 가라앉히는 법 (급성·만성·응급 신호)",
+    summary:
+      "두드러기 원인과 증상, 집에서 가라앉히는 관리법, 그리고 호흡곤란·입술 부종 등 응급실에 가야 하는 위험 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-01",
+    url: "/posts/hives-urticaria-causes.html",
+    image: "/img/hives-urticaria-causes-1.jpg",
+  },
+  {
     id: "low-blood-pressure",
     title: "저혈압 원인과 증상, 관리법 (기립성 저혈압·어지럼)",
     summary:
