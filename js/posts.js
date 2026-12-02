@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "pms-premenstrual-syndrome",
+    title: "월경전증후군(PMS) 증상과 완화법 (원인·PMDD 차이)",
+    summary:
+      "월경전증후군(PMS)의 원인과 감정·신체 증상, 집에서의 완화 생활습관, PMDD와의 차이와 병원에 가야 하는 경우까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-02",
+    url: "/posts/pms-premenstrual-syndrome.html",
+    image: "/img/pms-premenstrual-syndrome-1.jpg",
+  },
+  {
     id: "daily-water-intake",
     title: "하루 물 섭취량, 얼마가 적당할까 (체중 공식·주의점)",
     summary:
