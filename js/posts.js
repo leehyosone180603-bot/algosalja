@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "daily-water-intake",
+    title: "하루 물 섭취량, 얼마가 적당할까 (체중 공식·주의점)",
+    summary:
+      "하루 물 섭취량 권장량과 체중 공식, 운동·더위 등 상황별 조절, 너무 많이 마실 때의 위험과 질환 시 주의까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-02",
+    url: "/posts/daily-water-intake.html",
+    image: "/img/daily-water-intake-1.jpg",
+  },
+  {
     id: "teeth-grinding-bruxism",
     title: "이갈이 원인과 치료, 관리법 (마우스피스·보톡스·증상)",
     summary:
