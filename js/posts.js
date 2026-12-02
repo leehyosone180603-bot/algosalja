@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "hoarse-voice-causes",
+    title: "쉰 목소리 원인과 관리법, 언제 병원 가야 할까",
+    summary:
+      "쉰 목소리의 원인부터 집에서 하는 관리법, 2주 이상 지속·목소리가 안 나올 때 병원에 가야 하는 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-02",
+    url: "/posts/hoarse-voice-causes.html",
+    image: "/img/hoarse-voice-causes-1.jpg",
+  },
+  {
     id: "oatmeal-oats-benefits",
     title: "오트밀(귀리) 효능과 똑똑하게 먹는 법 (종류·혈당)",
     summary:
