@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "teeth-grinding-bruxism",
+    title: "이갈이 원인과 치료, 관리법 (마우스피스·보톡스·증상)",
+    summary:
+      "이갈이의 원인과 치아 마모·턱 통증 증상, 스트레스·수면 관리와 맞춤 마우스피스·보톡스 치료, 병원 진료가 필요한 경우까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-02",
+    url: "/posts/teeth-grinding-bruxism.html",
+    image: "/img/teeth-grinding-bruxism-1.jpg",
+  },
+  {
     id: "nail-biting-habit",
     title: "손톱 물어뜯는 습관, 원인과 고치는 법 (교조증·건강 영향)",
     summary:
