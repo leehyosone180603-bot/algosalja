@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "nail-biting-habit",
+    title: "손톱 물어뜯는 습관, 원인과 고치는 법 (교조증·건강 영향)",
+    summary:
+      "손톱 물어뜯는 습관의 원인(불안·교조증)과 감염·치아 손상 등 건강 영향, 끊는 방법과 전문가 상담이 필요한 경우까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-02",
+    url: "/posts/nail-biting-habit.html",
+    image: "/img/nail-biting-habit-1.jpg",
+  },
+  {
     id: "winter-seasonal-fruits",
     title: "겨울 제철 과일 종류와 효능 (귤·한라봉·딸기·사과)",
     summary:
