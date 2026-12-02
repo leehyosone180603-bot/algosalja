@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "earwax-removal",
+    title: "귀지 제거, 면봉으로 파도 될까 (올바른 관리법·병원)",
+    summary:
+      "귀지의 역할과 자연 배출, 면봉으로 귀 파면 안 되는 이유, 안전한 귀 관리법과 이비인후과에 가야 하는 경우까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-02",
+    url: "/posts/earwax-removal.html",
+    image: "/img/earwax-removal-1.jpg",
+  },
+  {
     id: "nuts-daily-amount",
     title: "견과류 하루 적정량과 똑똑하게 먹는 법 (효능·보관)",
     summary:
