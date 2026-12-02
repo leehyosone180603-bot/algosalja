@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "winter-seasonal-fruits",
+    title: "겨울 제철 과일 종류와 효능 (귤·한라봉·딸기·사과)",
+    summary:
+      "겨울 제철 과일(귤·한라봉·딸기·사과)의 영양과 효능, 비타민C를 잘 챙기는 법, 당뇨 등 섭취 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-02",
+    url: "/posts/winter-seasonal-fruits.html",
+    image: "/img/winter-seasonal-fruits-1.jpg",
+  },
+  {
     id: "angular-cheilitis",
     title: "입꼬리 갈라짐(구각염) 원인과 관리법 (연고·비타민·병원)",
     summary:
