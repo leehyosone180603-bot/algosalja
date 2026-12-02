@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "nuts-daily-amount",
+    title: "견과류 하루 적정량과 똑똑하게 먹는 법 (효능·보관)",
+    summary:
+      "견과류 하루 적정량(한 줌·아몬드 20~25알)과 견과류별 효능, 똑똑하게 먹는 법, 과다 섭취·보관·알레르기 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-02",
+    url: "/posts/nuts-daily-amount.html",
+    image: "/img/nuts-daily-amount-1.jpg",
+  },
+  {
     id: "pms-premenstrual-syndrome",
     title: "월경전증후군(PMS) 증상과 완화법 (원인·PMDD 차이)",
     summary:
