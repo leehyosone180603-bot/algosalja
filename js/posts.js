@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "oatmeal-oats-benefits",
+    title: "오트밀(귀리) 효능과 똑똑하게 먹는 법 (종류·혈당)",
+    summary:
+      "오트밀(귀리)의 효능(베타글루칸·콜레스테롤·혈당)과 스틸컷·롤드·인스턴트 종류 차이, 혈당을 생각한 먹는 법과 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-02",
+    url: "/posts/oatmeal-oats-benefits.html",
+    image: "/img/oatmeal-oats-benefits-1.jpg",
+  },
+  {
     id: "earwax-removal",
     title: "귀지 제거, 면봉으로 파도 될까 (올바른 관리법·병원)",
     summary:
