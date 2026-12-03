@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "knee-pain-causes",
+    title: "무릎 통증 원인과 관리법, 원인별 특징 총정리",
+    summary:
+      "무릎 통증의 원인별 특징(퇴행성 관절염·연골연화증·연골판 손상·슬개건염)과 체중·근력·찜질 관리, 병원에 가야 하는 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-03",
+    url: "/posts/knee-pain-causes.html",
+    image: "/img/knee-pain-causes-1.jpg",
+  },
+  {
     id: "carpal-tunnel-syndrome",
     title: "손목터널증후군 원인과 증상, 관리·치료법 총정리",
     summary:
