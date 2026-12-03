@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "dandruff-causes",
+    title: "비듬 원인과 관리법, 약용 샴푸 제대로 쓰는 법",
+    summary:
+      "비듬의 원인(말라세지아·피지·건조)과 지루성 두피염 차이, 약용 샴푸 성분·사용법, 병원에 가야 하는 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-03",
+    url: "/posts/dandruff-causes.html",
+    image: "/img/dandruff-causes-1.jpg",
+  },
+  {
     id: "vitamin-k-foods",
     title: "비타민K 많은 음식과 K1·K2 차이, 섭취 주의점",
     summary:
