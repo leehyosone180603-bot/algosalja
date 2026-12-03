@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "onion-benefits",
+    title: "양파 효능과 똑똑하게 먹는 법 (퀘르세틴·생양파 주의)",
+    summary:
+      "양파의 효능(퀘르세틴·알리신)과 혈관·콜레스테롤 관점의 근거, 생양파·익힌 양파·매운맛 줄이기·보관법과 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-03",
+    url: "/posts/onion-benefits.html",
+    image: "/img/onion-benefits-1.jpg",
+  },
+  {
     id: "male-menopause",
     title: "남성 갱년기 증상과 원인, 관리·치료법 총정리",
     summary:
