@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "sweet-potato-benefits",
+    title: "고구마 효능과 똑똑하게 먹는 법 (다이어트·혈당)",
+    summary:
+      "고구마의 효능(식이섬유·베타카로틴·칼륨)과 다이어트·혈당 관점, 찌기·껍질째 먹는 법, 가스·당뇨·신장 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-03",
+    url: "/posts/sweet-potato-benefits.html",
+    image: "/img/sweet-potato-benefits-1.jpg",
+  },
+  {
     id: "knee-pain-causes",
     title: "무릎 통증 원인과 관리법, 원인별 특징 총정리",
     summary:
