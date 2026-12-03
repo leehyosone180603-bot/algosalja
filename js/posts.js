@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "carpal-tunnel-syndrome",
+    title: "손목터널증후군 원인과 증상, 관리·치료법 총정리",
+    summary:
+      "손목터널증후군(수근관증후군)의 원인·증상(엄지·검지 저림, 야간 저림), 보조기·스트레칭 관리와 치료, 병원에 가야 하는 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-03",
+    url: "/posts/carpal-tunnel-syndrome.html",
+    image: "/img/carpal-tunnel-syndrome-1.jpg",
+  },
+  {
     id: "dandruff-causes",
     title: "비듬 원인과 관리법, 약용 샴푸 제대로 쓰는 법",
     summary:
