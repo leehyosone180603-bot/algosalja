@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "broccoli-benefits",
+    title: "브로콜리 효능과 영양 살려 먹는 법 (데치기·주의점)",
+    summary:
+      "브로콜리의 효능(비타민C·K·식이섬유·항산화)과 영양 살려 먹는 법(데치기·찌기·줄기), 가스·갑상선·와파린 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-03",
+    url: "/posts/broccoli-benefits.html",
+    image: "/img/broccoli-benefits-1.jpg",
+  },
+  {
     id: "hand-eczema",
     title: "주부습진 원인과 관리법, 손 습진 제대로 다스리는 법",
     summary:
