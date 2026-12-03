@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "vitamin-k-foods",
+    title: "비타민K 많은 음식과 K1·K2 차이, 섭취 주의점",
+    summary:
+      "비타민K가 많은 음식(녹색 잎채소·발효식품)과 K1·K2 차이, 혈액응고·뼈 건강 역할, 와파린 복용 시 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-03",
+    url: "/posts/vitamin-k-foods.html",
+    image: "/img/vitamin-k-foods-1.jpg",
+  },
+  {
     id: "thehyundai-christmas-village",
     title: "더현대 서울 크리스마스 빌리지 2026 방문 가이드와 웨이팅 꿀팁",
     summary:
