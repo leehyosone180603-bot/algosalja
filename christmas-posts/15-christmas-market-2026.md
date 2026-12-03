@@ -71,7 +71,7 @@ A. 대부분 무료입장이에요. 잠실 롯데타운의 패스트패스처럼
 
 - [09. 서울 크리스마스 데이트 코스 BEST 7](./09-seoul-christmas-date-course.md)
 - [11. 더현대 서울 크리스마스 빌리지 2026 방문 가이드](./11-thehyundai-christmas-village.md)
-- [12. 경기·서울 근교 크리스마스 명소 BEST 6](./12-seoul-suburb-christmas.md)
+- [12. 경기·서울 근교 크리스마스 명소 BEST 6](./12-gyeonggi-christmas-spots.md)
 
 ## 참고
 - 롯데타운 크리스마스 마켓 일정: [diarypoint.com](https://www.diarypoint.com/news/articleView.html?idxno=7365), [sano.co.kr](https://www.sano.co.kr/2026-롯데타운-크리스마스-마켓-예약-일정과-패스트패스-꿀팁-정리)

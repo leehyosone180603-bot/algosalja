@@ -23,8 +23,13 @@ const inlineMd = t => {
   let s = esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
   s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
   s = s.replace(/\[([^\]]+)\]\((\/[^\s)]+)\)/g, '<a href="$2">$1</a>');
+  s = s.replace(/\[([^\]]+)\]\((#[^\s)]+)\)/g, '<a href="$2">$1</a>');
   return s;
 };
+// GitHub 방식 앵커 id: 소문자화 → 문장부호 제거(문자·숫자·공백·하이픈만) → 공백 1:1 하이픈
+const anchorId = t => String(t == null ? "" : t)
+  .replace(/\*\*/g, "").replace(/<[^>]+>/g, "").trim().toLowerCase()
+  .replace(/[^\p{L}\p{N} \-]/gu, "").replace(/ /g, "-");
 function figureHtml(ph, idx) {
   const alt = esc(ph.alt || "");
   const cap = ph.caption ? `\n          <figcaption>${esc(ph.caption)}</figcaption>` : "";
@@ -68,8 +73,8 @@ function buildBody(blocks, photos) {
     while (pi < extra.length && hp >= 0) { if (!place[h2Positions[hp]]) place[h2Positions[hp]] = extra[pi++]; hp--; }
   }
   blocks.forEach((b, i) => {
-    if (b.t === "h2") { out.push(`        <h2>${inlineMd(b.text)}</h2>`); if (place[i]) out.push(figureHtml(place[i], 1)); }
-    else if (b.t === "h3") out.push(`        <h3>${inlineMd(b.text)}</h3>`);
+    if (b.t === "h2") { out.push(`        <h2 id="${anchorId(b.text)}">${inlineMd(b.text)}</h2>`); if (place[i]) out.push(figureHtml(place[i], 1)); }
+    else if (b.t === "h3") out.push(`        <h3 id="${anchorId(b.text)}">${inlineMd(b.text)}</h3>`);
     else if (b.t === "ul") out.push("        <ul>" + b.items.map(x => `<li>${inlineMd(x)}</li>`).join("") + "</ul>");
     else if (b.t === "ol") out.push("        <ol>" + b.items.map(x => `<li>${inlineMd(x)}</li>`).join("") + "</ol>");
     else if (b.t === "table") {

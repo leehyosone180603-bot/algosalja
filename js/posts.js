@@ -28,7 +28,7 @@ const CATEGORIES = {
   exercise: { slug: "exercise", name: "건강운동", ready: false },
   diet:     { slug: "diet",     name: "다이어트", ready: false },
   disease:  { slug: "disease",  name: "질환·병",  ready: false },
-  life:     { slug: "life",     name: "생활정보", ready: false },
+  life:     { slug: "life",     name: "생활정보", ready: true },
 };
 
 /* 상단 네비게이션에 노출할 순서 */
@@ -39,6 +39,306 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  * 새 글을 추가할 때 이 배열 맨 위에 객체를 추가하세요.
  */
 const POSTS = [
+  {
+    id: "thehyundai-christmas-village",
+    title: "더현대 서울 크리스마스 빌리지 2026 방문 가이드와 웨이팅 꿀팁",
+    summary:
+      "더현대 서울 크리스마스 빌리지 2026 운영 기간·테마·예약 방법을 정리했어요. 더현대Hi 앱 사전예약과 현장 대기, 덜 붐비는 시간 팁까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/thehyundai-christmas-village.html",
+    image: "",
+  },
+  {
+    id: "seoul-christmas-date-course",
+    title: "2026 서울 크리스마스 데이트 코스 가볼만한 곳 BEST 7",
+    summary:
+      "2026 서울 크리스마스 데이트 코스를 BEST 7로 정리했어요. 더현대·롯데타운·신세계 미디어파사드 등 명소별 기간·시간·교통과 낮/야경 추천 코스를 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/seoul-christmas-date-course.html",
+    image: "",
+  },
+  {
+    id: "seoul-christmas-cafe",
+    title: "서울 근교 크리스마스 분위기 카페 BEST 5",
+    summary:
+      "서울 근교 크리스마스 분위기 카페를 유형별로 고르는 법과 사진 잘 나오는 시간대까지 정리했어요. 트리·포토존 카페 찾는 팁과 방문 전 확인 포인트를 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/seoul-christmas-cafe.html",
+    image: "",
+  },
+  {
+    id: "no-oven-christmas-food",
+    title: "오븐 없이 만드는 크리스마스 홈파티 음식 10가지",
+    summary:
+      "오븐 없이 에어프라이어·프라이팬·전자레인지로 만드는 크리스마스 홈파티 음식 10가지를 재료·순서·시간과 함께 정리했어요. 플레이팅 팁까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/no-oven-christmas-food.html",
+    image: "",
+  },
+  {
+    id: "netflix-christmas-movies",
+    title: "넷플릭스 크리스마스 영화 추천 BEST 10 (2026)",
+    summary:
+      "넷플릭스 크리스마스 영화 추천 10편을 가족·로맨스·애니 장르별로 정리했어요. 스포일러 없는 소개와 정주행 순서, 시청 전 제공 여부 확인 팁까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/netflix-christmas-movies.html",
+    image: "",
+  },
+  {
+    id: "kindergarten-christmas-card",
+    title: "어린이집·유치원 크리스마스 카드 문구 예시",
+    summary:
+      "어린이집·유치원 크리스마스 카드 문구를 선생님·학부모·아이용으로 정리했어요. 바로 복사해 쓰는 예시와 카드 꾸미기 팁까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/kindergarten-christmas-card.html",
+    image: "",
+  },
+  {
+    id: "indoor-christmas-date",
+    title: "비 와도 OK! 크리스마스 실내 데이트 명소 BEST 7",
+    summary:
+      "비·추위 걱정 없는 크리스마스 실내 데이트 명소 7곳을 정리했어요. 아쿠아리움·전시·공방 등 날씨 상관없는 코스와 예약 팁까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/indoor-christmas-date.html",
+    image: "",
+  },
+  {
+    id: "gyeonggi-christmas-spots",
+    title: "경기·서울 근교 크리스마스 명소 BEST 6 (루덴시아·시몬스테라스 등)",
+    summary:
+      "경기·서울 근교 크리스마스 명소 6곳을 거리·입장료·추천 시간대와 함께 정리했어요. 루덴시아·시몬스테라스 등 당일치기 코스와 차 없이 가는 법까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/gyeonggi-christmas-spots.html",
+    image: "",
+  },
+  {
+    id: "english-christmas-card-messages",
+    title: "영어 크리스마스 카드 문구 + 한글 해석 모음",
+    summary:
+      "영어 크리스마스 카드 문구를 연인·가족·친구·비즈니스별로 한글 해석과 함께 정리했어요. 자주 틀리는 표현과 카드 맺음말까지 바로 복사해 쓰세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/english-christmas-card-messages.html",
+    image: "",
+  },
+  {
+    id: "daiso-christmas-decor",
+    title: "다이소 크리스마스 소품으로 집 꾸미기｜1만 원대 인테리어",
+    summary:
+      "다이소 크리스마스 소품으로 1만 원대 집 꾸미기를 공간별로 정리했어요. 현관·거실·창문·식탁 꾸미기 아이디어와 시즌 후 보관법까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/daiso-christmas-decor.html",
+    image: "",
+  },
+  {
+    id: "christmas-tree-decor",
+    title: "2026 크리스마스 트리 꾸미기 아이디어 & 컬러 테마 20선",
+    summary:
+      "2026 크리스마스 트리 꾸미기를 컬러 테마 20가지로 정리했어요. 공간별 트리 크기 고르는 법, 조명 감는 순서, 반려동물·아이 안전 팁까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-tree-decor.html",
+    image: "",
+  },
+  {
+    id: "christmas-tree-cake",
+    title: "크리스마스 트리 케이크 만들기 (롤케이크로 쉽게)",
+    summary:
+      "크리스마스 트리 케이크를 시판 롤케이크로 쉽게 만드는 법을 재료표·단계별로 정리했어요. 생크림 실패 줄이는 팁과 장식 아이디어, 보관법까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-tree-cake.html",
+    image: "",
+  },
+  {
+    id: "christmas-party-food-21",
+    title: "크리스마스 홈파티 음식 21가지 모음｜안주·메인·디저트까지",
+    summary:
+      "크리스마스 홈파티 음식 21가지를 핑거푸드·메인·디저트 카테고리별로 모았어요. 아이 있는 집 추천 조합과 한눈 표까지 참고해 메뉴를 쉽게 정하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-party-food-21.html",
+    image: "",
+  },
+  {
+    id: "christmas-movies-kids",
+    title: "아이랑 보기 좋은 크리스마스 영화 추천｜연령별 가족 영화 리스트",
+    summary:
+      "아이와 보기 좋은 크리스마스 영화를 미취학·초등 저학년·고학년 연령별로 정리했어요. 영화별 특징과 고르는 기준, 관람등급·OTT 확인 팁까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-movies-kids.html",
+    image: "",
+  },
+  {
+    id: "christmas-market-2026",
+    title: "크리스마스 마켓 가볼만한 곳 2026 (잠실·청계천·광화문)",
+    summary:
+      "2026 크리스마스 마켓 일정을 잠실 롯데타운·광화문·청계천 중심으로 정리했어요. 마켓별 특징과 먹거리·쇼핑 팁, 방문 전 준비물까지 한눈에 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-market-2026.html",
+    image: "",
+  },
+  {
+    id: "christmas-kids-craft",
+    title: "아이와 만드는 크리스마스 리스·미술 놀이 5가지",
+    summary:
+      "아이와 함께하는 크리스마스 리스·미술 놀이 5가지를 준비물·순서·소요 시간·안전 주의와 함께 정리했어요. 완성작 활용법까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-kids-craft.html",
+    image: "",
+  },
+  {
+    id: "christmas-kakao-messages",
+    title: "카톡으로 보내기 좋은 크리스마스 인사말 50가지",
+    summary:
+      "카톡으로 바로 복사해 쓰는 크리스마스 인사말 50가지를 단체방·개인·거래처·재치·짧은 문구로 정리했어요. 보내기 좋은 시간과 매너까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-kakao-messages.html",
+    image: "",
+  },
+  {
+    id: "christmas-homeparty-menu",
+    title: "크리스마스 홈파티 메뉴 BEST 9, 쉬운 연말 파티요리 레시피",
+    summary:
+      "크리스마스 홈파티 메뉴를 전채·메인·디저트 BEST 9로 정리했어요. 4인·6인 구성 공식과 하루 전/당일 준비 타임라인, 장보기 리스트까지 한 번에 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-homeparty-menu.html",
+    image: "",
+  },
+  {
+    id: "christmas-gift-under-30000",
+    title: "3만 원 이하 크리스마스 선물 추천 BEST 15 (남자·여자)",
+    summary:
+      "3만원 이하 크리스마스 선물을 남자·여자·공통템으로 15가지 정리했어요. 저렴해도 센스 있어 보이는 기준과 포장·메시지 팁까지 한 번에 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-gift-under-30000.html",
+    image: "",
+  },
+  {
+    id: "christmas-gift-top30",
+    title: "2026 크리스마스 선물 추천 TOP 30｜연령대별 인기 선물과 예산 총정리",
+    summary:
+      "2026 크리스마스 선물 추천을 연령대별·예산별로 정리했어요. 영유아부터 부모님까지 받는 사람에 맞는 선물과 1만~10만원대 예산 가이드를 한눈에 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-gift-top30.html",
+    image: "",
+  },
+  {
+    id: "christmas-gift-for-parents",
+    title: "부모님 크리스마스 선물 추천｜건강·실용템 위주 8가지",
+    summary:
+      "부모님 크리스마스 선물을 건강·실용·추억 중심 8가지로 정리했어요. 고르는 기준과 건강기능식품 선물 시 주의점, 경험 선물 아이디어까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-gift-for-parents.html",
+    image: "",
+  },
+  {
+    id: "christmas-gift-for-kids",
+    title: "아이들이 받고 싶어 하는 크리스마스 선물 BEST 10 (나이별 정리)",
+    summary:
+      "아이 크리스마스 선물을 3~5세·6~8세·9~12세 나이별로 정리했어요. 발달 포인트와 안전(KC 인증) 체크, 산타 선물 준비 팁까지 한눈에 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-gift-for-kids.html",
+    image: "",
+  },
+  {
+    id: "christmas-gift-for-couple",
+    title: "연인에게 주기 좋은 크리스마스 선물 BEST 20, 커플템부터 각인 액세서리까지",
+    summary:
+      "연인 크리스마스 선물을 연애 기간별로 정리했어요. 여자친구·남자친구 선물 BEST와 커플템·각인 액세서리, 주문 제작 마감 일정 주의까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-gift-for-couple.html",
+    image: "",
+  },
+  {
+    id: "christmas-gift-coworker",
+    title: "직장 동료·상사에게 부담 없는 크리스마스 선물 10가지",
+    summary:
+      "직장 동료·상사 크리스마스 선물을 부담 없는 10가지로 정리했어요. 금액선·피해야 할 선물 같은 매너와 팀 전체용 선물, 카드 문구 예시까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-gift-coworker.html",
+    image: "",
+  },
+  {
+    id: "christmas-gift-by-price",
+    title: "금액대별 크리스마스 선물 추천｜1만·3만·5만·10만 원대",
+    summary:
+      "금액대별 크리스마스 선물을 1만·3만·5만·10만 원대로 정리했어요. 교환선물·마니또부터 특별한 선물까지 예산에 맞는 아이템과 고르는 원칙을 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-gift-by-price.html",
+    image: "",
+  },
+  {
+    id: "christmas-gift-by-friend-type",
+    title: "친구 유형별 크리스마스·연말 선물 추천 총정리",
+    summary:
+      "친구 크리스마스·연말 선물을 유형별로 정리했어요. 집순이·운동파·커피러버·뷰티덕후·자취 친구 등 성향에 딱 맞는 선물을 매칭표와 함께 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-gift-by-friend-type.html",
+    image: "",
+  },
+  {
+    id: "christmas-facts-trivia",
+    title: "크리스마스에 대해 몰랐던 사실 10가지｜유래와 상식 총정리",
+    summary:
+      "크리스마스 유래와 산타·트리·양말 풍습의 기원, 나라별 크리스마스, 한국의 성탄절까지 흥미로운 사실 10가지로 정리했어요. 통설과 사실을 구분해 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-facts-trivia.html",
+    image: "",
+  },
+  {
+    id: "christmas-card-messages",
+    title: "크리스마스 카드 문구 모음집｜연인·가족·직장 동료별 총정리",
+    summary:
+      "크리스마스 카드 문구를 연인·가족·친구·직장 동료별로 바로 복사해 쓸 수 있게 정리했어요. 짧은 한 줄 문구와 카드 쓰는 기본 구조까지 한 번에 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-card-messages.html",
+    image: "",
+  },
+  {
+    id: "christmas-cake-2026",
+    title: "2026 호텔·브랜드 크리스마스 케이크 총정리｜가격·예약 일정",
+    summary:
+      "2026 크리스마스 케이크를 호텔·베이커리 브랜드·가성비로 나눠 가격과 예약 일정을 정리했어요. 신라·조선·파리바게뜨·뚜레쥬르 가격과 예약 오픈일을 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/christmas-cake-2026.html",
+    image: "",
+  },
+  {
+    id: "busan-christmas-spots",
+    title: "부산 크리스마스 가볼만한 곳｜빛축제·데이트 코스 총정리",
+    summary:
+      "부산 크리스마스 명소를 해운대 빛축제·광복로 트리축제 등 빛축제 일정과 함께 정리했어요. 1일 데이트 코스와 주차·교통 팁까지 확인하세요.",
+    category: "life",
+    date: "2026-12-03",
+    url: "/posts/busan-christmas-spots.html",
+    image: "",
+  },
   {
     id: "hoarse-voice-causes",
     title: "쉰 목소리 원인과 관리법, 언제 병원 가야 할까",
