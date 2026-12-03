@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "male-menopause",
+    title: "남성 갱년기 증상과 원인, 관리·치료법 총정리",
+    summary:
+      "남성 갱년기의 원인(테스토스테론 감소)과 증상(성욕 저하·피로·우울), 운동·수면·식단 관리와 호르몬 치료·검사까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-03",
+    url: "/posts/male-menopause.html",
+    image: "/img/male-menopause-1.jpg",
+  },
+  {
     id: "broccoli-benefits",
     title: "브로콜리 효능과 영양 살려 먹는 법 (데치기·주의점)",
     summary:
