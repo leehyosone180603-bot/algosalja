@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "tonsillitis",
+    title: "편도염 증상과 원인, 치료·관리법 (목감기와 구별)",
+    summary:
+      "편도염의 원인(세균·바이러스)과 증상, 목감기와의 구별, 수분·휴식 관리와 항생제, 병원에 가야 하는 신호·수술 기준까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-04",
+    url: "/posts/tonsillitis.html",
+    image: "/img/tonsillitis-1.jpg",
+  },
+  {
     id: "onion-benefits",
     title: "양파 효능과 똑똑하게 먹는 법 (퀘르세틴·생양파 주의)",
     summary:
