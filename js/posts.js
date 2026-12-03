@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "hand-eczema",
+    title: "주부습진 원인과 관리법, 손 습진 제대로 다스리는 법",
+    summary:
+      "주부습진(손 습진)의 원인(물·세제 자극)과 증상, 보습·스테로이드 연고·냉습포 관리, 고무장갑·면장갑 사용법과 예방 수칙까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-03",
+    url: "/posts/hand-eczema.html",
+    image: "/img/hand-eczema-1.jpg",
+  },
+  {
     id: "sweet-potato-benefits",
     title: "고구마 효능과 똑똑하게 먹는 법 (다이어트·혈당)",
     summary:
