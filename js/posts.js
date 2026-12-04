@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "constipation-causes",
+    title: "변비 원인과 완화법",
+    summary:
+      "변비 원인(수분·식이섬유·배변 습관)과 완화 방법, 변비약 주의점, 병원 가야 할 경고 신호까지 정리했어요.",
+    category: "info",
+    date: "2026-12-04",
+    url: "/posts/constipation-causes.html",
+    image: "/img/constipation-causes-1.jpg",
+  },
+  {
     id: "tomato-benefits",
     title: "토마토 효능과 똑똑하게 먹는 법",
     summary:
