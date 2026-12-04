@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "kabocha-benefits",
+    title: "단호박 효능과 똑똑하게 먹는 법",
+    summary:
+      "단호박 효능(베타카로틴·식이섬유·칼륨)과 손질·찌는 법, 껍질째 먹기, 당뇨·신장 주의점까지 한눈에 정리했어요.",
+    category: "food",
+    date: "2026-12-04",
+    url: "/posts/kabocha-benefits.html",
+    image: "/img/kabocha-benefits-1.jpg",
+  },
+  {
     id: "shingles",
     title: "대상포진 초기 증상과 원인, 치료 골든타임 72시간",
     summary:
