@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "garlic-benefits",
+    title: "마늘 효능과 똑똑하게 먹는 법",
+    summary:
+      "마늘 효능(알리신·혈압 관리 근거)과 생마늘·익힌 마늘 먹는 법, 위장 자극·약 상호작용 주의점까지 한눈에 정리했어요.",
+    category: "food",
+    date: "2026-12-04",
+    url: "/posts/garlic-benefits.html",
+    image: "/img/garlic-benefits-1.jpg",
+  },
+  {
     id: "radish-benefits",
     title: "무 효능과 똑똑하게 먹는 법",
     summary:
