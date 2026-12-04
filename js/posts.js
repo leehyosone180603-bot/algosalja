@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "tomato-benefits",
+    title: "토마토 효능과 똑똑하게 먹는 법",
+    summary:
+      "토마토 효능(리코펜 항산화)과 기름과 함께 익혀 먹는 법, 신장질환·보충제 주의점까지 한눈에 정리했어요.",
+    category: "food",
+    date: "2026-12-04",
+    url: "/posts/tomato-benefits.html",
+    image: "/img/tomato-benefits-1.jpg",
+  },
+  {
     id: "garlic-benefits",
     title: "마늘 효능과 똑똑하게 먹는 법",
     summary:
