@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "shingles",
+    title: "대상포진 초기 증상과 원인, 치료 골든타임 72시간",
+    summary:
+      "대상포진의 원인(수두 바이러스 재활성화)과 초기 증상, 발진 후 72시간 치료 골든타임, 포진 후 신경통 등 합병증과 예방·병원까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-04",
+    url: "/posts/shingles.html",
+    image: "/img/shingles-1.jpg",
+  },
+  {
     id: "apple-benefits",
     title: "사과 효능과 똑똑하게 먹는 법 (펙틴·껍질째)",
     summary:
