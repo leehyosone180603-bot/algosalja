@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "radish-benefits",
+    title: "무 효능과 똑똑하게 먹는 법",
+    summary:
+      "무 효능(디아스타제 소화 효소·비타민C·식이섬유)과 생채·무즙 먹는 법, 위장 자극 주의점까지 한눈에 정리했어요.",
+    category: "food",
+    date: "2026-12-04",
+    url: "/posts/radish-benefits.html",
+    image: "/img/radish-benefits-1.jpg",
+  },
+  {
     id: "ginger-benefits",
     title: "생강 효능과 똑똑하게 먹는 법",
     summary:
