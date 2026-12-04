@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "apple-benefits",
+    title: "사과 효능과 똑똑하게 먹는 법 (펙틴·껍질째)",
+    summary:
+      "사과의 효능(펙틴·폴리페놀)과 콜레스테롤·혈당·항산화 관점, 껍질째 먹는 법과 씨·당·보관 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-04",
+    url: "/posts/apple-benefits.html",
+    image: "/img/apple-benefits-1.jpg",
+  },
+  {
     id: "tonsillitis",
     title: "편도염 증상과 원인, 치료·관리법 (목감기와 구별)",
     summary:
