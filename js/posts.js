@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "banana-benefits",
+    title: "바나나 효능과 똑똑하게 먹는 법",
+    summary:
+      "바나나 효능(칼륨·식이섬유)과 익은 정도별 혈당 차이, 하루 적정량·신장·당뇨 주의점까지 한눈에 정리했어요.",
+    category: "food",
+    date: "2026-12-04",
+    url: "/posts/banana-benefits.html",
+    image: "/img/banana-benefits-1.jpg",
+  },
+  {
     id: "constipation-causes",
     title: "변비 원인과 완화법",
     summary:
