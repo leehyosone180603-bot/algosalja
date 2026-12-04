@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "ginger-benefits",
+    title: "생강 효능과 똑똑하게 먹는 법",
+    summary:
+      "생강 효능(진저롤·쇼가올)과 메스꺼움 완화 근거, 생강차 먹는 법, 위장 자극·항응고제 주의점까지 한눈에 정리했어요.",
+    category: "food",
+    date: "2026-12-04",
+    url: "/posts/ginger-benefits.html",
+    image: "/img/ginger-benefits-1.jpg",
+  },
+  {
     id: "kabocha-benefits",
     title: "단호박 효능과 똑똑하게 먹는 법",
     summary:
