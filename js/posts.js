@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "avocado-benefits",
+    title: "아보카도 효능과 똑똑하게 먹는 법",
+    summary:
+      "아보카도 효능(단일불포화지방·칼륨·식이섬유)과 고르기·후숙법, 하루 적정량·신장·항응고제 주의점까지 정리했어요.",
+    category: "food",
+    date: "2026-12-05",
+    url: "/posts/avocado-benefits.html",
+    image: "/img/avocado-benefits-1.jpg",
+  },
+  {
     id: "banana-benefits",
     title: "바나나 효능과 똑똑하게 먹는 법",
     summary:
