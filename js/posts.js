@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "green-tea-benefits",
+    title: "녹차 효능과 똑똑하게 마시는 법",
+    summary:
+      "녹차 효능(카테킨·EGCG 항산화)과 우리는 법, 하루 적정량·철분·카페인 주의점까지 한눈에 정리했어요.",
+    category: "food",
+    date: "2026-12-05",
+    url: "/posts/green-tea-benefits.html",
+    image: "/img/green-tea-benefits-1.jpg",
+  },
+  {
     id: "egg-benefits",
     title: "달걀 효능과 똑똑하게 먹는 법",
     summary:
