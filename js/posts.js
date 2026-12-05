@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "blueberry-benefits",
+    title: "블루베리 효능과 똑똑하게 먹는 법",
+    summary:
+      "블루베리 효능(안토시아닌·항산화·눈)과 생·냉동 차이, 하루 적정량, 당뇨·가당 주의까지 한눈에 정리했어요.",
+    category: "food",
+    date: "2026-12-05",
+    url: "/posts/blueberry-benefits.html",
+    image: "/img/blueberry-benefits-1.jpg",
+  },
+  {
     id: "cabbage-benefits",
     title: "양배추 효능과 똑똑하게 먹는 법",
     summary:
