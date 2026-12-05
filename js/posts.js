@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "egg-benefits",
+    title: "달걀 효능과 똑똑하게 먹는 법",
+    summary:
+      "달걀 효능(완전 단백질·콜린·루테인)과 콜레스테롤 논점, 하루 적정량·당뇨 주의점까지 한눈에 정리했어요.",
+    category: "food",
+    date: "2026-12-05",
+    url: "/posts/egg-benefits.html",
+    image: "/img/egg-benefits-1.jpg",
+  },
+  {
     id: "avocado-benefits",
     title: "아보카도 효능과 똑똑하게 먹는 법",
     summary:
