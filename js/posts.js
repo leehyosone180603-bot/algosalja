@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "acid-reflux-gerd",
+    title: "역류성 식도염 증상과 생활 관리법",
+    summary:
+      "역류성 식도염 증상(가슴 쓰림·목 이물감)과 원인, 피해야 할 음식·자는 자세, 병원 신호까지 정리했어요.",
+    category: "info",
+    date: "2026-12-05",
+    url: "/posts/acid-reflux-gerd.html",
+    image: "/img/acid-reflux-gerd-1.jpg",
+  },
+  {
     id: "blueberry-benefits",
     title: "블루베리 효능과 똑똑하게 먹는 법",
     summary:
