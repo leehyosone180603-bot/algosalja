@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "carrot-benefits",
+    title: "당근 효능과 똑똑하게 먹는 법",
+    summary:
+      "당근 효능(베타카로틴·비타민A·눈 건강)과 생·익힘 흡수율, 하루 적정량, 주의점까지 한눈에 정리했어요.",
+    category: "food",
+    date: "2026-12-05",
+    url: "/posts/carrot-benefits.html",
+    image: "/img/carrot-benefits-1.jpg",
+  },
+  {
     id: "mandarin-benefits",
     title: "귤 효능과 똑똑하게 먹는 법",
     summary:
