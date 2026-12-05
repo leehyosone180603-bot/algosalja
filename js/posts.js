@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "tofu-benefits",
+    title: "두부 효능과 똑똑하게 먹는 법",
+    summary:
+      "두부 효능(식물성 단백질·이소플라본·칼슘)과 종류·보관법, 신장·갑상선 주의점까지 한눈에 정리했어요.",
+    category: "food",
+    date: "2026-12-05",
+    url: "/posts/tofu-benefits.html",
+    image: "/img/tofu-benefits-1.jpg",
+  },
+  {
     id: "green-tea-benefits",
     title: "녹차 효능과 똑똑하게 마시는 법",
     summary:
