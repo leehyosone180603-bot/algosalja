@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "mandarin-benefits",
+    title: "귤 효능과 똑똑하게 먹는 법",
+    summary:
+      "귤 효능(비타민C·식이섬유·칼륨)과 하루 적정량, 흰 부분·보관법, 당뇨 주의점까지 한눈에 정리했어요.",
+    category: "food",
+    date: "2026-12-05",
+    url: "/posts/mandarin-benefits.html",
+    image: "/img/mandarin-benefits-1.jpg",
+  },
+  {
     id: "tofu-benefits",
     title: "두부 효능과 똑똑하게 먹는 법",
     summary:
