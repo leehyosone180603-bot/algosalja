@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "cabbage-benefits",
+    title: "양배추 효능과 똑똑하게 먹는 법",
+    summary:
+      "양배추 효능(비타민U·식이섬유·설포라판)과 생·익힘 조리법, 하루 적정량·보관, 갑상선·가스 주의까지 정리했어요.",
+    category: "food",
+    date: "2026-12-05",
+    url: "/posts/cabbage-benefits.html",
+    image: "/img/cabbage-benefits-1.jpg",
+  },
+  {
     id: "spinach-benefits",
     title: "시금치 효능과 똑똑하게 먹는 법",
     summary:
