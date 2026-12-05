@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "spinach-benefits",
+    title: "시금치 효능과 똑똑하게 먹는 법",
+    summary:
+      "시금치 효능(철분·엽산·루테인)과 수산·결석 걱정, 데치기·보관법, 주의점까지 한눈에 정리했어요.",
+    category: "food",
+    date: "2026-12-05",
+    url: "/posts/spinach-benefits.html",
+    image: "/img/spinach-benefits-1.jpg",
+  },
+  {
     id: "carrot-benefits",
     title: "당근 효능과 똑똑하게 먹는 법",
     summary:
