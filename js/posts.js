@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "beetroot-benefits",
+    title: "비트 효능과 똑똑하게 먹는 법",
+    summary:
+      "비트 효능(질산염·혈압·베탈레인)과 생즙·샐러드 먹는 법, 보관법, 신장결석·소변 붉어짐 주의까지 정리했어요.",
+    category: "food",
+    date: "2026-12-06",
+    url: "/posts/beetroot-benefits.html",
+    image: "/img/beetroot-benefits-1.jpg",
+  },
+  {
     id: "almond-benefits",
     title: "아몬드 효능과 똑똑하게 먹는 법",
     summary:
