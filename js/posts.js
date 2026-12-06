@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "pension-lottery-720-344",
+    title: "연금복권720+ 344회 당첨번호 (2026년 12월 3일 추첨)",
+    summary:
+      "연금복권720+ 344회 1등 당첨번호 2조 980317, 보너스 각 조 023986. 1등 2명 월 700만원 20년. 등수별 당첨 결과와 당첨금, 확인 방법 정리.",
+    category: "lottery",
+    date: "2026-12-06",
+    url: "/posts/pension-lottery-720-344.html",
+    image: "/img/pension-lottery-720-344-1.jpg",
+  },
+  {
     id: "lotto-645-1253",
     title: "로또 1253회 당첨번호 (2026년 12월 5일 추첨)",
     summary:
