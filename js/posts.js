@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "seaweed-benefits",
+    title: "미역 효능과 똑똑하게 먹는 법",
+    summary:
+      "미역 효능(요오드·알긴산·칼슘)과 요오드 과잉·갑상선 관계, 하루 적정량, 임산부 주의까지 정리했어요.",
+    category: "food",
+    date: "2026-12-06",
+    url: "/posts/seaweed-benefits.html",
+    image: "/img/seaweed-benefits-1.jpg",
+  },
+  {
     id: "black-bean-benefits",
     title: "검은콩 효능과 똑똑하게 먹는 법",
     summary:
