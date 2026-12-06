@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "walnut-benefits",
+    title: "호두 효능과 똑똑하게 먹는 법",
+    summary:
+      "호두 효능(오메가3 ALA·불포화지방)과 뇌 건강 근거, 하루 적정량·보관법, 열량·알레르기 주의까지 정리했어요.",
+    category: "food",
+    date: "2026-12-06",
+    url: "/posts/walnut-benefits.html",
+    image: "/img/walnut-benefits-1.jpg",
+  },
+  {
     id: "seaweed-benefits",
     title: "미역 효능과 똑똑하게 먹는 법",
     summary:
