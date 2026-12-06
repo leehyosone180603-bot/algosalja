@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "lotto-645-1253",
+    title: "로또 1253회 당첨번호 (2026년 12월 5일 추첨)",
+    summary:
+      "로또 1253회 당첨번호 6·12·16·20·32·41, 보너스 18. 1등 16명 각 16억 8143만원. 등수별 당첨자 수와 당첨금, 확인·수령 방법 정리.",
+    category: "lottery",
+    date: "2026-12-06",
+    url: "/posts/lotto-645-1253.html",
+    image: "/img/lotto-645-1253-1.jpg",
+  },
+  {
     id: "bell-pepper-benefits",
     title: "파프리카 효능과 똑똑하게 먹는 법",
     summary:
