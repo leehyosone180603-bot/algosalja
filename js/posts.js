@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "bell-pepper-benefits",
+    title: "파프리카 효능과 똑똑하게 먹는 법",
+    summary:
+      "파프리카 효능(비타민C·베타카로틴)과 색깔별 영양 차이, 먹는 법·보관, 피망과 차이까지 정리했어요.",
+    category: "food",
+    date: "2026-12-06",
+    url: "/posts/bell-pepper-benefits.html",
+    image: "/img/bell-pepper-benefits-1.jpg",
+  },
+  {
     id: "walnut-benefits",
     title: "호두 효능과 똑똑하게 먹는 법",
     summary:
