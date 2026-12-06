@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "mushroom-benefits",
+    title: "버섯 효능과 똑똑하게 먹는 법 (베타글루칸·비타민D)",
+    summary:
+      "버섯 효능(베타글루칸·식이섬유·비타민D)과 종류별 강점, 햇볕에 말려 비타민D 늘리는 법, 기름과 함께 먹는 법, 야생버섯·신장 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-06",
+    url: "/posts/mushroom-benefits.html",
+    image: "/img/mushroom-benefits-1.jpg",
+  },
+  {
     id: "sports-toto-soccer-72",
     title: "스포츠토토 축구토토 승무패 72회차 결과 (1등 1건)",
     summary:
