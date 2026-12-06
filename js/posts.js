@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "black-bean-benefits",
+    title: "검은콩 효능과 똑똑하게 먹는 법",
+    summary:
+      "검은콩 효능(안토시아닌·이소플라본·단백질)과 탈모·갱년기 근거, 콩물·보관법, 통풍·신장 주의까지 정리했어요.",
+    category: "food",
+    date: "2026-12-06",
+    url: "/posts/black-bean-benefits.html",
+    image: "/img/black-bean-benefits-1.jpg",
+  },
+  {
     id: "beetroot-benefits",
     title: "비트 효능과 똑똑하게 먹는 법",
     summary:
