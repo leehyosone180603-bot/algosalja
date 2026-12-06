@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "almond-benefits",
+    title: "아몬드 효능과 똑똑하게 먹는 법",
+    summary:
+      "아몬드 효능(비타민E·불포화지방·식이섬유)과 하루 적정량, 생·구운·보관법, 신장결석 주의까지 정리했어요.",
+    category: "food",
+    date: "2026-12-06",
+    url: "/posts/almond-benefits.html",
+    image: "/img/almond-benefits-1.jpg",
+  },
+  {
     id: "mackerel-benefits",
     title: "고등어 효능과 똑똑하게 먹는 법",
     summary:
