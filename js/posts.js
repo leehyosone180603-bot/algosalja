@@ -41,6 +41,26 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "mega-millions-2026-12-04",
+    title: "메가밀리언 당첨번호 (2026년 12월 4일 추첨)",
+    summary:
+      "미국 메가밀리언 2026년 12월 4일 당첨번호 10·17·23·33·49, 메가볼 13. 잭팟 약 7억 3,400만 달러, 1등 당첨자 없음. 다음 추첨 정보 정리.",
+    category: "lottery",
+    date: "2026-12-06",
+    url: "/posts/mega-millions-2026-12-04.html",
+    image: "/img/mega-millions-2026-12-04-1.jpg",
+  },
+  {
+    id: "powerball-2026-12-05",
+    title: "파워볼 당첨번호 (2026년 12월 5일 추첨)",
+    summary:
+      "미국 파워볼 2026년 12월 5일 당첨번호 3·8·36·38·44, 파워볼 7, 파워플레이 2배. 잭팟 약 9,500만 달러, 1등 당첨자 없음. 다음 추첨 정보 정리.",
+    category: "lottery",
+    date: "2026-12-06",
+    url: "/posts/powerball-2026-12-05.html",
+    image: "/img/powerball-2026-12-05-1.jpg",
+  },
+  {
     id: "pension-lottery-720-344",
     title: "연금복권720+ 344회 당첨번호 (2026년 12월 3일 추첨)",
     summary:
