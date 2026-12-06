@@ -40,6 +40,16 @@ const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
  */
 const POSTS = [
   {
+    id: "mackerel-benefits",
+    title: "고등어 효능과 똑똑하게 먹는 법",
+    summary:
+      "고등어 효능(오메가3·단백질·비타민D)과 구이·조림 요령, 보관법, 통풍·나트륨 주의까지 정리했어요.",
+    category: "food",
+    date: "2026-12-06",
+    url: "/posts/mackerel-benefits.html",
+    image: "/img/mackerel-benefits-1.jpg",
+  },
+  {
     id: "salmon-benefits",
     title: "연어 효능과 똑똑하게 먹는 법",
     summary:
