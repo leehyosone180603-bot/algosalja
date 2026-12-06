@@ -16,7 +16,7 @@ const BASE = "https://algosalja.com";
 const BRAND = "알고살자";
 const ADSENSE_CLIENT = "ca-pub-7143828779500885";
 
-const CAT_NAMES = { food: "건강음식", info: "건강정보", exercise: "건강운동", diet: "다이어트", disease: "질환·병", life: "생활정보" };
+const CAT_NAMES = { food: "건강음식", info: "건강정보", lottery: "복권", exercise: "건강운동", diet: "다이어트", disease: "질환·병", life: "생활정보" };
 
 const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const inlineMd = t => {

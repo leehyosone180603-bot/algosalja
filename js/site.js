@@ -65,6 +65,7 @@ function getParam(name) {
 const CAT_COLORS = {
   food: "#2f9e6f",
   info: "#2b6cb0",
+  lottery: "#d69e2e",
   exercise: "#dd6b20",
   diet: "#d53f8c",
   disease: "#805ad5",

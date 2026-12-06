@@ -25,6 +25,7 @@
 const CATEGORIES = {
   food:     { slug: "food",     name: "건강음식", ready: true  },
   info:     { slug: "info",     name: "건강정보", ready: true  },
+  lottery:  { slug: "lottery",  name: "복권",     ready: true  },
   exercise: { slug: "exercise", name: "건강운동", ready: false },
   diet:     { slug: "diet",     name: "다이어트", ready: false },
   disease:  { slug: "disease",  name: "질환·병",  ready: false },
@@ -32,7 +33,7 @@ const CATEGORIES = {
 };
 
 /* 상단 네비게이션에 노출할 순서 */
-const NAV_ORDER = ["food", "info", "exercise", "diet", "disease", "life"];
+const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "life"];
 
 /*
  * 실제 발행 글 목록 (최신 글이 위로).
