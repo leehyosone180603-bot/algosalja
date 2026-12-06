@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "sports-toto-soccer-72",
+    title: "스포츠토토 축구토토 승무패 72회차 결과 (1등 1건)",
+    summary:
+      "스포츠토토 축구토토 승무패 72회차 적중 결과. 1등 1건 4억 7,983만원, 14경기 원정 강세(홈1·무4·원정9). 등수별 적중 건수·적중금 정리.",
+    category: "lottery",
+    date: "2026-12-06",
+    url: "/posts/sports-toto-soccer-72.html",
+    image: "/img/sports-toto-soccer-72-1.jpg",
+  },
+  {
     id: "mega-millions-2026-12-04",
     title: "메가밀리언 당첨번호 (2026년 12월 4일 추첨)",
     summary:
