@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "restless-legs-syndrome",
+    title: "하지불안증후군 원인과 증상, 관리법 (밤 다리 불편)",
+    summary:
+      "밤에 다리가 근질거려 잠을 설치는 하지불안증후군의 원인(도파민·철분·유전)과 증상, 진단·철분 검사, 카페인 줄이기·마사지 등 생활 관리와 치료, 진료과까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-07",
+    url: "/posts/restless-legs-syndrome.html",
+    image: "/img/restless-legs-syndrome-1.jpg",
+  },
+  {
     id: "eye-floaters-causes",
     title: "비문증 원인과 증상, 위험 신호 (눈앞 날파리)",
     summary:
