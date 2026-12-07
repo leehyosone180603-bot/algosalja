@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "kimchi-benefits",
+    title: "김치 효능과 똑똑하게 먹는 법 (유산균·나트륨)",
+    summary:
+      "김치 효능(유산균·식이섬유)과 장 건강·체중·면역 연구, 나트륨 주의와 하루 적정량, 저염·백김치 등 똑똑하게 먹는 법까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-07",
+    url: "/posts/kimchi-benefits.html",
+    image: "/img/kimchi-benefits-1.jpg",
+  },
+  {
     id: "mushroom-benefits",
     title: "버섯 효능과 똑똑하게 먹는 법 (베타글루칸·비타민D)",
     summary:
