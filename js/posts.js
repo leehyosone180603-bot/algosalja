@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "frozen-shoulder",
+    title: "오십견 원인과 증상, 치료법 (유착성 관절낭염·스트레칭)",
+    summary:
+      "오십견(유착성 관절낭염)의 원인(당뇨 등)과 증상, 회전근개 질환과의 구별, 진행 단계와 경과, 집에서 하는 스트레칭·치료와 병원 가야 할 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-07",
+    url: "/posts/frozen-shoulder.html",
+    image: "/img/frozen-shoulder-1.jpg",
+  },
+  {
     id: "pomegranate-benefits",
     title: "석류 효능과 똑똑하게 먹는 법 (폴리페놀·주의점)",
     summary:
