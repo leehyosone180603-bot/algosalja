@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "jujube-benefits",
+    title: "대추 효능과 똑똑하게 먹는 법 (대추차·주의점)",
+    summary:
+      "대추의 효능(비타민C·식이섬유·칼륨·항산화)과 근거 수준, 꿀 없이 대추차 만드는 법, 말린 대추의 당·열량과 당뇨·수면 주의점, 하루 섭취량까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-07",
+    url: "/posts/jujube-benefits.html",
+    image: "/img/jujube-benefits-1.jpg",
+  },
+  {
     id: "frozen-shoulder",
     title: "오십견 원인과 증상, 치료법 (유착성 관절낭염·스트레칭)",
     summary:
