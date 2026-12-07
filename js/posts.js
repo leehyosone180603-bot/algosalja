@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "yogurt-benefits",
+    title: "요거트 효능과 고르는 법 (유산균·단백질·당 주의)",
+    summary:
+      "요거트 효능(유산균·단백질·칼슘)과 그릭요거트·일반 요거트 차이, 첨가당 확인 등 고르는 법, 무가당 플레인+생과일 먹는 법과 유당불내증 주의까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-07",
+    url: "/posts/yogurt-benefits.html",
+    image: "/img/yogurt-benefits-1.jpg",
+  },
+  {
     id: "restless-legs-syndrome",
     title: "하지불안증후군 원인과 증상, 관리법 (밤 다리 불편)",
     summary:
