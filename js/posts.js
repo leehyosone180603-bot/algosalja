@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "pomegranate-benefits",
+    title: "석류 효능과 똑똑하게 먹는 법 (폴리페놀·주의점)",
+    summary:
+      "석류의 효능(폴리페놀·항산화·갱년기 식물성 에스트로겐)과 영양, 주스보다 알맹이째 먹는 법과 까는 법, 호르몬 질환·혈압약·당뇨약·변비 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-07",
+    url: "/posts/pomegranate-benefits.html",
+    image: "/img/pomegranate-benefits-1.jpg",
+  },
+  {
     id: "honey-benefits",
     title: "꿀 효능과 똑똑하게 먹는 법 (설탕 대용·주의점)",
     summary:
