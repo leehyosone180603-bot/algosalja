@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "eye-floaters-causes",
+    title: "비문증 원인과 증상, 위험 신호 (눈앞 날파리)",
+    summary:
+      "눈앞에 날파리·점이 떠다니는 비문증의 원인(노화·근시·망막질환)과 증상, 광시증·시야 가림 등 바로 안과 가야 할 위험 신호, 진단·치료와 관리법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-07",
+    url: "/posts/eye-floaters-causes.html",
+    image: "/img/eye-floaters-causes-1.jpg",
+  },
+  {
     id: "kimchi-benefits",
     title: "김치 효능과 똑똑하게 먹는 법 (유산균·나트륨)",
     summary:
