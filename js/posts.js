@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "wisdom-tooth",
+    title: "사랑니 꼭 빼야 할까 | 발치 기준과 발치 후 관리법",
+    summary:
+      "사랑니를 꼭 빼야 하는지 발치 기준(매복·반복 염증·충치)과 발치 후 붓기·냉찜질·양치 등 관리, 드라이소켓 신호와 병원 가야 할 경우까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-07",
+    url: "/posts/wisdom-tooth.html",
+    image: "/img/wisdom-tooth-1.jpg",
+  },
+  {
     id: "jujube-benefits",
     title: "대추 효능과 똑똑하게 먹는 법 (대추차·주의점)",
     summary:
