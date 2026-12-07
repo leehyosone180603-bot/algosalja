@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "seasonal-depression-winter",
+    title: "계절성 우울증 원인과 증상, 극복법 (겨울 우울)",
+    summary:
+      "겨울에 유독 처지는 계절성 우울증의 원인(일조량·세로토닌·멜라토닌·비타민D)과 증상, 아침 햇빛·운동·수면 등 극복법, 광치료·병원 치료와 진료 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-07",
+    url: "/posts/seasonal-depression-winter.html",
+    image: "/img/seasonal-depression-winter-1.jpg",
+  },
+  {
     id: "yogurt-benefits",
     title: "요거트 효능과 고르는 법 (유산균·단백질·당 주의)",
     summary:
