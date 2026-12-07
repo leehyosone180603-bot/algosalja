@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "honey-benefits",
+    title: "꿀 효능과 똑똑하게 먹는 법 (설탕 대용·주의점)",
+    summary:
+      "꿀의 효능(항산화·항균·목 완화)과 설탕과의 차이(열량·혈당), 설탕 대용으로 똑똑하게 먹는 법, 만 1세 미만 영아 보툴리누스·당뇨 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-07",
+    url: "/posts/honey-benefits.html",
+    image: "/img/honey-benefits-1.jpg",
+  },
+  {
     id: "seasonal-depression-winter",
     title: "계절성 우울증 원인과 증상, 극복법 (겨울 우울)",
     summary:
