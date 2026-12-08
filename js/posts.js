@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "varicose-veins",
+    title: "하지정맥류 초기 증상과 원인, 치료법 (압박스타킹·예방)",
+    summary:
+      "하지정맥류의 초기 증상(다리 무거움·붓기·야간 경련)과 원인(판막 이상·유전·오래 서기), 정맥 초음파 진단, 압박스타킹·경화요법·정맥폐쇄술 치료와 생활습관 예방까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-08",
+    url: "/posts/varicose-veins.html",
+    image: "/img/varicose-veins-1.jpg",
+  },
+  {
     id: "quince-benefits",
     title: "모과 효능과 모과차·모과청 만드는 법 (씨 독성 주의)",
     summary:
