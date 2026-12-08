@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "powerball-2026-12-07",
+    title: "파워볼 당첨번호 (2026-12-07 추첨, 잭팟 약 $1.1억)",
+    summary:
+      "미국 파워볼 2026년 12월 7일(현지) 추첨 당첨번호(3·6·19·60·69, 파워볼 19, 파워플레이 3배)와 잭팟 약 1억 1천만 달러·이월 현황, 다음 추첨일을 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-08",
+    url: "/posts/powerball-2026-12-07.html",
+    image: "/img/powerball-2026-12-07-1.jpg",
+  },
+  {
     id: "fatty-liver",
     title: "지방간 원인과 증상, 개선법 (알코올성·비알코올성)",
     summary:
