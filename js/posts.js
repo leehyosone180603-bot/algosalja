@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "osteoporosis",
+    title: "골다공증 원인과 증상, 예방법 (골밀도 검사·칼슘·비타민D)",
+    summary:
+      "골다공증의 원인(폐경·노화)과 증상(무증상 '조용한 도둑'), 골밀도 검사(DXA·T점수) 진단 기준, 칼슘·비타민D·운동 예방과 치료·검사 시기까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-08",
+    url: "/posts/osteoporosis.html",
+    image: "/img/osteoporosis-1.jpg",
+  },
+  {
     id: "red-ginseng-benefits",
     title: "홍삼 효능과 먹을 때 주의점 (식약처 기능성·약물 상호작용)",
     summary:
