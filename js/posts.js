@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "maesil-benefits",
+    title: "매실 효능과 똑똑하게 먹는 법 (매실청·독성 주의)",
+    summary:
+      "매실의 효능(구연산 피로 회복·소화)과 근거, 생매실·씨앗의 아미그달린 독성 주의, 씨 제거·황매실·숙성 등 매실청 안전하게 담그고 먹는 법과 당뇨 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-08",
+    url: "/posts/maesil-benefits.html",
+    image: "/img/maesil-benefits-1.jpg",
+  },
+  {
     id: "powerball-2026-12-07",
     title: "파워볼 당첨번호 (2026-12-07 추첨, 잭팟 약 $1.1억)",
     summary:
