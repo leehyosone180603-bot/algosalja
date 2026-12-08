@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "lemon-benefits",
+    title: "레몬 효능과 똑똑하게 먹는 법 (레몬물·치아 주의)",
+    summary:
+      "레몬의 효능(비타민C·플라보노이드 항산화·구연산)과 근거 수준, 레몬물의 치아 에나멜 주의와 빨대·헹굼 등 올바른 방법, 공복·위 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-08",
+    url: "/posts/lemon-benefits.html",
+    image: "/img/lemon-benefits-1.jpg",
+  },
+  {
     id: "wisdom-tooth",
     title: "사랑니 꼭 빼야 할까 | 발치 기준과 발치 후 관리법",
     summary:
