@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "glaucoma",
+    title: "녹내장 초기 증상과 원인, 치료법 (시야·안압·정기검진)",
+    summary:
+      "녹내장의 초기 증상(주변 시야 좁아짐)과 원인(방수 배출 이상·고도근시·가족력), 정상안압녹내장, 안압·OCT·시야검사 진단, 안약·수술 치료와 정기검진까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-08",
+    url: "/posts/glaucoma.html",
+    image: "/img/glaucoma-1.jpg",
+  },
+  {
     id: "dried-persimmon-benefits",
     title: "곶감 효능과 먹을 때 주의점 (시상·변비·당 주의)",
     summary:
