@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "dried-persimmon-benefits",
+    title: "곶감 효능과 먹을 때 주의점 (시상·변비·당 주의)",
+    summary:
+      "곶감의 효능(탄닌·베타카로틴·식이섬유)과 근거, 겉면 하얀 가루(시상)의 정체, 변비·당·철분 흡수·위석 등 많이 먹을 때 주의점과 똑똑하게 먹는 법까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-08",
+    url: "/posts/dried-persimmon-benefits.html",
+    image: "/img/dried-persimmon-benefits-1.jpg",
+  },
+  {
     id: "osteoporosis",
     title: "골다공증 원인과 증상, 예방법 (골밀도 검사·칼슘·비타민D)",
     summary:
