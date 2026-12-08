@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "quince-benefits",
+    title: "모과 효능과 모과차·모과청 만드는 법 (씨 독성 주의)",
+    summary:
+      "모과의 효능(사포닌 기침·가래, 비타민C·폴리페놀 항산화)과 근거, 씨 아미그달린 독성 주의, 씨 제거·모과청·모과차 안전하게 만들고 먹는 법과 당·위장 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-08",
+    url: "/posts/quince-benefits.html",
+    image: "/img/quince-benefits-1.jpg",
+  },
+  {
     id: "panic-disorder",
     title: "공황장애 증상과 원인, 치료법 (공황발작·대처법)",
     summary:
