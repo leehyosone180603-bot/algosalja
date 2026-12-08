@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "red-ginseng-benefits",
+    title: "홍삼 효능과 먹을 때 주의점 (식약처 기능성·약물 상호작용)",
+    summary:
+      "홍삼의 식약처 인정 기능성(면역력·피로·혈행·기억력·항산화)과 진세노사이드, 건강기능식품 고르는 법, 고혈압·혈압약·항응고제·당뇨약 복용 시 주의점과 섭취량까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-08",
+    url: "/posts/red-ginseng-benefits.html",
+    image: "/img/red-ginseng-benefits-1.jpg",
+  },
+  {
     id: "varicose-veins",
     title: "하지정맥류 초기 증상과 원인, 치료법 (압박스타킹·예방)",
     summary:
