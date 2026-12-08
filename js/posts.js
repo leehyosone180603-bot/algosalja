@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "panic-disorder",
+    title: "공황장애 증상과 원인, 치료법 (공황발작·대처법)",
+    summary:
+      "공황장애의 증상(공황발작)과 원인, 광장공포증과의 관계, 심장질환 감별, 호흡 대처법과 약물·인지행동치료, 병원 가야 할 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-08",
+    url: "/posts/panic-disorder.html",
+    image: "/img/panic-disorder-1.jpg",
+  },
+  {
     id: "maesil-benefits",
     title: "매실 효능과 똑똑하게 먹는 법 (매실청·독성 주의)",
     summary:
