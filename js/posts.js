@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "fatty-liver",
+    title: "지방간 원인과 증상, 개선법 (알코올성·비알코올성)",
+    summary:
+      "지방간의 원인(알코올성·비알코올성 MASLD)과 증상, 혈액검사 진단, 간염·간경변 위험, 체중 감량·과당 줄이기·운동 등 생활습관 개선법까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-08",
+    url: "/posts/fatty-liver.html",
+    image: "/img/fatty-liver-1.jpg",
+  },
+  {
     id: "lemon-benefits",
     title: "레몬 효능과 똑똑하게 먹는 법 (레몬물·치아 주의)",
     summary:
