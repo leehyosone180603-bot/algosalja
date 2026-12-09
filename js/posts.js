@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "ibs",
+    title: "과민성대장증후군 증상과 원인, 관리법 (복통·설사·변비)",
+    summary:
+      "과민성대장증후군(IBS)의 증상(복통·설사·변비·가스)과 원인(스트레스·뇌장축), 로마 기준 진단, 저포드맵 식이·심리치료 등 관리법과 경고 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-09",
+    url: "/posts/ibs.html",
+    image: "/img/ibs-1.jpg",
+  },
+  {
     id: "dried-pollack-benefits",
     title: "황태 효능과 북어와의 차이 (단백질·메티오닌·해장)",
     summary:
