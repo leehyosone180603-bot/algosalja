@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "oyster-benefits",
+    title: "굴 효능과 안전하게 먹는 법 (아연·철분·노로바이러스 주의)",
+    summary:
+      "굴의 효능(아연·철분·타우린·비타민B12)과 근거, 겨울 제철, 생굴 노로바이러스·비브리오 주의와 85℃ 가열 등 안전하게 먹는 법까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-09",
+    url: "/posts/oyster-benefits.html",
+    image: "/img/oyster-benefits-1.jpg",
+  },
+  {
     id: "atopic-dermatitis",
     title: "아토피 증상과 원인, 관리법 (가려움·보습·겨울 악화)",
     summary:
