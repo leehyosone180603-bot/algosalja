@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "dried-pollack-benefits",
+    title: "황태 효능과 북어와의 차이 (단백질·메티오닌·해장)",
+    summary:
+      "황태의 효능(저지방 고단백·메티오닌)과 근거, 북어와의 차이(건조 방식), 해장·간 건강 주장의 한계, 먹는 법과 나트륨 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-09",
+    url: "/posts/dried-pollack-benefits.html",
+    image: "/img/dried-pollack-benefits-1.jpg",
+  },
+  {
     id: "gout",
     title: "통풍 증상과 원인, 치료 (요산·엄지발가락 통증·발작)",
     summary:
