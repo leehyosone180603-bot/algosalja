@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "gout",
+    title: "통풍 증상과 원인, 치료 (요산·엄지발가락 통증·발작)",
+    summary:
+      "통풍의 증상(엄지발가락 발작·밤 통증)과 원인(요산 결정 축적·음주·퓨린), 고요산혈증과의 차이, 진단과 급성 발작·요산저하제 치료, 생활 관리까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-09",
+    url: "/posts/gout.html",
+    image: "/img/gout-1.jpg",
+  },
+  {
     id: "oyster-benefits",
     title: "굴 효능과 안전하게 먹는 법 (아연·철분·노로바이러스 주의)",
     summary:
