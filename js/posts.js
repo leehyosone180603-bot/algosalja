@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "soy-milk-benefits",
+    title: "두유 효능과 똑똑하게 고르는 법 (우유 비교·이소플라본)",
+    summary:
+      "두유의 효능(식물성 단백질·이소플라본·콜레스테롤 0)과 우유와의 차이(칼슘·단백질 질), 유당불내증 대안, 무가당·칼슘 강화 고르는 법과 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-09",
+    url: "/posts/soy-milk-benefits.html",
+    image: "/img/soy-milk-benefits-1.jpg",
+  },
+  {
     id: "glaucoma",
     title: "녹내장 초기 증상과 원인, 치료법 (시야·안압·정기검진)",
     summary:
