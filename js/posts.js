@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "megamillions-2026-12-08",
+    title: "메가밀리언 당첨번호 (2026-12-08 추첨, 잭팟 7.81억 달러)",
+    summary:
+      "미국 메가밀리언 2026년 12월 8일 추첨 당첨번호(29·32·42·45·57, 메가볼 15)와 잭팟 약 7억 8,100만 달러 이월 현황, 다음 추첨일까지 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-09",
+    url: "/posts/megamillions-2026-12-08.html",
+    image: "/img/megamillions-2026-12-08-1.jpg",
+  },
+  {
     id: "gallstones",
     title: "담석 증상과 원인, 치료 (담낭결석·오른쪽 윗배 통증)",
     summary:
