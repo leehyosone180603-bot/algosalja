@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "cataract",
+    title: "백내장 초기 증상과 원인, 수술 시기 (인공수정체·노안)",
+    summary:
+      "백내장의 초기 증상(뿌연 시야·불빛 번짐)과 원인(노화·당뇨·자외선), 노안과의 차이, 수술 시기 기준과 인공수정체(단초점·다초점) 선택까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-09",
+    url: "/posts/cataract.html",
+    image: "/img/cataract-1.jpg",
+  },
+  {
     id: "lotus-root-benefits",
     title: "연근 효능과 손질·먹는 법 (비타민C·식이섬유·아린맛 제거)",
     summary:
