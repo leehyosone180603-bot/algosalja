@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "lotus-root-benefits",
+    title: "연근 효능과 손질·먹는 법 (비타민C·식이섬유·아린맛 제거)",
+    summary:
+      "연근의 효능(비타민C·식이섬유·철분·뮤신)과 근거, 식초물로 아린맛·갈변 잡는 손질법, 보관·조림 팁과 당뇨 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-09",
+    url: "/posts/lotus-root-benefits.html",
+    image: "/img/lotus-root-benefits-1.jpg",
+  },
+  {
     id: "megamillions-2026-12-08",
     title: "메가밀리언 당첨번호 (2026-12-08 추첨, 잭팟 7.81억 달러)",
     summary:
