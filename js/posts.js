@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "atopic-dermatitis",
+    title: "아토피 증상과 원인, 관리법 (가려움·보습·겨울 악화)",
+    summary:
+      "아토피 피부염의 증상(가려움·건조)과 원인(피부장벽·유전·환경), 겨울 악화 이유, 보습·목욕 등 생활 관리와 스테로이드 치료, 성인 아토피까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-09",
+    url: "/posts/atopic-dermatitis.html",
+    image: "/img/atopic-dermatitis-1.jpg",
+  },
+  {
     id: "burdock-root-benefits",
     title: "우엉 효능과 우엉차·손질법 (식이섬유·이눌린·주의점)",
     summary:
