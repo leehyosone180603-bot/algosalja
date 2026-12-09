@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "burdock-root-benefits",
+    title: "우엉 효능과 우엉차·손질법 (식이섬유·이눌린·주의점)",
+    summary:
+      "우엉의 효능(식이섬유 변비·이눌린 프리바이오틱스)과 근거, 혈당 주장의 한계, 우엉차 과다섭취 주의(신장·간·알레르기), 갈변 손질법까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-09",
+    url: "/posts/burdock-root-benefits.html",
+    image: "",
+  },
+  {
     id: "cataract",
     title: "백내장 초기 증상과 원인, 수술 시기 (인공수정체·노안)",
     summary:
