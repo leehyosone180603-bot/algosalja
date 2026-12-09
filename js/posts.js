@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "gallstones",
+    title: "담석 증상과 원인, 치료 (담낭결석·오른쪽 윗배 통증)",
+    summary:
+      "담석(담낭결석)의 증상(오른쪽 윗배·명치 통증)과 원인·위험인자(여성·비만·급격한 감량), 복부 초음파 진단, 담낭절제술 치료와 응급 신호·예방까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-09",
+    url: "/posts/gallstones.html",
+    image: "/img/gallstones-1.jpg",
+  },
+  {
     id: "soy-milk-benefits",
     title: "두유 효능과 똑똑하게 고르는 법 (우유 비교·이소플라본)",
     summary:
