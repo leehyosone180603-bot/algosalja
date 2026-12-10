@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "asthma",
+    title: "천식 증상과 원인, 치료 (기침·쌕쌕거림·흡입기)",
+    summary:
+      "천식의 증상(기침·쌕쌕거림·호흡곤란)과 원인·유발인자, 폐기능검사 진단, 흡입 스테로이드 치료와 겨울철 생활 관리법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-10",
+    url: "/posts/asthma.html",
+    image: "/img/asthma-1.jpg",
+  },
+  {
     id: "grapefruit-benefits",
     title: "자몽 효능과 약물 주의 (비타민C·다이어트·약 상호작용)",
     summary:
