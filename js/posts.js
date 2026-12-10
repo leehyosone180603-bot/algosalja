@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "peanut-benefits",
+    title: "땅콩 효능과 하루 적정량 (불포화지방·알레르기·보관)",
+    summary:
+      "땅콩의 효능(불포화지방·단백질·비타민E)과 콜레스테롤·혈관 건강, 하루 적정량과 칼로리, 알레르기·아플라톡신 등 보관 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-10",
+    url: "/posts/peanut-benefits.html",
+    image: "/img/peanut-benefits-1.jpg",
+  },
+  {
     id: "powerball-2026-12-09",
     title: "파워볼 당첨번호 (2026-12-09 추첨, 잭팟 $1.26억)",
     summary:
