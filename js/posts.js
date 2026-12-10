@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "kiwi-benefits",
+    title: "키위 효능과 그린·골드 차이 (비타민C·변비·소화)",
+    summary:
+      "키위의 효능(비타민C·식이섬유·액티니딘)과 변비·장 건강 효과, 그린키위와 골드키위 차이, 하루 섭취량·알레르기 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-10",
+    url: "/posts/kiwi-benefits.html",
+    image: "/img/kiwi-benefits-1.jpg",
+  },
+  {
     id: "ibs",
     title: "과민성대장증후군 증상과 원인, 관리법 (복통·설사·변비)",
     summary:
