@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "kidney-stones",
+    title: "요로결석 증상과 원인, 치료·예방 (옆구리 통증·물)",
+    summary:
+      "요로결석의 증상(옆구리 통증·혈뇨)과 원인(수분 부족·나트륨), 체외충격파 등 치료, 물·식이로 재발을 막는 예방법까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-10",
+    url: "/posts/kidney-stones.html",
+    image: "/img/kidney-stones-1.jpg",
+  },
+  {
     id: "peanut-benefits",
     title: "땅콩 효능과 하루 적정량 (불포화지방·알레르기·보관)",
     summary:
