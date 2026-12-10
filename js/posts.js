@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "bean-sprouts-benefits",
+    title: "콩나물 효능과 보관법 (숙취·비타민C·숙주 차이)",
+    summary:
+      "콩나물의 효능(저칼로리·비타민C·식이섬유)과 숙취 해소 진실(아스파라긴산), 콩나물과 숙주 차이, 손질·보관법과 안전하게 먹는 법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-10",
+    url: "/posts/bean-sprouts-benefits.html",
+    image: "/img/bean-sprouts-benefits-1.jpg",
+  },
+  {
     id: "hyperthyroidism",
     title: "갑상선기능항진증 증상과 원인, 치료 (체중감소·두근거림)",
     summary:
