@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "pear-benefits",
+    title: "배 효능과 하루 적정량 (기침·변비·당뇨·칼륨)",
+    summary:
+      "배의 효능(기침·가래·변비·혈압)과 수분·식이섬유·칼륨 등 성분, 당뇨·혈당과 하루 적정량, 배숙 등 잘 먹는 법과 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-10",
+    url: "/posts/pear-benefits.html",
+    image: "/img/pear-benefits-1.jpg",
+  },
+  {
     id: "kidney-stones",
     title: "요로결석 증상과 원인, 치료·예방 (옆구리 통증·물)",
     summary:
