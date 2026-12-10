@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "pension720-345",
+    title: "연금복권720+ 345회 당첨번호 (1등 4조 408182)",
+    summary:
+      "연금복권720+ 제345회(2026-12-10 추첨) 당첨번호 1등 4조 408182, 보너스 각조 682465와 등위별 지급 구조, 다음 346회 일정을 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-10",
+    url: "/posts/pension720-345.html",
+    image: "/img/pension720-345-1.jpg",
+  },
+  {
     id: "pear-benefits",
     title: "배 효능과 하루 적정량 (기침·변비·당뇨·칼륨)",
     summary:
