@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "grapefruit-benefits",
+    title: "자몽 효능과 약물 주의 (비타민C·다이어트·약 상호작용)",
+    summary:
+      "자몽의 효능(비타민C·항산화·포만감)과 고혈압약·스타틴 등 약물 상호작용 주의점, 잘 먹는 법과 주의사항을 정리했습니다.",
+    category: "food",
+    date: "2026-12-10",
+    url: "/posts/grapefruit-benefits.html",
+    image: "/img/grapefruit-benefits-1.jpg",
+  },
+  {
     id: "allergic-rhinitis",
     title: "알레르기 비염 증상과 원인, 치료 (재채기·콧물·감기 차이)",
     summary:
