@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "allergic-rhinitis",
+    title: "알레르기 비염 증상과 원인, 치료 (재채기·콧물·감기 차이)",
+    summary:
+      "알레르기 비염의 증상(재채기·콧물·코막힘)과 감기와의 차이, 원인(꽃가루·집먼지진드기), 회피·약물 치료와 생활 관리법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-10",
+    url: "/posts/allergic-rhinitis.html",
+    image: "/img/allergic-rhinitis-1.jpg",
+  },
+  {
     id: "bean-sprouts-benefits",
     title: "콩나물 효능과 보관법 (숙취·비타민C·숙주 차이)",
     summary:
