@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "powerball-2026-12-09",
+    title: "파워볼 당첨번호 (2026-12-09 추첨, 잭팟 $1.26억)",
+    summary:
+      "미국 파워볼 2026년 12월 9일(수) 추첨 당첨번호(11·19·46·47·60, 파워볼 5)와 잭팟 약 1억2600만 달러, 다음 추첨 일정을 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-10",
+    url: "/posts/powerball-2026-12-09.html",
+    image: "/img/powerball-2026-12-09-1.jpg",
+  },
+  {
     id: "sleep-apnea",
     title: "수면무호흡증 증상과 원인, 치료 (코골이·양압기)",
     summary:
