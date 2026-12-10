@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "hyperthyroidism",
+    title: "갑상선기능항진증 증상과 원인, 치료 (체중감소·두근거림)",
+    summary:
+      "갑상선기능항진증의 증상(체중감소·두근거림·손떨림)과 원인(그레이브스병), 혈액검사 진단, 약물·방사성요오드·수술 치료와 요오드 음식 관리를 정리했습니다.",
+    category: "info",
+    date: "2026-12-10",
+    url: "/posts/hyperthyroidism.html",
+    image: "/img/hyperthyroidism-1.jpg",
+  },
+  {
     id: "pension720-345",
     title: "연금복권720+ 345회 당첨번호 (1등 4조 408182)",
     summary:
