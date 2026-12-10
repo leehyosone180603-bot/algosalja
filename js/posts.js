@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "sleep-apnea",
+    title: "수면무호흡증 증상과 원인, 치료 (코골이·양압기)",
+    summary:
+      "수면무호흡증의 증상(코골이·주간 졸음)과 원인, 고혈압 등 합병증, 수면다원검사 진단과 양압기·체중 감량 등 치료법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-10",
+    url: "/posts/sleep-apnea.html",
+    image: "/img/sleep-apnea-1.jpg",
+  },
+  {
     id: "kiwi-benefits",
     title: "키위 효능과 그린·골드 차이 (비타민C·변비·소화)",
     summary:
