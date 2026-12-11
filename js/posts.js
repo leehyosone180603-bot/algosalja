@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "grape-benefits",
+    title: "포도 효능과 껍질·씨, 당뇨 주의점까지 정리",
+    summary:
+      "포도 효능과 항산화 성분, 껍질·씨 섭취법, 당뇨·혈당 주의, 적당량과 세척·보관 요령을 정리했습니다.",
+    category: "food",
+    date: "2026-12-11",
+    url: "/posts/grape-benefits.html",
+    image: "/img/grape-benefits-1.jpg",
+  },
+  {
     id: "overactive-bladder",
     title: "과민성 방광 증상과 원인, 치료 (빈뇨·절박뇨·야간뇨)",
     summary:
