@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "abalone-benefits",
+    title: "전복 효능과 내장 (타우린·단백식·알레르기·통풍 주의)",
+    summary:
+      "전복의 효능(저칼로리·고단백·타우린)과 전복 내장(게우) 섭취 시 주의, 산란기·알레르기·통풍 등 주의점과 손질·보관법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-11",
+    url: "/posts/abalone-benefits.html",
+    image: "/img/abalone-benefits-1.jpg",
+  },
+  {
     id: "rheumatoid-arthritis",
     title: "류마티스관절염 증상과 원인, 치료 (아침 강직·퇴행성 차이)",
     summary:
