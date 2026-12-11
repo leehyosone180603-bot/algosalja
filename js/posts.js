@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "overactive-bladder",
+    title: "과민성 방광 증상과 원인, 치료 (빈뇨·절박뇨·야간뇨)",
+    summary:
+      "과민성 방광의 증상(빈뇨·절박뇨·야간뇨)과 방광염과의 차이, 원인, 방광훈련·식습관·약물 등 진단·치료와 관리법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-11",
+    url: "/posts/overactive-bladder.html",
+    image: "/img/overactive-bladder-1.jpg",
+  },
+  {
     id: "sesame-benefits",
     title: "참깨 효능과 검은깨 차이 (세사민·비타민E·칼슘·보관)",
     summary:
