@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "seborrheic-dermatitis",
+    title: "지루성 피부염 증상과 원인, 치료 (두피·얼굴 각질·비듬)",
+    summary:
+      "지루성 피부염의 증상(두피 비듬·얼굴 홍반 각질)과 원인(말라세지아·피지), 건선·아토피와 구분, 약용 샴푸·바르는 약 치료와 생활 관리법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-11",
+    url: "/posts/seborrheic-dermatitis.html",
+    image: "/img/seborrheic-dermatitis-1.jpg",
+  },
+  {
     id: "abalone-benefits",
     title: "전복 효능과 내장 (타우린·단백식·알레르기·통풍 주의)",
     summary:
