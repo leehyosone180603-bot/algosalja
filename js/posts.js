@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "shrimp-benefits",
+    title: "새우 효능과 콜레스테롤 (단백질·타우린·알레르기·통풍)",
+    summary:
+      "새우의 효능(저칼로리·고단백·타우린·아스타잔틴)과 콜레스테롤 걱정에 대한 진실, 갑각류 알레르기·통풍 등 주의점과 보관법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-11",
+    url: "/posts/shrimp-benefits.html",
+    image: "/img/shrimp-benefits-1.jpg",
+  },
+  {
     id: "asthma",
     title: "천식 증상과 원인, 치료 (기침·쌕쌕거림·흡입기)",
     summary:
