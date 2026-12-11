@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "cold-hands-feet",
+    title: "수족냉증 원인과 레이노증후군 차이, 개선법 정리",
+    summary:
+      "수족냉증이 생기는 원인과 레이노증후군과의 차이, 몸을 따뜻하게 하는 생활 습관과 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-11",
+    url: "/posts/cold-hands-feet.html",
+    image: "/img/cold-hands-feet-1.jpg",
+  },
+  {
     id: "grape-benefits",
     title: "포도 효능과 껍질·씨, 당뇨 주의점까지 정리",
     summary:
