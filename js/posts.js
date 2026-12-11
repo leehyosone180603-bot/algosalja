@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "rheumatoid-arthritis",
+    title: "류마티스관절염 증상과 원인, 치료 (아침 강직·퇴행성 차이)",
+    summary:
+      "류마티스관절염의 증상(아침 강직·대칭 관절)과 원인(자가면역), 퇴행성 관절염과의 차이, 조기 진단·치료와 생활 관리·운동법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-11",
+    url: "/posts/rheumatoid-arthritis.html",
+    image: "/img/rheumatoid-arthritis-1.jpg",
+  },
+  {
     id: "shrimp-benefits",
     title: "새우 효능과 콜레스테롤 (단백질·타우린·알레르기·통풍)",
     summary:
