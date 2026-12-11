@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "yuzu-benefits",
+    title: "유자 효능과 유자차·유자청 당 주의점 정리",
+    summary:
+      "유자 효능과 비타민C·헤스페리딘 등 영양성분, 유자차·유자청의 당 주의, 먹는 법과 보관·주의사항을 정리했습니다.",
+    category: "food",
+    date: "2026-12-11",
+    url: "/posts/yuzu-benefits.html",
+    image: "/img/yuzu-benefits-1.jpg",
+  },
+  {
     id: "cold-hands-feet",
     title: "수족냉증 원인과 레이노증후군 차이, 개선법 정리",
     summary:
