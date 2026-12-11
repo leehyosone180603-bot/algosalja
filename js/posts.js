@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "dizziness-causes",
+    title: "어지럼증 원인과 종류, 응급 신호·대처법 정리",
+    summary:
+      "어지럼증의 원인과 종류(귀·뇌·전신), 이석증과 기립성 저혈압, 응급실에 가야 할 위험 신호와 생활 속 대처법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-11",
+    url: "/posts/dizziness-causes.html",
+    image: "/img/dizziness-causes-1.jpg",
+  },
+  {
     id: "yuzu-benefits",
     title: "유자 효능과 유자차·유자청 당 주의점 정리",
     summary:
