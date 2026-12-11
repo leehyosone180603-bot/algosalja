@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "sesame-benefits",
+    title: "참깨 효능과 검은깨 차이 (세사민·비타민E·칼슘·보관)",
+    summary:
+      "참깨의 효능(불포화지방·비타민E·칼슘·세사민 리그난)과 검은깨·흰깨 차이, 빻아 먹기·적정량 등 잘 먹는 법과 산패를 막는 보관법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-11",
+    url: "/posts/sesame-benefits.html",
+    image: "/img/sesame-benefits-1.jpg",
+  },
+  {
     id: "seborrheic-dermatitis",
     title: "지루성 피부염 증상과 원인, 치료 (두피·얼굴 각질·비듬)",
     summary:
