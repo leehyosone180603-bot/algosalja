@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "megamillions-2026-12-11",
+    title: "메가밀리언 당첨번호 (2026-12-11 추첨, 잭팟 $50M)",
+    summary:
+      "미국 메가밀리언 2026년 12월 11일 추첨 당첨번호(10·19·33·40·41, 메가볼 1)와 잭팟 약 5,000만 달러, 다음 추첨 정보를 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-12",
+    url: "/posts/megamillions-2026-12-11.html",
+    image: "/img/megamillions-2026-12-11-1.jpg",
+  },
+  {
     id: "anemia-symptoms",
     title: "빈혈 증상과 원인, 철분 먹는 법·주의점 정리",
     summary:
