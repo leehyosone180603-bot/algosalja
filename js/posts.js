@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "snoring-causes",
+    title: "코골이 원인과 줄이는 법, 수면무호흡 신호 정리",
+    summary:
+      "코골이의 원인과 수면무호흡증과의 관계, 옆으로 자기·체중 감량·금주 등 줄이는 생활습관과 병원 치료가 필요한 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-12",
+    url: "/posts/snoring-causes.html",
+    image: "/img/snoring-causes-1.jpg",
+  },
+  {
     id: "cockle-benefits",
     title: "꼬막 효능과 영양, 해감·삶는 법·주의점 정리",
     summary:
