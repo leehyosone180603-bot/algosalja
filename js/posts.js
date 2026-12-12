@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "cockle-benefits",
+    title: "꼬막 효능과 영양, 해감·삶는 법·주의점 정리",
+    summary:
+      "꼬막 효능과 단백질·철분·비타민B12 등 영양, 겨울 제철 해감·삶는 법과 식중독 주의 등 안전수칙을 정리했습니다.",
+    category: "food",
+    date: "2026-12-12",
+    url: "/posts/cockle-benefits.html",
+    image: "/img/cockle-benefits-1.jpg",
+  },
+  {
     id: "bronchitis-symptoms",
     title: "기관지염 증상과 원인, 치료·생활 관리 정리",
     summary:
