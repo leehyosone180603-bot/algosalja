@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "red-bean-benefits",
+    title: "팥 효능과 영양, 먹는 법·칼륨 주의점 정리",
+    summary:
+      "팥 효능과 식이섬유·칼륨 등 영양, 부기·장 건강, 팥죽 등 먹는 법과 신장 질환자의 칼륨 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-12",
+    url: "/posts/red-bean-benefits.html",
+    image: "/img/red-bean-benefits-1.jpg",
+  },
+  {
     id: "gastritis-symptoms",
     title: "위염 증상과 원인, 좋은 음식·주의점 정리",
     summary:
