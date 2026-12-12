@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "cervical-disc",
+    title: "목디스크 증상과 원인, 예방·치료 정리",
+    summary:
+      "목디스크(경추 추간판 탈출증)의 증상과 거북목 등 원인, 자세·스트레칭 예방법과 치료·수술이 필요한 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-12",
+    url: "/posts/cervical-disc.html",
+    image: "/img/cervical-disc-1.jpg",
+  },
+  {
     id: "maesaengi-benefits",
     title: "매생이 효능과 영양, 먹는 법·요오드 주의점 정리",
     summary:
