@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "bronchitis-symptoms",
+    title: "기관지염 증상과 원인, 치료·생활 관리 정리",
+    summary:
+      "기관지염의 급성·만성 구분과 증상·원인, 항생제·수분·가습 등 치료와 생활 관리, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-12",
+    url: "/posts/bronchitis-symptoms.html",
+    image: "/img/bronchitis-symptoms-1.jpg",
+  },
+  {
     id: "red-bean-benefits",
     title: "팥 효능과 영양, 먹는 법·칼륨 주의점 정리",
     summary:
