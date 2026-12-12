@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "gastritis-symptoms",
+    title: "위염 증상과 원인, 좋은 음식·주의점 정리",
+    summary:
+      "위염 증상(급성·만성)과 원인, 좋은 음식과 피할 음식, 생활습관 관리와 내시경이 필요한 경고 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-12",
+    url: "/posts/gastritis-symptoms.html",
+    image: "/img/gastritis-symptoms-1.jpg",
+  },
+  {
     id: "minari-benefits",
     title: "미나리 효능과 영양, 생식 기생충 주의점 정리",
     summary:
