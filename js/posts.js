@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "doraji-benefits",
+    title: "도라지 효능과 사포닌, 먹는 법·주의점 정리",
+    summary:
+      "도라지 효능과 사포닌 등 영양, 목·기관지 관련 설명, 나물·도라지청·도라지차로 먹는 법과 과다 섭취 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-12",
+    url: "/posts/doraji-benefits.html",
+    image: "/img/doraji-benefits-1.jpg",
+  },
+  {
     id: "dizziness-causes",
     title: "어지럼증 원인과 종류, 응급 신호·대처법 정리",
     summary:
