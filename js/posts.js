@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "maesaengi-benefits",
+    title: "매생이 효능과 영양, 먹는 법·요오드 주의점 정리",
+    summary:
+      "매생이 효능과 칼슘·철분·식이섬유 등 영양, 겨울 제철 매생이국 끓이는 법과 보관, 갑상선 요오드 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-12",
+    url: "/posts/maesaengi-benefits.html",
+    image: "/img/maesaengi-benefits-1.jpg",
+  },
+  {
     id: "snoring-causes",
     title: "코골이 원인과 줄이는 법, 수면무호흡 신호 정리",
     summary:
