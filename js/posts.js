@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "minari-benefits",
+    title: "미나리 효능과 영양, 생식 기생충 주의점 정리",
+    summary:
+      "미나리 효능과 비타민·식이섬유 등 영양, 해독 효과의 진실, 생식 시 간흡충 주의와 손질·보관법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-12",
+    url: "/posts/minari-benefits.html",
+    image: "/img/minari-benefits-1.jpg",
+  },
+  {
     id: "megamillions-2026-12-11",
     title: "메가밀리언 당첨번호 (2026-12-11 추첨, 잭팟 $50M)",
     summary:
