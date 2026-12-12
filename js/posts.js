@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "anemia-symptoms",
+    title: "빈혈 증상과 원인, 철분 먹는 법·주의점 정리",
+    summary:
+      "빈혈 증상과 원인·종류, 헴철·비타민C 등 철분 흡수를 돕는 식사법과 진단·철분제 복용 시 주의점을 정리했습니다.",
+    category: "info",
+    date: "2026-12-12",
+    url: "/posts/anemia-symptoms.html",
+    image: "/img/anemia-symptoms-1.jpg",
+  },
+  {
     id: "doraji-benefits",
     title: "도라지 효능과 사포닌, 먹는 법·주의점 정리",
     summary:
