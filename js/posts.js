@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "pine-nut-benefits",
+    title: "잣 효능과 영양, 먹는 법·주의점 정리",
+    summary:
+      "잣 효능과 불포화지방·미네랄 등 영양, 적정량과 먹는 법, 과식·산패·보관 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-13",
+    url: "/posts/pine-nut-benefits.html",
+    image: "/img/pine-nut-benefits-1.jpg",
+  },
+  {
     id: "frequent-gas-causes",
     title: "방귀 자주 나오는 이유와 줄이는 법 정리",
     summary:
