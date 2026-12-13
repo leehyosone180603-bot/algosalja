@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "white-tongue-coating-causes",
+    title: "혀 백태 원인과 없애는 법, 관리 총정리",
+    summary:
+      "혀 백태의 원인(구강 건조·구강 호흡·위생·칸디다)과 혀 클리너 등 없애는 법, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-13",
+    url: "/posts/white-tongue-coating-causes.html",
+    image: "/img/white-tongue-coating-causes-1.jpg",
+  },
+  {
     id: "siraegi-benefits",
     title: "시래기 효능과 영양, 삶는 법·주의점 정리",
     summary:
