@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "chestnut-benefits",
+    title: "밤 효능과 영양, 삶는 법·주의점 정리",
+    summary:
+      "밤 효능과 비타민C·식이섬유 등 영양, 소금물 불려 삶는 법과 군밤, 과식·혈당 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-13",
+    url: "/posts/chestnut-benefits.html",
+    image: "/img/chestnut-benefits-1.jpg",
+  },
+  {
     id: "white-tongue-coating-causes",
     title: "혀 백태 원인과 없애는 법, 관리 총정리",
     summary:
