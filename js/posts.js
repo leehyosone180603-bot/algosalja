@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "deodeok-benefits",
+    title: "더덕 효능과 사포닌, 손질·먹는 법·주의점 정리",
+    summary:
+      "더덕 효능과 사포닌·이눌린 등 영양, 쓴맛 빼는 손질법과 구이·무침, 과식·찬 성질 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-13",
+    url: "/posts/deodeok-benefits.html",
+    image: "",
+  },
+  {
     id: "cervical-disc",
     title: "목디스크 증상과 원인, 예방·치료 정리",
     summary:
