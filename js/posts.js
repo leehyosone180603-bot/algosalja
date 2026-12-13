@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "frequent-gas-causes",
+    title: "방귀 자주 나오는 이유와 줄이는 법 정리",
+    summary:
+      "방귀가 자주 나오는 이유(음식·공기 삼킴·습관)와 정상 횟수, 줄이는 생활 습관, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-13",
+    url: "/posts/frequent-gas-causes.html",
+    image: "/img/frequent-gas-causes-1.jpg",
+  },
+  {
     id: "yam-benefits",
     title: "마 효능과 영양, 먹는 법·주의점 정리",
     summary:
