@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "powerball-2026-12-12",
+    title: "파워볼 당첨번호 (2026-12-12 추첨, 잭팟 약 $2,000만)",
+    summary:
+      "미국 파워볼 2026년 12월 12일 추첨 당첨번호(19·33·51·54·55, 파워볼 25)와 잭팟 약 2,000만 달러, 다음 추첨 일정을 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-13",
+    url: "/posts/powerball-2026-12-12.html",
+    image: "/img/powerball-2026-12-12-1.jpg",
+  },
+  {
     id: "cold-sweat-causes",
     title: "식은땀 원인과 대처, 병원 가야 할 신호 정리",
     summary:
