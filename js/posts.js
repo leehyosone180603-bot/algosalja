@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "siraegi-benefits",
+    title: "시래기 효능과 영양, 삶는 법·주의점 정리",
+    summary:
+      "시래기 효능과 식이섬유·칼슘 등 영양, 불려 삶는 법과 손질, 염분·소화·보관 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-13",
+    url: "/posts/siraegi-benefits.html",
+    image: "/img/siraegi-benefits-1.jpg",
+  },
+  {
     id: "powerball-2026-12-12",
     title: "파워볼 당첨번호 (2026-12-12 추첨, 잭팟 약 $2,000만)",
     summary:
