@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "watery-eyes-causes",
+    title: "눈물 많이 나는 이유, 원인과 관리 총정리",
+    summary:
+      "눈물이 많이 나는 이유(안구건조증·알레르기·눈물길 막힘)와 온찜질·인공눈물 등 관리, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-13",
+    url: "/posts/watery-eyes-causes.html",
+    image: "/img/watery-eyes-causes-1.jpg",
+  },
+  {
     id: "chestnut-benefits",
     title: "밤 효능과 영양, 삶는 법·주의점 정리",
     summary:
