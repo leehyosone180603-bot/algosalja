@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "yam-benefits",
+    title: "마 효능과 영양, 먹는 법·주의점 정리",
+    summary:
+      "마 효능과 점액질·식이섬유 등 영양, 생즙과 익혀 먹는 법, 손질 시 장갑·체질 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-13",
+    url: "/posts/yam-benefits.html",
+    image: "/img/yam-benefits-1.jpg",
+  },
+  {
     id: "watery-eyes-causes",
     title: "눈물 많이 나는 이유, 원인과 관리 총정리",
     summary:
