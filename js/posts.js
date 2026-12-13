@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "dry-nose-causes",
+    title: "코 건조증 원인과 완화법, 병원 신호 정리",
+    summary:
+      "코 건조증(비강건조증)의 원인(건조한 공기·난방·약물)과 습도·보습·식염수 등 관리법, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-13",
+    url: "/posts/dry-nose-causes.html",
+    image: "/img/dry-nose-causes-1.jpg",
+  },
+  {
     id: "pine-nut-benefits",
     title: "잣 효능과 영양, 먹는 법·주의점 정리",
     summary:
