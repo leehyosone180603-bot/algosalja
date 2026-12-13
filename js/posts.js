@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "cold-sweat-causes",
+    title: "식은땀 원인과 대처, 병원 가야 할 신호 정리",
+    summary:
+      "식은땀의 원인(저혈당·갑상선·감염 등)과 다한증과의 차이, 병원에 가야 할 위험 신호와 생활 속 점검법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-13",
+    url: "/posts/cold-sweat-causes.html",
+    image: "/img/cold-sweat-causes-1.jpg",
+  },
+  {
     id: "deodeok-benefits",
     title: "더덕 효능과 사포닌, 손질·먹는 법·주의점 정리",
     summary:
