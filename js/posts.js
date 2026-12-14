@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "plantar-fasciitis-causes",
+    title: "족저근막염 원인과 증상, 완화 스트레칭 정리",
+    summary:
+      "족저근막염의 원인과 증상(아침 첫걸음 통증), 집에서 하는 스트레칭·얼음 마사지·신발 관리와 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-14",
+    url: "/posts/plantar-fasciitis-causes.html",
+    image: "/img/plantar-fasciitis-causes-1.jpg",
+  },
+  {
     id: "sports-toto-seungmupae-73",
     title: "축구토토 승무패 73회 적중결과 (1등 0건·이월 5.4억)",
     summary:
