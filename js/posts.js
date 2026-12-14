@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "perilla-oil-benefits",
+    title: "들기름 효능과 오메가3, 먹는 법·보관 정리",
+    summary:
+      "들기름 효능과 오메가3(알파-리놀렌산) 등 영양, 생으로 먹는 법과 냉장 보관, 산패·과식 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-14",
+    url: "/posts/perilla-oil-benefits.html",
+    image: "/img/perilla-oil-benefits-1.jpg",
+  },
+  {
     id: "bitter-taste-mouth-causes",
     title: "입 안 쓴맛 원인과 해결법, 병원 신호 정리",
     summary:
