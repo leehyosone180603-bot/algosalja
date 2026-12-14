@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "brown-rice-benefits",
+    title: "현미 효능과 백미 차이, 먹는 법·주의점 정리",
+    summary:
+      "현미 효능과 식이섬유·혈당 등 영양, 백미와의 차이, 불려 짓는 법과 소화·피트산·비소 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-14",
+    url: "/posts/brown-rice-benefits.html",
+    image: "/img/brown-rice-benefits-1.jpg",
+  },
+  {
     id: "dry-nose-causes",
     title: "코 건조증 원인과 완화법, 병원 신호 정리",
     summary:
