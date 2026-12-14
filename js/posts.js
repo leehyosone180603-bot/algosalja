@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "eye-discharge-causes",
+    title: "눈곱 많이 끼는 이유와 관리법, 병원 신호 정리",
+    summary:
+      "눈곱이 많이 끼는 이유(눈 건조·수면 자세·알레르기)와 색으로 보는 신호, 집에서 하는 관리와 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-14",
+    url: "/posts/eye-discharge-causes.html",
+    image: "/img/eye-discharge-causes-1.jpg",
+  },
+  {
     id: "perilla-oil-benefits",
     title: "들기름 효능과 오메가3, 먹는 법·보관 정리",
     summary:
