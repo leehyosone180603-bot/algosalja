@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "ginkgo-nut-benefits",
+    title: "은행 효능과 영양, 먹는 법·과다 섭취 주의 정리",
+    summary:
+      "은행 효능과 영양, 반드시 익혀 먹는 법과 하루 적정량, 과다 섭취 중독·손질 장갑 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-14",
+    url: "/posts/ginkgo-nut-benefits.html",
+    image: "/img/ginkgo-nut-benefits-1.jpg",
+  },
+  {
     id: "eye-discharge-causes",
     title: "눈곱 많이 끼는 이유와 관리법, 병원 신호 정리",
     summary:
