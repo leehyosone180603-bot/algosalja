@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "bitter-taste-mouth-causes",
+    title: "입 안 쓴맛 원인과 해결법, 병원 신호 정리",
+    summary:
+      "입에서 쓴맛이 나는 이유(구강 건조·위생·위식도 역류·약물)와 집에서 하는 관리, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-14",
+    url: "/posts/bitter-taste-mouth-causes.html",
+    image: "/img/bitter-taste-mouth-causes-1.jpg",
+  },
+  {
     id: "cheonggukjang-benefits",
     title: "청국장 효능과 영양, 먹는 법·주의점 정리",
     summary:
