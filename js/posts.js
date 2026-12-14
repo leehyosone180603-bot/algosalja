@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "cheonggukjang-benefits",
+    title: "청국장 효능과 영양, 먹는 법·주의점 정리",
+    summary:
+      "청국장 효능과 발효 콩·이소플라본 등 영양, 유산균이 아닌 고초균 발효, 먹는 법과 나트륨·통풍 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-14",
+    url: "/posts/cheonggukjang-benefits.html",
+    image: "/img/cheonggukjang-benefits-1.jpg",
+  },
+  {
     id: "plantar-fasciitis-causes",
     title: "족저근막염 원인과 증상, 완화 스트레칭 정리",
     summary:
