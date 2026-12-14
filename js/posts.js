@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "sports-toto-seungmupae-73",
+    title: "축구토토 승무패 73회 적중결과 (1등 0건·이월 5.4억)",
+    summary:
+      "축구토토 승무패 73회차 적중결과(1등 0건 이월 약 5억 3,658만 원, 2등 2건)와 등위별 적중금, 다음 74회차 정보를 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-14",
+    url: "/posts/sports-toto-seungmupae-73.html",
+    image: "/img/sports-toto-seungmupae-73-1.jpg",
+  },
+  {
     id: "brown-rice-benefits",
     title: "현미 효능과 백미 차이, 먹는 법·주의점 정리",
     summary:
