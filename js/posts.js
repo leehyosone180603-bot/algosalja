@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "ankle-sprain",
+    title: "발목 염좌, 삐었을 때 처치와 병원 가야 할 때",
+    summary:
+      "발목 염좌 응급처치(RICE), 병원에 가야 할 신호, 손상 등급별 회복 기간과 재활·재발 예방법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-16",
+    url: "/posts/ankle-sprain.html",
+    image: "/img/ankle-sprain-1.jpg",
+  },
+  {
     id: "eggplant-benefits",
     title: "가지 효능과 나스닌, 똑똑하게 먹는 법",
     summary:
