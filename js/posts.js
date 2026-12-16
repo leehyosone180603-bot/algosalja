@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "cucumber-benefits",
+    title: "오이 효능과 영양, 똑똑하게 먹는 법",
+    summary:
+      "오이 효능과 수분·칼륨·저열량 등 영양, 다이어트 활용과 맛있게 먹는 법, 좋은 오이 고르기·보관법, 주의할 점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-16",
+    url: "/posts/cucumber-benefits.html",
+    image: "/img/cucumber-benefits-1.jpg",
+  },
+  {
     id: "ankle-sprain",
     title: "발목 염좌, 삐었을 때 처치와 병원 가야 할 때",
     summary:
