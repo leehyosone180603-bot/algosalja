@@ -41,6 +41,26 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "megamillions-2026-12-15",
+    title: "메가밀리언 당첨번호 (2026-12-15 추첨, 잭팟 $6,000만)",
+    summary:
+      "2026년 12월 15일 미국 메가밀리언 당첨번호(10·22·24·58·60, 메가볼 6)와 잭팟 약 6,000만 달러, 이월 현황, 다음 추첨 일정을 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-16",
+    url: "/posts/megamillions-2026-12-15.html",
+    image: "/img/megamillions-2026-12-15-1.jpg",
+  },
+  {
+    id: "powerball-2026-12-14",
+    title: "파워볼 당첨번호 (2026-12-14 추첨, 잭팟 $2,900만)",
+    summary:
+      "2026년 12월 14일 미국 파워볼 당첨번호(1·2·49·55·56, 파워볼 11)와 잭팟 약 2,900만 달러, 이월 현황, 다음 추첨 일정을 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-16",
+    url: "/posts/powerball-2026-12-14.html",
+    image: "/img/powerball-2026-12-14-1.jpg",
+  },
+  {
     id: "foamy-urine-causes",
     title: "소변 거품 원인과 단백뇨 신호, 병원 가야 할 때",
     summary:
