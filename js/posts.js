@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "foamy-urine-causes",
+    title: "소변 거품 원인과 단백뇨 신호, 병원 가야 할 때",
+    summary:
+      "소변 거품이 정상인지, 거품이 생기는 이유(탈수·단백뇨)와 부종 등 병원에 가야 할 신호, 생활 관리법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-16",
+    url: "/posts/foamy-urine-causes.html",
+    image: "/img/foamy-urine-causes-1.jpg",
+  },
+  {
     id: "ginkgo-nut-benefits",
     title: "은행 효능과 영양, 먹는 법·과다 섭취 주의 정리",
     summary:
