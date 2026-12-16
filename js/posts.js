@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "eggplant-benefits",
+    title: "가지 효능과 나스닌, 똑똑하게 먹는 법",
+    summary:
+      "가지 효능과 나스닌·클로로겐산 등 항산화 성분, 저열량 특징, 기름 흡수를 줄이는 조리법과 고르기·보관법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-16",
+    url: "/posts/eggplant-benefits.html",
+    image: "/img/eggplant-benefits-1.jpg",
+  },
+  {
     id: "megamillions-2026-12-15",
     title: "메가밀리언 당첨번호 (2026-12-15 추첨, 잭팟 $6,000만)",
     summary:
