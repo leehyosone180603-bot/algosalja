@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "nocturia-night-urination",
+    title: "야간뇨 원인과 생활 관리, 병원 가야 할 때",
+    summary:
+      "밤에 소변 때문에 자주 깨는 야간뇨의 원인과 생활습관 관리법, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-17",
+    url: "/posts/nocturia-night-urination.html",
+    image: "/img/nocturia-night-urination-1.jpg",
+  },
+  {
     id: "cucumber-benefits",
     title: "오이 효능과 영양, 똑똑하게 먹는 법",
     summary:
