@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "potato-benefits",
+    title: "감자 효능과 영양, 싹 주의와 똑똑하게 먹는 법",
+    summary:
+      "감자 효능과 칼륨·비타민C 등 영양, 싹·녹색 부분 솔라닌 주의, 냉장 피하는 보관법과 똑똑하게 먹는 법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-17",
+    url: "/posts/potato-benefits.html",
+    image: "/img/potato-benefits-1.jpg",
+  },
+  {
     id: "nocturia-night-urination",
     title: "야간뇨 원인과 생활 관리, 병원 가야 할 때",
     summary:
