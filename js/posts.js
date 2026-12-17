@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "powerball-2026-12-16",
+    title: "파워볼 당첨번호 (2026-12-16 추첨, 잭팟 $4,300만)",
+    summary:
+      "2026년 12월 16일 미국 파워볼 당첨번호(1·12·15·28·67, 파워볼 16)와 잭팟 약 4,300만 달러, 다음 추첨 일정을 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-17",
+    url: "/posts/powerball-2026-12-16.html",
+    image: "/img/powerball-2026-12-16-1.jpg",
+  },
+  {
     id: "orthostatic-hypotension",
     title: "기립성 저혈압 증상과 원인, 생활 관리법",
     summary:
