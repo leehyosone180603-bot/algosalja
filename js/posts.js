@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "wrist-ganglion-cyst",
+    title: "손목 결절종(물혹) 원인과 증상, 치료 정리",
+    summary:
+      "손목에 생기는 양성 물혹 결절종의 원인과 증상, 경과 관찰·흡인·수술 등 치료와 재발, 민간요법 주의점을 정리했습니다.",
+    category: "info",
+    date: "2026-12-17",
+    url: "/posts/wrist-ganglion-cyst.html",
+    image: "/img/wrist-ganglion-cyst-1.jpg",
+  },
+  {
     id: "mussel-benefits",
     title: "홍합 효능과 영양, 패류독소 주의와 먹는 법",
     summary:
