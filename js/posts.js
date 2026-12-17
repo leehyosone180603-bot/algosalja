@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "mussel-benefits",
+    title: "홍합 효능과 영양, 패류독소 주의와 먹는 법",
+    summary:
+      "홍합 효능과 단백질·철분·비타민B12 등 영양, 봄~여름 패류독소 주의와 제철 먹는 법, 고르기·보관법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-17",
+    url: "/posts/mussel-benefits.html",
+    image: "/img/mussel-benefits-1.jpg",
+  },
+  {
     id: "morning-headache",
     title: "아침 두통 원인과 생활 관리, 병원 가야 할 때",
     summary:
