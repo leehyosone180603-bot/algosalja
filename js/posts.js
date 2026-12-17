@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "kelp-benefits",
+    title: "다시마 효능과 영양, 요오드 과다 주의와 먹는 법",
+    summary:
+      "다시마 효능과 알긴산·미네랄 등 영양, 갑상선에 영향을 주는 요오드 과다 주의, 고르기·보관법과 맛있게 먹는 법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-17",
+    url: "/posts/kelp-benefits.html",
+    image: "/img/kelp-benefits-1.jpg",
+  },
+  {
     id: "wrist-ganglion-cyst",
     title: "손목 결절종(물혹) 원인과 증상, 치료 정리",
     summary:
