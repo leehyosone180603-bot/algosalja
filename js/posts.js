@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "mung-bean-benefits",
+    title: "녹두 효능과 영양, 먹는 법과 주의할 점",
+    summary:
+      "녹두 효능과 단백질·아미노산 등 영양, 청포묵·빈대떡·숙주 등 먹는 법과 고르기·보관법, 저혈압·소화 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-17",
+    url: "/posts/mung-bean-benefits.html",
+    image: "/img/mung-bean-benefits-1.jpg",
+  },
+  {
     id: "burning-feet",
     title: "발바닥 화끈거림 원인과 생활 관리, 병원 가야 할 때",
     summary:
