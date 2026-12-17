@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "orthostatic-hypotension",
+    title: "기립성 저혈압 증상과 원인, 생활 관리법",
+    summary:
+      "일어설 때 어지러운 기립성 저혈압의 증상과 원인, 천천히 일어나기·수분·압박스타킹 등 생활습관 예방법과 병원에 가야 할 때를 정리했습니다.",
+    category: "info",
+    date: "2026-12-17",
+    url: "/posts/orthostatic-hypotension.html",
+    image: "/img/orthostatic-hypotension-1.jpg",
+  },
+  {
     id: "potato-benefits",
     title: "감자 효능과 영양, 싹 주의와 똑똑하게 먹는 법",
     summary:
