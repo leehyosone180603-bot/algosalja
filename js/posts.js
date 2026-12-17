@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "morning-headache",
+    title: "아침 두통 원인과 생활 관리, 병원 가야 할 때",
+    summary:
+      "자고 일어나면 머리가 아픈 아침 두통의 원인(수면무호흡·이갈이·카페인 금단 등)과 생활 관리법, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-17",
+    url: "/posts/morning-headache.html",
+    image: "/img/morning-headache-1.jpg",
+  },
+  {
     id: "buckwheat-benefits",
     title: "메밀 효능과 루틴, 영양 살려 먹는 법",
     summary:
