@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "burning-feet",
+    title: "발바닥 화끈거림 원인과 생활 관리, 병원 가야 할 때",
+    summary:
+      "밤에 발바닥이 화끈거리는 열감의 원인(말초신경병증·당뇨·갱년기·혈액순환·무좀)과 생활 관리법, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-17",
+    url: "/posts/burning-feet.html",
+    image: "/img/burning-feet-1.jpg",
+  },
+  {
     id: "kelp-benefits",
     title: "다시마 효능과 영양, 요오드 과다 주의와 먹는 법",
     summary:
