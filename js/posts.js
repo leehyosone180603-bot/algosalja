@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "subconjunctival-hemorrhage",
+    title: "결막하출혈 원인과 증상, 충혈과 차이·병원 가야 할 때",
+    summary:
+      "흰자에 피가 고이는 결막하출혈의 원인과 증상, 충혈과의 차이, 관리법과 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-17",
+    url: "/posts/subconjunctival-hemorrhage.html",
+    image: "/img/subconjunctival-hemorrhage-1.jpg",
+  },
+  {
     id: "mung-bean-benefits",
     title: "녹두 효능과 영양, 먹는 법과 주의할 점",
     summary:
