@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "buckwheat-benefits",
+    title: "메밀 효능과 루틴, 영양 살려 먹는 법",
+    summary:
+      "메밀 효능의 핵심인 루틴과 단백질·식이섬유 등 영양, 메밀차·국수·밥으로 영양을 살려 먹는 법, 알레르기·소화 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-17",
+    url: "/posts/buckwheat-benefits.html",
+    image: "/img/buckwheat-benefits-1.jpg",
+  },
+  {
     id: "powerball-2026-12-16",
     title: "파워볼 당첨번호 (2026-12-16 추첨, 잭팟 $4,300만)",
     summary:
