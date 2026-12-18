@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "jerusalem-artichoke-benefits",
+    title: "돼지감자 효능과 이눌린, 먹는 법·주의할 점 정리",
+    summary:
+      "돼지감자 효능의 핵심 이눌린과 혈당·장 건강, 차·생·반찬 등 먹는 법과 보관법, 소화 장애 등 주의점을 균형 있게 정리했습니다.",
+    category: "food",
+    date: "2026-12-18",
+    url: "/posts/jerusalem-artichoke-benefits.html",
+    image: "/img/jerusalem-artichoke-benefits-1.jpg",
+  },
+  {
     id: "subconjunctival-hemorrhage",
     title: "결막하출혈 원인과 증상, 충혈과 차이·병원 가야 할 때",
     summary:
