@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "ear-fullness",
+    title: "귀 먹먹함 원인과 이관, 집에서 하는 방법·병원 가야 할 때",
+    summary:
+      "귀가 먹먹한 원인(이관 기능 장애·비염·기압)과 집에서 해볼 수 있는 방법, 청력 저하 등 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-18",
+    url: "/posts/ear-fullness.html",
+    image: "",
+  },
+  {
     id: "jerusalem-artichoke-benefits",
     title: "돼지감자 효능과 이눌린, 먹는 법·주의할 점 정리",
     summary:
