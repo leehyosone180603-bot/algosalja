@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "heel-pain",
+    title: "발뒤꿈치 통증 원인과 족저근막염, 스트레칭·병원 가야 할 때",
+    summary:
+      "아침 첫걸음이 아픈 발뒤꿈치 통증의 원인(족저근막염)과 전형적 증상, 스트레칭·신발 관리법, 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-18",
+    url: "/posts/heel-pain.html",
+    image: "/img/heel-pain-1.jpg",
+  },
+  {
     id: "balloon-flower-root-benefits",
     title: "도라지 효능과 사포닌, 먹는 법·주의할 점 정리",
     summary:
