@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "taro-benefits",
+    title: "토란 효능과 영양, 아린 맛 빼는 손질·먹는 법 정리",
+    summary:
+      "토란 효능과 식이섬유·칼륨·갈락탄 등 영양, 아린 맛 빼는 손질법과 국·조림 먹는 법, 생식 금지·결석 주의 등을 정리했습니다.",
+    category: "food",
+    date: "2026-12-18",
+    url: "/posts/taro-benefits.html",
+    image: "/img/taro-benefits-1.jpg",
+  },
+  {
     id: "dry-eye-syndrome",
     title: "안구건조증 원인과 겨울 관리법, 병원 가야 할 때",
     summary:
