@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "mandarin-orange-benefits",
+    title: "귤 효능과 비타민C 영양, 똑똑하게 먹는 법·주의할 점",
+    summary:
+      "귤 효능과 비타민C·헤스페리딘·펙틴 등 영양, 흰 부분·껍질 활용과 먹는 법, 당분·과식 등 주의점을 균형 있게 정리했습니다.",
+    category: "food",
+    date: "2026-12-18",
+    url: "/posts/mandarin-orange-benefits.html",
+    image: "/img/mandarin-orange-benefits-1.jpg",
+  },
+  {
     id: "heel-pain",
     title: "발뒤꿈치 통증 원인과 족저근막염, 스트레칭·병원 가야 할 때",
     summary:
