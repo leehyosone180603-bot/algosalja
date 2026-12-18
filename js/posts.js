@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "dry-eye-syndrome",
+    title: "안구건조증 원인과 겨울 관리법, 병원 가야 할 때",
+    summary:
+      "눈이 뻑뻑한 안구건조증의 원인과 겨울에 심해지는 이유, 습도·눈 휴식·인공눈물 등 관리법과 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-18",
+    url: "/posts/dry-eye-syndrome.html",
+    image: "/img/dry-eye-syndrome-1.jpg",
+  },
+  {
     id: "mandarin-orange-benefits",
     title: "귤 효능과 비타민C 영양, 똑똑하게 먹는 법·주의할 점",
     summary:
