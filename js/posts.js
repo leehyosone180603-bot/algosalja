@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "hand-tremor",
+    title: "손떨림 원인과 본태성 진전·파킨슨 구분, 병원 가야 할 때",
+    summary:
+      "손떨림(수전증)의 원인과 본태성 진전·파킨슨병 구분법, 카페인·피로 등 생활 관리와 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-18",
+    url: "/posts/hand-tremor.html",
+    image: "/img/hand-tremor-1.jpg",
+  },
+  {
     id: "taro-benefits",
     title: "토란 효능과 영양, 아린 맛 빼는 손질·먹는 법 정리",
     summary:
