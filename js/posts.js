@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "canker-sore",
+    title: "구내염 원인과 빨리 낫는 법, 예방·병원 가야 할 때",
+    summary:
+      "구내염(입병)의 원인과 아프타성 구내염 특징, 빨리 낫는 법과 하지 말아야 할 것, 예방 습관과 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-18",
+    url: "/posts/canker-sore.html",
+    image: "/img/canker-sore-1.jpg",
+  },
+  {
     id: "bean-sprout-benefits",
     title: "콩나물 효능과 해장 진실, 영양 살리는 손질·먹는 법",
     summary:
