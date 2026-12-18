@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "bean-sprout-benefits",
+    title: "콩나물 효능과 해장 진실, 영양 살리는 손질·먹는 법",
+    summary:
+      "콩나물 효능과 비타민C·아스파라긴산 등 영양, 해장 효과의 진실과 뿌리 손질·영양 살리는 조리법, 고르기·보관법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-18",
+    url: "/posts/bean-sprout-benefits.html",
+    image: "/img/bean-sprout-benefits-1.jpg",
+  },
+  {
     id: "hand-tremor",
     title: "손떨림 원인과 본태성 진전·파킨슨 구분, 병원 가야 할 때",
     summary:
