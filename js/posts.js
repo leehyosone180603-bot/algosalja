@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "balloon-flower-root-benefits",
+    title: "도라지 효능과 사포닌, 먹는 법·주의할 점 정리",
+    summary:
+      "도라지 효능의 핵심 사포닌과 목·호흡기 관리, 나물·차·청 등 먹는 법과 쓴맛 빼는 손질법, 농축액 과다 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-18",
+    url: "/posts/balloon-flower-root-benefits.html",
+    image: "/img/balloon-flower-root-benefits-1.jpg",
+  },
+  {
     id: "ear-fullness",
     title: "귀 먹먹함 원인과 이관, 집에서 하는 방법·병원 가야 할 때",
     summary:
