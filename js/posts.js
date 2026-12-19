@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "lotto-645-1255",
+    title: "로또 1255회 당첨번호 (2026-12-19 추첨)",
+    summary:
+      "로또 6/45 제1255회(2026년 12월 19일) 당첨번호 4·14·16·23·31·45, 보너스 27과 등수별 당첨 현황, 다음 1256회 일정을 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-19",
+    url: "/posts/lotto-645-1255.html",
+    image: "/img/lotto-645-1255-1.jpg",
+  },
+  {
     id: "sweet-pumpkin-benefits",
     title: "단호박 효능과 혈당·다이어트, 손질·먹는 법",
     summary:
