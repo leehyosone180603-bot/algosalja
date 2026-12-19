@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "oatmeal-benefits",
+    title: "귀리(오트밀) 효능과 종류별 차이, 먹는 법·주의점",
+    summary:
+      "귀리(오트밀) 효능과 베타글루칸의 콜레스테롤·혈당 관리, 단백질 등 영양, 스틸컷·롤드·인스턴트 종류 차이와 먹는 법·주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-19",
+    url: "/posts/oatmeal-benefits.html",
+    image: "/img/oatmeal-benefits-1.jpg",
+  },
+  {
     id: "night-leg-cramps",
     title: "종아리 쥐(야간 다리 경련) 원인과 대처·예방, 병원 신호",
     summary:
