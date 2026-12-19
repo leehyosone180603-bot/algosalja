@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "night-leg-cramps",
+    title: "종아리 쥐(야간 다리 경련) 원인과 대처·예방, 병원 신호",
+    summary:
+      "자다가 종아리에 쥐가 나는 야간 다리 경련의 원인(피로·수분·전해질·약물)과 났을 때 대처법, 자기 전 스트레칭 등 예방과 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-19",
+    url: "/posts/night-leg-cramps.html",
+    image: "/img/night-leg-cramps-1.jpg",
+  },
+  {
     id: "lotto-645-1255",
     title: "로또 1255회 당첨번호 (2026-12-19 추첨)",
     summary:
