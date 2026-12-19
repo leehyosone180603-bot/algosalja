@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "sweet-pumpkin-benefits",
+    title: "단호박 효능과 혈당·다이어트, 손질·먹는 법",
+    summary:
+      "단호박 효능과 베타카로틴·칼륨·식이섬유 등 영양, 혈당·다이어트 관점과 안전한 손질·찌는 법, 고르기·보관법과 당뇨 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-19",
+    url: "/posts/sweet-pumpkin-benefits.html",
+    image: "/img/sweet-pumpkin-benefits-1.jpg",
+  },
+  {
     id: "korean-radish-benefits",
     title: "무 효능과 영양, 부위별 먹는 법·손질 주의 정리",
     summary:
