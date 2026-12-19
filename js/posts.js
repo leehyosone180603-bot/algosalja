@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "shiitake-benefits",
+    title: "표고버섯 효능과 비타민D 늘리는 법, 손질·보관",
+    summary:
+      "표고버섯 효능과 식이섬유·칼륨·비타민D 전구체·렌티난 등 영양, 햇볕 건조로 비타민D 늘리는 법과 생·건 차이, 손질·보관법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-19",
+    url: "/posts/shiitake-benefits.html",
+    image: "/img/shiitake-benefits-1.jpg",
+  },
+  {
     id: "oatmeal-benefits",
     title: "귀리(오트밀) 효능과 종류별 차이, 먹는 법·주의점",
     summary:
