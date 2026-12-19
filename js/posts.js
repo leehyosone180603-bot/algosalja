@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "korean-radish-benefits",
+    title: "무 효능과 영양, 부위별 먹는 법·손질 주의 정리",
+    summary:
+      "무 효능과 비타민C·디아스타제·식이섬유 등 영양, 부위별 맛과 영양 살려 먹는 법, 껍질 손질·보관법을 과장 없이 정리했습니다.",
+    category: "food",
+    date: "2026-12-19",
+    url: "/posts/korean-radish-benefits.html",
+    image: "/img/korean-radish-benefits-1.jpg",
+  },
+  {
     id: "megamillions-2026-12-18",
     title: "메가밀리언 당첨번호 (2026-12-18 추첨, 잭팟 $70M)",
     summary:
