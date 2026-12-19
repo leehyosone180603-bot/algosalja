@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "megamillions-2026-12-18",
+    title: "메가밀리언 당첨번호 (2026-12-18 추첨, 잭팟 $70M)",
+    summary:
+      "미국 메가밀리언 2026년 12월 18일 추첨 당첨번호(17·48·50·55·70, 메가볼 13)와 잭팟 7천만 달러 현황, 다음 추첨(12/22) 일정을 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-19",
+    url: "/posts/megamillions-2026-12-18.html",
+    image: "/img/megamillions-2026-12-18-1.jpg",
+  },
+  {
     id: "stye-eye",
     title: "다래끼 원인과 빨리 가라앉히는 법, 짜면 안 되는 이유",
     summary:
