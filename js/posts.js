@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "stye-eye",
+    title: "다래끼 원인과 빨리 가라앉히는 법, 짜면 안 되는 이유",
+    summary:
+      "눈 다래끼의 원인과 종류, 온찜질 등 빨리 가라앉히는 법, 짜면 안 되는 이유와 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-19",
+    url: "/posts/stye-eye.html",
+    image: "/img/stye-eye-1.jpg",
+  },
+  {
     id: "seaweed-gim-benefits",
     title: "김 효능과 영양, 요오드·나트륨 주의와 먹는 법 정리",
     summary:
