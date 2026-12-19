@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "seaweed-gim-benefits",
+    title: "김 효능과 영양, 요오드·나트륨 주의와 먹는 법 정리",
+    summary:
+      "김 효능과 단백질·비타민·무기질 등 영양, 요오드 과다·조미김 나트륨 주의, 재래김 먹는 법과 고르기·보관법을 균형 있게 정리했습니다.",
+    category: "food",
+    date: "2026-12-19",
+    url: "/posts/seaweed-gim-benefits.html",
+    image: "/img/seaweed-gim-benefits-1.jpg",
+  },
+  {
     id: "canker-sore",
     title: "구내염 원인과 빨리 낫는 법, 예방·병원 가야 할 때",
     summary:
