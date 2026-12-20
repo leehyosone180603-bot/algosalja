@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "epigastric-pain",
+    title: "명치 통증 원인과 원인별 특징, 병원 가야 할 신호",
+    summary:
+      "명치 통증의 흔한 원인(위염·역류성식도염·기능성소화불량·담석 등)과 원인별 특징, 바로 병원·응급실 가야 할 신호와 생활 관리법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-20",
+    url: "/posts/epigastric-pain.html",
+    image: "/img/epigastric-pain-1.jpg",
+  },
+  {
     id: "chickpea-benefits",
     title: "병아리콩 효능과 삶는 법, 먹는 법·보관법",
     summary:
