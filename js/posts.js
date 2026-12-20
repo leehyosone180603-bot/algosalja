@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "eye-strain",
+    title: "눈 피로 원인과 증상, 20-20-20 등 완화법",
+    summary:
+      "눈 피로(디지털 눈 피로)의 원인과 증상, 20-20-20 규칙과 의식적 깜빡임·온찜질·환경 조정, 간단한 눈 운동과 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-20",
+    url: "/posts/eye-strain.html",
+    image: "/img/eye-strain-1.jpg",
+  },
+  {
     id: "chia-seeds-benefits",
     title: "치아시드 효능과 먹는 법, 하루 섭취량·주의점",
     summary:
