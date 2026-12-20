@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "itchy-scalp",
+    title: "두피 가려움증 원인과 두피 타입별 관리법",
+    summary:
+      "두피 가려움증의 원인(건조·피지·지루성 두피염)과 건성·지성 구분, 샴푸 선택과 세정·건조 관리법, 생활 습관을 정리했습니다.",
+    category: "info",
+    date: "2026-12-20",
+    url: "/posts/itchy-scalp.html",
+    image: "/img/itchy-scalp-1.jpg",
+  },
+  {
     id: "powerball-2026-12-19",
     title: "파워볼 당첨번호 (2026-12-19 추첨, 잭팟 $60M)",
     summary:
