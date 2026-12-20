@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "strawberry-benefits",
+    title: "딸기 효능과 영양, 혈당·칼로리와 손질·보관법",
+    summary:
+      "딸기 효능과 비타민C·안토시아닌 등 영양, 혈당·칼로리 참고, 맛있게 고르는 법과 손질·세척·보관법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-20",
+    url: "/posts/strawberry-benefits.html",
+    image: "/img/strawberry-benefits-1.jpg",
+  },
+  {
     id: "shiitake-benefits",
     title: "표고버섯 효능과 비타민D 늘리는 법, 손질·보관",
     summary:
