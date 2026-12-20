@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "chia-seeds-benefits",
+    title: "치아시드 효능과 먹는 법, 하루 섭취량·주의점",
+    summary:
+      "치아시드 효능과 식물성 오메가3·식이섬유 등 영양, 불려 먹는 법과 활용, 하루 섭취량, 소화·삼킴 등 주의점과 보관법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-20",
+    url: "/posts/chia-seeds-benefits.html",
+    image: "/img/chia-seeds-benefits-1.jpg",
+  },
+  {
     id: "runny-nose-causes",
     title: "콧물 원인과 색깔별 의미, 감기·비염 구분과 관리",
     summary:
