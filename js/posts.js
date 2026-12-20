@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "runny-nose-causes",
+    title: "콧물 원인과 색깔별 의미, 감기·비염 구분과 관리",
+    summary:
+      "콧물의 원인과 맑은·누런 색깔별 의미, 감기와 알레르기 비염 구분, 수분·코 세척 등 완화·생활 관리법과 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-20",
+    url: "/posts/runny-nose-causes.html",
+    image: "/img/runny-nose-causes-1.jpg",
+  },
+  {
     id: "hallabong-benefits",
     title: "한라봉 효능과 영양·칼로리, 고르는 법과 보관·후숙",
     summary:
