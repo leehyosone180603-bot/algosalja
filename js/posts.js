@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "hallabong-benefits",
+    title: "한라봉 효능과 영양·칼로리, 고르는 법과 보관·후숙",
+    summary:
+      "한라봉 효능과 비타민C·헤스페리딘 등 영양, 칼로리와 당도, 맛있게 고르는 법과 상온 보관·후숙법, 활용법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-20",
+    url: "/posts/hallabong-benefits.html",
+    image: "/img/hallabong-benefits-1.jpg",
+  },
+  {
     id: "itchy-scalp",
     title: "두피 가려움증 원인과 두피 타입별 관리법",
     summary:
