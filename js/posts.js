@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "chickpea-benefits",
+    title: "병아리콩 효능과 삶는 법, 먹는 법·보관법",
+    summary:
+      "병아리콩 효능과 식물성 단백질·식이섬유 등 영양, 칼로리·주의점, 삶는 법과 샐러드·후무스 활용, 보관법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-20",
+    url: "/posts/chickpea-benefits.html",
+    image: "/img/chickpea-benefits-1.jpg",
+  },
+  {
     id: "eye-strain",
     title: "눈 피로 원인과 증상, 20-20-20 등 완화법",
     summary:
