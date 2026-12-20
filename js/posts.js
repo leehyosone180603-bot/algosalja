@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "powerball-2026-12-19",
+    title: "파워볼 당첨번호 (2026-12-19 추첨, 잭팟 $60M)",
+    summary:
+      "미국 파워볼 2026년 12월 19일(현지) 추첨 당첨번호 6·50·54·58·66, 파워볼 25, 파워플레이 2배와 잭팟 약 6천만 달러 결과를 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-20",
+    url: "/posts/powerball-2026-12-19.html",
+    image: "/img/powerball-2026-12-19-1.jpg",
+  },
+  {
     id: "strawberry-benefits",
     title: "딸기 효능과 영양, 혈당·칼로리와 손질·보관법",
     summary:
