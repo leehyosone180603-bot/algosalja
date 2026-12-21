@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "kale-benefits",
+    title: "케일 효능과 먹는 법, 주의점·보관법",
+    summary:
+      "케일 효능과 비타민K·루테인·식이섬유 등 영양, 쓴맛 줄여 먹는 법과 항응고제·옥살산 주의점, 고르기·보관법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-21",
+    url: "/posts/kale-benefits.html",
+    image: "/img/kale-benefits-1.jpg",
+  },
+  {
     id: "tongue-sore-causes",
     title: "혓바늘 원인과 구내염 차이, 빨리 낫는 법·예방",
     summary:
