@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "lentil-benefits",
+    title: "렌틸콩 효능과 삶는 법, 먹는 법·주의점",
+    summary:
+      "렌틸콩 효능과 단백질·식이섬유·철분·엽산 등 영양, 칼로리, 삶는 법과 수프·샐러드·잡곡밥 활용, 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-21",
+    url: "/posts/lentil-benefits.html",
+    image: "/img/lentil-benefits-1.jpg",
+  },
+  {
     id: "swollen-gums",
     title: "잇몸 붓는 이유와 치은염·치주염, 관리·치과 신호",
     summary:
