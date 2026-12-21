@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "hair-loss-causes",
+    title: "탈모 원인과 종류, 생활 관리와 병원 가야 할 때",
+    summary:
+      "탈모의 흔한 원인과 종류(유전성·휴지기·견인성·원형 등), 생활습관의 영향과 집에서 하는 관리, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-21",
+    url: "/posts/hair-loss-causes.html",
+    image: "/img/hair-loss-causes-1.jpg",
+  },
+  {
     id: "kale-benefits",
     title: "케일 효능과 먹는 법, 주의점·보관법",
     summary:
