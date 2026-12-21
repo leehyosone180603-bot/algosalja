@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "swollen-gums",
+    title: "잇몸 붓는 이유와 치은염·치주염, 관리·치과 신호",
+    summary:
+      "잇몸이 붓는 흔한 이유(치태·치석·치은염·사랑니)와 치은염·치주염 차이, 집에서 하는 구강 관리와 치과에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-21",
+    url: "/posts/swollen-gums.html",
+    image: "/img/swollen-gums-1.jpg",
+  },
+  {
     id: "quinoa-benefits",
     title: "퀴노아 효능과 밥 짓는 법, 먹는 법·주의점",
     summary:
