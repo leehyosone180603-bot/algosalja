@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "tongue-sore-causes",
+    title: "혓바늘 원인과 구내염 차이, 빨리 낫는 법·예방",
+    summary:
+      "혓바늘(설염)의 원인과 구내염과의 차이, 자극 피하기 등 빨리 낫게 하는 법, 예방·생활 관리와 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-21",
+    url: "/posts/tongue-sore-causes.html",
+    image: "/img/tongue-sore-causes-1.jpg",
+  },
+  {
     id: "lentil-benefits",
     title: "렌틸콩 효능과 삶는 법, 먹는 법·주의점",
     summary:
