@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "asparagus-benefits",
+    title: "아스파라거스 효능과 손질·조리, 보관법 총정리",
+    summary:
+      "아스파라거스 효능과 영양(엽산·비타민), 밑동 손질과 조리법, 보관법, 섭취 주의점까지 한 번에 정리했어요.",
+    category: "food",
+    date: "2026-12-21",
+    url: "/posts/asparagus-benefits.html",
+    image: "/img/asparagus-benefits-1.jpg",
+  },
+  {
     id: "hair-loss-causes",
     title: "탈모 원인과 종류, 생활 관리와 병원 가야 할 때",
     summary:
