@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "quinoa-benefits",
+    title: "퀴노아 효능과 밥 짓는 법, 먹는 법·주의점",
+    summary:
+      "퀴노아 효능과 단백질·식이섬유·글루텐프리 등 영양, 칼로리, 세척·물비율 밥 짓는 법과 샐러드 활용, 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-21",
+    url: "/posts/quinoa-benefits.html",
+    image: "/img/quinoa-benefits-1.jpg",
+  },
+  {
     id: "epigastric-pain",
     title: "명치 통증 원인과 원인별 특징, 병원 가야 할 신호",
     summary:
