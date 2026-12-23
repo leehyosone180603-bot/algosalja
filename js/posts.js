@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "garlic-chives-benefits",
+    title: "부추 효능과 영양, 먹는 법·손질과 보관법",
+    summary:
+      "부추 효능과 영양(비타민·무기질·알리신), 영양 살려 먹는 법과 냉장·냉동 보관법, 주의점을 정리했어요.",
+    category: "food",
+    date: "2026-12-23",
+    url: "/posts/garlic-chives-benefits.html",
+    image: "/img/garlic-chives-benefits-1.jpg",
+  },
+  {
     id: "sensitive-teeth-causes",
     title: "치아 시림 원인과 관리법, 치과 가야 할 때",
     summary:
