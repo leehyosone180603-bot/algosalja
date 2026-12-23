@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "megamillions-2026-12-22",
+    title: "메가밀리언 당첨번호 (2026-12-22 추첨, 잭팟 약 $8,000만)",
+    summary:
+      "미국 메가밀리언 2026년 12월 22일(화) 추첨 당첨번호 13·17·20·32·50, 메가볼 20. 잭팟 약 8,000만 달러 이월과 다음 추첨 일정을 정리했어요.",
+    category: "lottery",
+    date: "2026-12-23",
+    url: "/posts/megamillions-2026-12-22.html",
+    image: "/img/megamillions-2026-12-22-1.jpg",
+  },
+  {
     id: "powerball-2026-12-21",
     title: "파워볼 당첨번호 (2026-12-21 추첨, 잭팟 약 $7,200만)",
     summary:
