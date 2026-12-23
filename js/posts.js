@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "korean-zucchini-benefits",
+    title: "애호박 효능과 영양·칼로리, 조리법과 보관법",
+    summary:
+      "애호박 효능과 영양(저열량·베타카로틴·칼륨), 기름에 짧게 익혀 영양 살리는 조리법과 고르기·보관법을 정리했어요.",
+    category: "food",
+    date: "2026-12-23",
+    url: "/posts/korean-zucchini-benefits.html",
+    image: "/img/korean-zucchini-benefits-1.jpg",
+  },
+  {
     id: "itchy-ear-causes",
     title: "귀 가려움증 원인과 관리법, 병원 가야 할 때",
     summary:
