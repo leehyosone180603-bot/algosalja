@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "sensitive-teeth-causes",
+    title: "치아 시림 원인과 관리법, 치과 가야 할 때",
+    summary:
+      "치아 시림(시린 이)의 원인(상아질 노출·치경부 마모·잇몸 내려앉음)과 부드러운 양치·시린이 치약 등 관리법, 치과 가야 할 신호를 정리했어요.",
+    category: "info",
+    date: "2026-12-23",
+    url: "/posts/sensitive-teeth-causes.html",
+    image: "/img/sensitive-teeth-causes-1.jpg",
+  },
+  {
     id: "korean-zucchini-benefits",
     title: "애호박 효능과 영양·칼로리, 조리법과 보관법",
     summary:
