@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "itchy-ear-causes",
+    title: "귀 가려움증 원인과 관리법, 병원 가야 할 때",
+    summary:
+      "귀 가려움증의 원인(외이도염·귀지·곰팡이·습기)과 면봉을 피해야 하는 이유, 건조하게 유지하는 관리법, 병원 가야 할 신호를 정리했어요.",
+    category: "info",
+    date: "2026-12-23",
+    url: "/posts/itchy-ear-causes.html",
+    image: "/img/itchy-ear-causes-1.jpg",
+  },
+  {
     id: "megamillions-2026-12-22",
     title: "메가밀리언 당첨번호 (2026-12-22 추첨, 잭팟 약 $8,000만)",
     summary:
