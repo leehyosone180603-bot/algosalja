@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "powerball-2026-12-21",
+    title: "파워볼 당첨번호 (2026-12-21 추첨, 잭팟 약 $7,200만)",
+    summary:
+      "미국 파워볼 2026년 12월 21일(월) 추첨 당첨번호 3·6·10·28·52, 파워볼 8, 파워플레이 10배. 잭팟 약 7,200만 달러 이월과 다음 추첨 일정을 정리했어요.",
+    category: "lottery",
+    date: "2026-12-23",
+    url: "/posts/powerball-2026-12-21.html",
+    image: "/img/powerball-2026-12-21-1.jpg",
+  },
+  {
     id: "asparagus-benefits",
     title: "아스파라거스 효능과 손질·조리, 보관법 총정리",
     summary:
