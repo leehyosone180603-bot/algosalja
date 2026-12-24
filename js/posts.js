@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "napa-cabbage-benefits",
+    title: "배추 효능과 똑똑하게 먹는 법 (영양·보관)",
+    summary:
+      "겨울 배추 효능과 영양(비타민C·식이섬유·칼로리), 생으로·익혀 먹는 법, 세워서 보관하는 법과 갑상선·신장 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-24",
+    url: "/posts/napa-cabbage-benefits.html",
+    image: "/img/napa-cabbage-benefits-1.jpg",
+  },
+  {
     id: "sinusitis-causes",
     title: "축농증 원인과 증상, 감기와 구별·치료법",
     summary:
