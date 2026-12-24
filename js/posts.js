@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "facial-swelling-causes",
+    title: "얼굴 붓기 원인과 빼는 법, 병원 가야 할 때",
+    summary:
+      "아침 얼굴 붓기 원인(나트륨·수면 자세·수분·음주)과 집에서 빼는 법, 신장·갑상선 등 병원 가야 할 신호를 정리했어요.",
+    category: "info",
+    date: "2026-12-24",
+    url: "/posts/facial-swelling-causes.html",
+    image: "/img/facial-swelling-causes-1.jpg",
+  },
+  {
     id: "garlic-chives-benefits",
     title: "부추 효능과 영양, 먹는 법·손질과 보관법",
     summary:
