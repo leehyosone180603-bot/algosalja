@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "powerball-2026-12-23",
+    title: "파워볼 당첨번호 (2026-12-23 추첨, 잭팟 약 $8,900만)",
+    summary:
+      "미국 파워볼 2026년 12월 23일 추첨 당첨번호(31·41·46·55·64, 파워볼 19, 파워플레이 2배)와 잭팟 약 8,900만 달러 현황, 다음 추첨 일정을 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-24",
+    url: "/posts/powerball-2026-12-23.html",
+    image: "/img/powerball-2026-12-23-1.jpg",
+  },
+  {
     id: "facial-swelling-causes",
     title: "얼굴 붓기 원인과 빼는 법, 병원 가야 할 때",
     summary:
