@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "why-yawning",
+    title: "하품이 계속 나오는 이유와 조심할 건강 신호",
+    summary:
+      "하품이 계속 나오는 이유(피로·탁한 공기·지루함)와 뇌 온도조절설, 수면무호흡·뇌졸중 등 조심해야 할 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-25",
+    url: "/posts/why-yawning.html",
+    image: "/img/why-yawning-1.jpg",
+  },
+  {
     id: "kohlrabi-benefits",
     title: "콜라비 효능과 먹는 법, 고르는 요령까지",
     summary:
