@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "perilla-leaf-benefits",
+    title: "깻잎 효능과 똑똑하게 먹는 법 (영양·세척)",
+    summary:
+      "깻잎 효능과 영양(철분·베타카로틴·칼슘·비타민C), 생으로·고기와 먹는 법, 농약 세척과 보관법, 나트륨·신장 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-24",
+    url: "/posts/perilla-leaf-benefits.html",
+    image: "/img/perilla-leaf-benefits-1.jpg",
+  },
+  {
     id: "pension720-346",
     title: "연금복권720+ 346회 당첨번호 (1등 2조 658144)",
     summary:
