@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "pension720-346",
+    title: "연금복권720+ 346회 당첨번호 (1등 2조 658144)",
+    summary:
+      "연금복권720+ 제346회(2026-12-17 추첨) 1등 2조 658144, 2등·보너스(733563) 당첨번호와 월 지급 당첨금, 다음 회차 일정을 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-24",
+    url: "/posts/pension720-346.html",
+    image: "/img/pension720-346-1.jpg",
+  },
+  {
     id: "acne-causes",
     title: "여드름 원인과 관리법 (짜면 안 되는 이유·치료)",
     summary:
