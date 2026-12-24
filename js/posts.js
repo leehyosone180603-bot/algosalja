@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "acne-causes",
+    title: "여드름 원인과 관리법 (짜면 안 되는 이유·치료)",
+    summary:
+      "여드름 원인(피지·각질·세균·호르몬)과 종류, 짜면 안 되는 이유, 세안·보습·치료 관리법과 피부과 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-24",
+    url: "/posts/acne-causes.html",
+    image: "/img/acne-causes-1.jpg",
+  },
+  {
     id: "napa-cabbage-benefits",
     title: "배추 효능과 똑똑하게 먹는 법 (영양·보관)",
     summary:
