@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "kohlrabi-benefits",
+    title: "콜라비 효능과 먹는 법, 고르는 요령까지",
+    summary:
+      "콜라비의 효능과 영양성분(비타민C·식이섬유), 맛있게 먹는 법과 고르기·보관, 주의점까지 한눈에 정리했습니다.",
+    category: "food",
+    date: "2026-12-25",
+    url: "/posts/kohlrabi-benefits.html",
+    image: "/img/kohlrabi-benefits-1.jpg",
+  },
+  {
     id: "sleep-paralysis",
     title: "가위눌림 원인과 대처법, 병원 가야 할 때",
     summary:
