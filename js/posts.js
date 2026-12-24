@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "sleep-paralysis",
+    title: "가위눌림 원인과 대처법, 병원 가야 할 때",
+    summary:
+      "가위눌림(수면마비)의 원인과 증상, 발작 중 대처법과 예방, 병원에 가야 할 신호까지 한눈에 정리했습니다.",
+    category: "info",
+    date: "2026-12-24",
+    url: "/posts/sleep-paralysis.html",
+    image: "/img/sleep-paralysis-1.jpg",
+  },
+  {
     id: "perilla-leaf-benefits",
     title: "깻잎 효능과 똑똑하게 먹는 법 (영양·세척)",
     summary:
