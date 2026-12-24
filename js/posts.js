@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "sinusitis-causes",
+    title: "축농증 원인과 증상, 감기와 구별·치료법",
+    summary:
+      "축농증(부비동염) 원인과 증상, 감기와 구별하는 법(10일·얼굴 통증·누런 콧물), 코 세척·항생제 등 치료와 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-24",
+    url: "/posts/sinusitis-causes.html",
+    image: "/img/sinusitis-causes-1.jpg",
+  },
+  {
     id: "powerball-2026-12-23",
     title: "파워볼 당첨번호 (2026-12-23 추첨, 잭팟 약 $8,900만)",
     summary:
