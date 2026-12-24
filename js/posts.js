@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "celery-benefits",
+    title: "셀러리 효능과 먹는 법, 셀러리주스까지",
+    summary:
+      "셀러리의 효능과 영양성분(비타민K·칼륨·저칼로리), 셀러리주스의 진실, 먹는 법과 나트륨·약물 주의점까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-25",
+    url: "/posts/celery-benefits.html",
+    image: "/img/celery-benefits-1.jpg",
+  },
+  {
     id: "why-yawning",
     title: "하품이 계속 나오는 이유와 조심할 건강 신호",
     summary:
