@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "nail-lunula-meaning",
+    title: "손톱 반달의 의미와 건강 신호, 오해 바로잡기",
+    summary:
+      "손톱 반달(조반월)이 무엇인지와 크기·유무로 건강을 판단할 수 있는지, 진짜 살펴야 할 변화와 손톱 관리 팁을 근거 위주로 정리했습니다.",
+    category: "info",
+    date: "2026-12-26",
+    url: "/posts/nail-lunula-meaning.html",
+    image: "/img/nail-lunula-meaning-1.jpg",
+  },
+  {
     id: "natto-benefits",
     title: "낫토 효능과 먹는 법, 와파린 주의점",
     summary:
