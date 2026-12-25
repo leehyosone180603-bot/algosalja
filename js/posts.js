@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "bok-choy-benefits",
+    title: "청경채 효능과 먹는 법, 보관 요령",
+    summary:
+      "청경채의 효능과 영양(비타민C·K·베타카로틴), 센 불에 빠르게 볶는 조리법과 물기 제거 보관법, 항응고제 주의까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-25",
+    url: "/posts/bok-choy-benefits.html",
+    image: "/img/bok-choy-benefits-1.jpg",
+  },
+  {
     id: "back-acne-care",
     title: "등 여드름 없애는 법과 원인, 생활 관리",
     summary:
