@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "pistachio-benefits",
+    title: "피스타치오 효능과 영양, 하루 섭취량",
+    summary:
+      "피스타치오의 효능과 영양(완전 단백질·칼륨·불포화지방), 하루 적정 섭취량(약 30g)과 먹는 법, 알레르기·신장 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-25",
+    url: "/posts/pistachio-benefits.html",
+    image: "/img/pistachio-benefits-1.jpg",
+  },
+  {
     id: "nail-lunula-meaning",
     title: "손톱 반달의 의미와 건강 신호, 오해 바로잡기",
     summary:
