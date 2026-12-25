@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "back-acne-care",
+    title: "등 여드름 없애는 법과 원인, 생활 관리",
+    summary:
+      "등 여드름(등드름)이 생기는 원인과 없애는 법(미온수 샤워·머리 먼저 감기·통기성 옷·짜지 않기), 피부과에 가야 할 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-25",
+    url: "/posts/back-acne-care.html",
+    image: "/img/back-acne-care-1.jpg",
+  },
+  {
     id: "enoki-mushroom-benefits",
     title: "팽이버섯 효능과 익혀 먹어야 하는 이유",
     summary:
