@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "natto-benefits",
+    title: "낫토 효능과 먹는 법, 와파린 주의점",
+    summary:
+      "낫토의 효능과 영양(비타민K2·단백질·나토키나제), 맛있게 먹는 법과 와파린 복용 시 꼭 알아야 할 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-25",
+    url: "/posts/natto-benefits.html",
+    image: "/img/natto-benefits-1.jpg",
+  },
+  {
     id: "ear-pain-causes",
     title: "귀 통증 원인과 대처, 병원 가야 할 때",
     summary:
