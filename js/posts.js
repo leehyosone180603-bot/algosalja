@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "ear-pain-causes",
+    title: "귀 통증 원인과 대처, 병원 가야 할 때",
+    summary:
+      "귀 통증 원인(외이도염·중이염·귀지)과 턱관절·치아에서 오는 연관 이통 구분, 진료과 선택과 병원에 바로 가야 할 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-25",
+    url: "/posts/ear-pain-causes.html",
+    image: "/img/ear-pain-causes-1.jpg",
+  },
+  {
     id: "bok-choy-benefits",
     title: "청경채 효능과 먹는 법, 보관 요령",
     summary:
