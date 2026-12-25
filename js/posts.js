@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "enoki-mushroom-benefits",
+    title: "팽이버섯 효능과 익혀 먹어야 하는 이유",
+    summary:
+      "팽이버섯의 효능과 영양(저칼로리·식이섬유·비타민B), 리스테리아 때문에 꼭 익혀 먹어야 하는 이유와 보관법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-25",
+    url: "/posts/enoki-mushroom-benefits.html",
+    image: "/img/enoki-mushroom-benefits-1.jpg",
+  },
+  {
     id: "winter-static-electricity",
     title: "겨울 정전기 없애는 법과 원인, 생활 속 예방",
     summary:
