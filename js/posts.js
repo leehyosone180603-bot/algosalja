@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "winter-static-electricity",
+    title: "겨울 정전기 없애는 법과 원인, 생활 속 예방",
+    summary:
+      "겨울 정전기가 심해지는 원인과 없애는 법(실내 습도 40~60%·보습·천연섬유·금속 방전)을 생활 팁으로 정리했습니다.",
+    category: "info",
+    date: "2026-12-25",
+    url: "/posts/winter-static-electricity.html",
+    image: "/img/winter-static-electricity-1.jpg",
+  },
+  {
     id: "celery-benefits",
     title: "셀러리 효능과 먹는 법, 셀러리주스까지",
     summary:
