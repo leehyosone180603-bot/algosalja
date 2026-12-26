@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "chills-causes",
+    title: "오한이 드는 이유와 대처법, 병원 가야 할 때",
+    summary:
+      "오한이 드는 이유(체온 반응·감염 전조)와 열 없이 오한이 들 때 원인(저혈당·갑상선·빈혈 등), 집에서 하는 대처법과 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-26",
+    url: "/posts/chills-causes.html",
+    image: "/img/chills-causes-1.jpg",
+  },
+  {
     id: "sweet-persimmon-benefits",
     title: "단감 효능과 영양, 맛있게 먹는 법",
     summary:
