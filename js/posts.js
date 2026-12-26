@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "sweet-persimmon-benefits",
+    title: "단감 효능과 영양, 맛있게 먹는 법",
+    summary:
+      "단감 효능과 영양(비타민C·베타카로틴·식이섬유), 맛있게 먹는 법과 고르기·보관, 혈당·탄닌·공복 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-26",
+    url: "/posts/sweet-persimmon-benefits.html",
+    image: "/img/sweet-persimmon-benefits-1.jpg",
+  },
+  {
     id: "megamillions-2026-12-25",
     title: "메가밀리언 당첨번호 (2026-12-25 추첨, 잭팟 $90M)",
     summary:
