@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "megamillions-2026-12-25",
+    title: "메가밀리언 당첨번호 (2026-12-25 추첨, 잭팟 $90M)",
+    summary:
+      "메가밀리언 2026년 12월 25일 추첨 당첨번호(3·18·30·42·65, 메가볼 6)와 잭팟 약 9,000만 달러 현황, 다음 추첨(12월 29일) 일정을 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-26",
+    url: "/posts/megamillions-2026-12-25.html",
+    image: "/img/megamillions-2026-12-25-1.jpg",
+  },
+  {
     id: "knee-cracking-sound",
     title: "무릎에서 소리 나는 이유와 병원 가야 할 때",
     summary:
