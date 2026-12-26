@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "gwamegi-benefits",
+    title: "과메기 효능과 영양, 맛있게 먹는 법",
+    summary:
+      "과메기 효능과 영양(오메가3·단백질·비타민E), 해조류 쌈 등 맛있게 먹는 법과 통풍·중성지방 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-26",
+    url: "/posts/gwamegi-benefits.html",
+    image: "/img/gwamegi-benefits-1.jpg",
+  },
+  {
     id: "lotto-645-1256",
     title: "로또 1256회 당첨번호 (9·10·15·21·23·40, 보너스 28)",
     summary:
