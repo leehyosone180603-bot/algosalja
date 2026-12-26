@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "lotto-645-1256",
+    title: "로또 1256회 당첨번호 (9·10·15·21·23·40, 보너스 28)",
+    summary:
+      "로또 6/45 제1256회(2026-12-26 추첨) 당첨번호 9·10·15·21·23·40, 보너스 28과 등수 구조, 다음 회차 일정을 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-26",
+    url: "/posts/lotto-645-1256.html",
+    image: "/img/lotto-645-1256-1.jpg",
+  },
+  {
     id: "chills-causes",
     title: "오한이 드는 이유와 대처법, 병원 가야 할 때",
     summary:
