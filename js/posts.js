@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "knee-cracking-sound",
+    title: "무릎에서 소리 나는 이유와 병원 가야 할 때",
+    summary:
+      "무릎에서 소리 나는 이유(기포·힘줄 스침·연골 마찰)와 통증 없는 소리의 의미, 연골 손상 등 주의 신호와 병원 가야 할 때를 정리했습니다.",
+    category: "info",
+    date: "2026-12-26",
+    url: "/posts/knee-cracking-sound.html",
+    image: "/img/knee-cracking-sound-1.jpg",
+  },
+  {
     id: "pistachio-benefits",
     title: "피스타치오 효능과 영양, 하루 섭취량",
     summary:
