@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "white-spots-on-nails",
+    title: "손톱 흰 반점의 원인과 칼슘 오해, 병원 가야 할 때",
+    summary:
+      "손톱 흰 반점(점상 백색조갑)의 원인과 칼슘 부족 오해, 외상·곰팡이 구별과 병원에 가야 할 신호를 근거 위주로 정리했습니다.",
+    category: "info",
+    date: "2026-12-26",
+    url: "/posts/white-spots-on-nails.html",
+    image: "/img/white-spots-on-nails-1.jpg",
+  },
+  {
     id: "gwamegi-benefits",
     title: "과메기 효능과 영양, 맛있게 먹는 법",
     summary:
