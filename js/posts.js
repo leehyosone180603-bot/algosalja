@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "powerball-2026-12-26",
+    title: "파워볼 당첨번호 (2026-12-26 추첨, 잭팟 약 $1.13억)",
+    summary:
+      "미국 파워볼 2026년 12월 26일(현지) 추첨 당첨번호(흰 공 5개+파워볼)와 잭팟·당첨 현황, 다음 추첨 일정을 신뢰할 수 있는 복수 출처로 교차 확인해 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-27",
+    url: "/posts/powerball-2026-12-26.html",
+    image: "/img/powerball-2026-12-26-1.jpg",
+  },
+  {
     id: "squid-benefits",
     title: "오징어 효능과 영양, 건강하게 먹는 법",
     summary:
