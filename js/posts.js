@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "squid-benefits",
+    title: "오징어 효능과 영양, 건강하게 먹는 법",
+    summary:
+      "오징어 효능과 영양(고단백·저지방·타우린), 삶아 먹는 등 건강하게 먹는 법과 콜레스테롤·통풍·알레르기 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-27",
+    url: "/posts/squid-benefits.html",
+    image: "/img/squid-benefits-1.jpg",
+  },
+  {
     id: "white-spots-on-nails",
     title: "손톱 흰 반점의 원인과 칼슘 오해, 병원 가야 할 때",
     summary:
