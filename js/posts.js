@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "knuckle-cracking",
+    title: "손가락 꺾기, 관절염 생길까 | 소리 원인과 진실",
+    summary:
+      "손가락 꺾는 소리의 원인(관절 속 기포)과 관절염 유발 여부, 과도한 습관의 영향과 줄이는 법, 병원 가야 할 신호를 근거 위주로 정리했습니다.",
+    category: "info",
+    date: "2026-12-27",
+    url: "/posts/knuckle-cracking.html",
+    image: "/img/knuckle-cracking-1.jpg",
+  },
+  {
     id: "powerball-2026-12-26",
     title: "파워볼 당첨번호 (2026-12-26 추첨, 잭팟 약 $1.13억)",
     summary:
