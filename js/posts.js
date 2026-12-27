@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "gray-hair-causes",
+    title: "새치 원인과 예방, 뽑아도 될까 | 흰머리 관리",
+    summary:
+      "새치가 생기는 원인(유전·스트레스·영양)과 뽑아도 되는지, 예방·관리법과 병원에 가야 할 신호를 근거 위주로 정리했습니다.",
+    category: "info",
+    date: "2026-12-27",
+    url: "/posts/gray-hair-causes.html",
+    image: "/img/gray-hair-causes-1.jpg",
+  },
+  {
     id: "amberjack-benefits",
     title: "방어 효능과 영양, 겨울 제철 먹는 법",
     summary:
