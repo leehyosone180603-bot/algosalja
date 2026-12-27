@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "clam-benefits",
+    title: "바지락 효능과 영양, 해감·먹는 법 | 철분·타우린",
+    summary:
+      "바지락 효능과 영양(저지방·고단백·타우린·철분), 모래 빼는 해감법과 국·찜으로 먹는 법, 신선도·알레르기 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-27",
+    url: "/posts/clam-benefits.html",
+    image: "/img/clam-benefits-1.jpg",
+  },
+  {
     id: "gray-hair-causes",
     title: "새치 원인과 예방, 뽑아도 될까 | 흰머리 관리",
     summary:
