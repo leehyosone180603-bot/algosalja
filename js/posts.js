@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "amberjack-benefits",
+    title: "방어 효능과 영양, 겨울 제철 먹는 법",
+    summary:
+      "방어 효능과 영양(오메가3 DHA·EPA·비타민 D·타우린), 겨울 제철인 이유와 회·구이로 맛있게 먹는 법, 과식·기생충 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-27",
+    url: "/posts/amberjack-benefits.html",
+    image: "/img/amberjack-benefits-1.jpg",
+  },
+  {
     id: "knuckle-cracking",
     title: "손가락 꺾기, 관절염 생길까 | 소리 원인과 진실",
     summary:
