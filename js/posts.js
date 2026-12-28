@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "sports-toto-seungmupae-76",
+    title: "축구토토 승무패 76회 적중결과 (1등 1건·12억)",
+    summary:
+      "축구토토 승무패 76회차 적중결과(2026-12-21 발표): 1등 1건·약 12억 1,349만 원, 등위별 적중 건수와 총 환급금, 다음 77회차 정보를 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-28",
+    url: "/posts/sports-toto-seungmupae-76.html",
+    image: "/img/sports-toto-seungmupae-76-1.jpg",
+  },
+  {
     id: "clam-benefits",
     title: "바지락 효능과 영양, 해감·먹는 법 | 철분·타우린",
     summary:
