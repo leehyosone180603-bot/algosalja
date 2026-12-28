@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "trigger-finger",
+    title: "방아쇠수지 증후군 원인과 증상·치료 | 손가락 걸림",
+    summary:
+      "방아쇠수지 증후군의 원인과 증상(손가락 걸림·딸깍·통증), 휴식·부목·주사·수술 등 치료와 스트레칭·예방, 병원 신호를 근거 위주로 정리했습니다.",
+    category: "info",
+    date: "2026-12-28",
+    url: "/posts/trigger-finger.html",
+    image: "/img/trigger-finger-1.jpg",
+  },
+  {
     id: "sports-toto-seungmupae-76",
     title: "축구토토 승무패 76회 적중결과 (1등 1건·12억)",
     summary:
