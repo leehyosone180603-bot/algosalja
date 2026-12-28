@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "hangnail-care",
+    title: "손거스러미 원인과 안전하게 자르는 법 | 뜯으면 안 되는 이유",
+    summary:
+      "손거스러미가 생기는 원인(건조·물 접촉·뜯는 습관)과 뜯으면 안 되는 이유, 안전하게 자르는 법과 보습·예방, 병원 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-28",
+    url: "/posts/hangnail-care.html",
+    image: "/img/hangnail-care-1.jpg",
+  },
+  {
     id: "green-onion-benefits",
     title: "대파 효능과 영양·먹는 법 | 알리신·대파차",
     summary:
