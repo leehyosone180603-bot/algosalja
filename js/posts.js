@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "flaxseed-benefits",
+    title: "아마씨 효능과 영양·먹는 법 | 오메가3·갈아서",
+    summary:
+      "아마씨 효능과 영양(오메가3·리그난·식이섬유), 갈아서 하루 1~2큰술 먹는 법과 과다 섭취·대상별 주의점을 근거 위주로 정리했습니다.",
+    category: "food",
+    date: "2026-12-29",
+    url: "/posts/flaxseed-benefits.html",
+    image: "/img/flaxseed-benefits-1.jpg",
+  },
+  {
     id: "hangnail-care",
     title: "손거스러미 원인과 안전하게 자르는 법 | 뜯으면 안 되는 이유",
     summary:
