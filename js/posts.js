@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "green-onion-benefits",
+    title: "대파 효능과 영양·먹는 법 | 알리신·대파차",
+    summary:
+      "대파 효능과 영양(저열량·식이섬유·알리신), 영양 살리는 먹는 법과 대파차·감기 속설, 위 자극 등 주의점을 근거 위주로 정리했습니다.",
+    category: "food",
+    date: "2026-12-28",
+    url: "/posts/green-onion-benefits.html",
+    image: "/img/green-onion-benefits-1.jpg",
+  },
+  {
     id: "trigger-finger",
     title: "방아쇠수지 증후군 원인과 증상·치료 | 손가락 걸림",
     summary:
