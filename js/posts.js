@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "facial-flushing",
+    title: "안면홍조 원인과 관리법 | 겨울철 얼굴 빨개짐",
+    summary:
+      "안면홍조의 원인(호르몬·온도차·자극)과 겨울에 심해지는 이유, 생활 관리법과 치료, 병원에 가야 할 신호를 근거 위주로 정리했습니다.",
+    category: "info",
+    date: "2026-12-29",
+    url: "/posts/facial-flushing.html",
+    image: "/img/facial-flushing-1.jpg",
+  },
+  {
     id: "flaxseed-benefits",
     title: "아마씨 효능과 영양·먹는 법 | 오메가3·갈아서",
     summary:
