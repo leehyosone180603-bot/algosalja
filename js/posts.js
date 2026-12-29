@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "scallop-benefits",
+    title: "가리비 효능과 영양·먹는 법 | 관자·타우린",
+    summary:
+      "가리비 효능과 영양(저지방·고단백·타우린·아연), 손질·버터구이·찜으로 먹는 법과 신선도·패류독소 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-29",
+    url: "/posts/scallop-benefits.html",
+    image: "/img/scallop-benefits-1.jpg",
+  },
+  {
     id: "facial-flushing",
     title: "안면홍조 원인과 관리법 | 겨울철 얼굴 빨개짐",
     summary:
