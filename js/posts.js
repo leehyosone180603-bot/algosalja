@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "powerball-2026-12-28",
+    title: "파워볼 당첨번호 (2026-12-28 추첨, 잭팟 약 $1.28억)",
+    summary:
+      "2026년 12월 28일 미국 파워볼 당첨번호(12·39·40·43·53, 파워볼 18)와 잭팟·이월 현황, 다음 추첨 일정을 정보 전달 목적으로 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-29",
+    url: "/posts/powerball-2026-12-28.html",
+    image: "/img/powerball-2026-12-28-1.jpg",
+  },
+  {
     id: "scallop-benefits",
     title: "가리비 효능과 영양·먹는 법 | 관자·타우린",
     summary:
