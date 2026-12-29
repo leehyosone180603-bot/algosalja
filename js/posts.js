@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "shepherds-purse-benefits",
+    title: "냉이 효능과 손질·먹는 법 | 봄나물 영양·된장국",
+    summary:
+      "냉이 효능과 영양(비타민·칼슘·철분·식이섬유), 세척·데치기·무침·된장국 등 먹는 법과 보관법, 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-29",
+    url: "/posts/shepherds-purse-benefits.html",
+    image: "/img/shepherds-purse-benefits-1.jpg",
+  },
+  {
     id: "crick-neck-relief",
     title: "담 결림 원인과 푸는 법 | 목·등 담 걸렸을 때",
     summary:
