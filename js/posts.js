@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "waking-up-at-night",
+    title: "자다가 자꾸 깨는 이유와 숙면하는 법 | 야간 각성 대처",
+    summary:
+      "자다가 자꾸 깨는 이유(카페인·음주·야간 배뇨·스트레스·수면무호흡)와 깼을 때 대처법, 숙면 습관, 병원 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-29",
+    url: "/posts/waking-up-at-night.html",
+    image: "/img/waking-up-at-night-1.jpg",
+  },
+  {
     id: "shepherds-purse-benefits",
     title: "냉이 효능과 손질·먹는 법 | 봄나물 영양·된장국",
     summary:
