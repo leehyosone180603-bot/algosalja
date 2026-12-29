@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "crick-neck-relief",
+    title: "담 결림 원인과 푸는 법 | 목·등 담 걸렸을 때",
+    summary:
+      "담 결림의 원인과 집에서 푸는 법(휴식·온찜질·스트레칭), 병원에 가야 하는 신호까지 근거 위주로 정리했습니다.",
+    category: "info",
+    date: "2026-12-29",
+    url: "/posts/crick-neck-relief.html",
+    image: "/img/crick-neck-relief-1.jpg",
+  },
+  {
     id: "powerball-2026-12-28",
     title: "파워볼 당첨번호 (2026-12-28 추첨, 잭팟 약 $1.28억)",
     summary:
