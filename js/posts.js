@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "kumquat-benefits",
+    title: "금귤 효능과 먹는 법 | 껍질째·비타민C·금귤청",
+    summary:
+      "금귤 효능과 영양(비타민C·식이섬유·헤스페리딘), 껍질째 먹는 법·금귤청·보관법과 당분 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-29",
+    url: "/posts/kumquat-benefits.html",
+    image: "/img/kumquat-benefits-1.jpg",
+  },
+  {
     id: "waking-up-at-night",
     title: "자다가 자꾸 깨는 이유와 숙면하는 법 | 야간 각성 대처",
     summary:
