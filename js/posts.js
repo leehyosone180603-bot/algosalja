@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "acorn-jelly-benefits",
+    title: "도토리묵 효능과 칼로리·먹는 법 | 저칼로리 묵무침",
+    summary:
+      "도토리묵 효능과 칼로리·영양, 데치기·무침·보관 등 먹는 법과 탄수화물 중복·양념 등 주의점을 근거 위주로 정리했습니다.",
+    category: "food",
+    date: "2026-12-30",
+    url: "/posts/acorn-jelly-benefits.html",
+    image: "/img/acorn-jelly-benefits-1.jpg",
+  },
+  {
     id: "megamillions-2026-12-29",
     title: "메가밀리언 당첨번호 (2026-12-29 추첨, 잭팟 약 $1억)",
     summary:
