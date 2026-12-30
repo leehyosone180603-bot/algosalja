@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "blurry-vision-causes",
+    title: "눈이 침침한 이유와 완화법 | 노안·안구건조·병원 신호",
+    summary:
+      "눈이 침침한 이유(노안·안구건조·눈 피로·백내장)와 노안·건조 구분, 20-20-20 등 완화법, 병원에 가야 하는 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-30",
+    url: "/posts/blurry-vision-causes.html",
+    image: "/img/blurry-vision-causes-1.jpg",
+  },
+  {
     id: "kumquat-benefits",
     title: "금귤 효능과 먹는 법 | 껍질째·비타민C·금귤청",
     summary:
