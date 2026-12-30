@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "frostbite-symptoms",
+    title: "동상 증상과 초기 대처·예방 | 겨울 손발 동상",
+    summary:
+      "동상 증상(초기·단계별)과 동창과의 차이, 미지근한 물 등 응급처치·대처법, 예방법과 병원에 가야 하는 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-30",
+    url: "/posts/frostbite-symptoms.html",
+    image: "/img/frostbite-symptoms-1.jpg",
+  },
+  {
     id: "acorn-jelly-benefits",
     title: "도토리묵 효능과 칼로리·먹는 법 | 저칼로리 묵무침",
     summary:
