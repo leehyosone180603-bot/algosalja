@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "megamillions-2026-12-29",
+    title: "메가밀리언 당첨번호 (2026-12-29 추첨, 잭팟 약 $1억)",
+    summary:
+      "2026년 12월 29일 미국 메가밀리언 당첨번호(2·8·28·52·55, 메가볼 5)와 잭팟·당첨 현황, 다음 추첨 일정을 정보 전달 목적으로 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-30",
+    url: "/posts/megamillions-2026-12-29.html",
+    image: "/img/megamillions-2026-12-29-1.jpg",
+  },
+  {
     id: "blurry-vision-causes",
     title: "눈이 침침한 이유와 완화법 | 노안·안구건조·병원 신호",
     summary:
