@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "roof-of-mouth-sore",
+    title: "입천장 까짐 원인과 관리법 | 데임·구내염·병원 신호",
+    summary:
+      "입천장 까짐(상처)의 원인(데임·긁힘·구내염)과 집에서 관리하는 법, 병원에 가야 하는 신호를 근거 위주로 정리했습니다.",
+    category: "info",
+    date: "2026-12-30",
+    url: "/posts/roof-of-mouth-sore.html",
+    image: "/img/roof-of-mouth-sore-1.jpg",
+  },
+  {
     id: "hijiki-benefits",
     title: "톳 효능과 손질·먹는 법 | 칼슘·철분 해조류",
     summary:
