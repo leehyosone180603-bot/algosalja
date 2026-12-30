@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "hijiki-benefits",
+    title: "톳 효능과 손질·먹는 법 | 칼슘·철분 해조류",
+    summary:
+      "톳 효능과 영양(칼슘·철분·식이섬유·요오드), 손질·데치기·무침·보관 등 먹는 법과 요오드·갑상선 등 주의점을 정리했습니다.",
+    category: "food",
+    date: "2026-12-31",
+    url: "/posts/hijiki-benefits.html",
+    image: "/img/hijiki-benefits-1.jpg",
+  },
+  {
     id: "frostbite-symptoms",
     title: "동상 증상과 초기 대처·예방 | 겨울 손발 동상",
     summary:
