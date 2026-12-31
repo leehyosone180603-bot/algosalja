@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "mouth-breathing",
+    title: "입으로 숨쉬기(구호흡) 원인과 관리법 | 입 마름·코골이",
+    summary:
+      "입으로 숨쉬기(구호흡)의 원인과 입 마름·코골이 등 문제, 코 호흡 연습 등 집에서 하는 관리법과 병원 신호를 근거 위주로 정리했습니다.",
+    category: "info",
+    date: "2026-12-31",
+    url: "/posts/mouth-breathing.html",
+    image: "/img/mouth-breathing-1.jpg",
+  },
+  {
     id: "cod-fish-benefits",
     title: "대구 효능과 영양·대구탕 즐기는 법 | 저지방 고단백 겨울 생선",
     summary:
