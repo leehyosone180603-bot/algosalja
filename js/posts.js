@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "gum-recession",
+    title: "잇몸 내려앉음(치은 퇴축) 원인과 관리법 | 치과 신호",
+    summary:
+      "잇몸 내려앉음(치은 퇴축)의 원인과 이가 시린 신호, 집에서 하는 양치 관리법과 치과 치료까지 근거 위주로 정리했습니다.",
+    category: "info",
+    date: "2026-12-31",
+    url: "/posts/gum-recession.html",
+    image: "/img/gum-recession-1.jpg",
+  },
+  {
     id: "powerball-2026-12-30",
     title: "파워볼 당첨번호 (2026-12-30 추첨, 잭팟 $1.46억)",
     summary:
