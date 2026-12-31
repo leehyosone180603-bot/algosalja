@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "powerball-2026-12-30",
+    title: "파워볼 당첨번호 (2026-12-30 추첨, 잭팟 $1.46억)",
+    summary:
+      "미국 파워볼 2026년 12월 30일 추첨 당첨번호(8·11·22·30·58, 파워볼 10)와 잭팟·당첨 현황, 다음 추첨 정보를 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-31",
+    url: "/posts/powerball-2026-12-30.html",
+    image: "/img/powerball-2026-12-30-1.jpg",
+  },
+  {
     id: "gondre-benefits",
     title: "곤드레 효능과 삶는 법·곤드레밥 | 칼슘·철분 산나물",
     summary:
