@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "cod-fish-benefits",
+    title: "대구 효능과 영양·대구탕 즐기는 법 | 저지방 고단백 겨울 생선",
+    summary:
+      "대구(생선) 효능과 영양, 저지방 고단백 특징, 맑은 대구탕 끓이는 법과 나트륨 주의점까지 근거 위주로 정리했습니다.",
+    category: "food",
+    date: "2026-12-31",
+    url: "/posts/cod-fish-benefits.html",
+    image: "/img/cod-fish-benefits-1.jpg",
+  },
+  {
     id: "pension720-347",
     title: "연금복권720+ 347회 당첨번호 (1등 5조 329786)",
     summary:
