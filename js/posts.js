@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "pension720-347",
+    title: "연금복권720+ 347회 당첨번호 (1등 5조 329786)",
+    summary:
+      "연금복권720+ 347회 당첨번호(1등 5조 329786, 보너스 각 조 080077)와 등위별 당첨금, 수령 시 알아둘 점을 정리했습니다.",
+    category: "lottery",
+    date: "2026-12-31",
+    url: "/posts/pension720-347.html",
+    image: "/img/pension720-347-1.jpg",
+  },
+  {
     id: "gum-recession",
     title: "잇몸 내려앉음(치은 퇴축) 원인과 관리법 | 치과 신호",
     summary:
