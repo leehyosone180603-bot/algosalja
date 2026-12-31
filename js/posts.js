@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "tteokguk-calories",
+    title: "떡국 칼로리와 영양·건강하게 먹는 법 | 나트륨·떡 양",
+    summary:
+      "떡국 칼로리와 영양, 나트륨 주의점, 떡 양·국물·고명을 조절해 건강하게 먹는 법을 근거 위주로 정리했습니다.",
+    category: "food",
+    date: "2026-12-31",
+    url: "/posts/tteokguk-calories.html",
+    image: "/img/tteokguk-calories-1.jpg",
+  },
+  {
     id: "mouth-breathing",
     title: "입으로 숨쉬기(구호흡) 원인과 관리법 | 입 마름·코골이",
     summary:
