@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "gondre-benefits",
+    title: "곤드레 효능과 삶는 법·곤드레밥 | 칼슘·철분 산나물",
+    summary:
+      "곤드레 효능과 영양, 건곤드레 불려 삶는 법, 곤드레밥 짓는 법과 보관법까지 근거 위주로 정리했습니다.",
+    category: "food",
+    date: "2026-12-31",
+    url: "/posts/gondre-benefits.html",
+    image: "/img/gondre-benefits-1.jpg",
+  },
+  {
     id: "roof-of-mouth-sore",
     title: "입천장 까짐 원인과 관리법 | 데임·구내염·병원 신호",
     summary:
