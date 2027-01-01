@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "choking-swallowing",
+    title: "사레 들리는 이유와 예방법 | 물 사레·노인 삼킴 신호",
+    summary:
+      "사레 들리는 이유(기도로 잘못 넘어감)와 나이 들수록 잦아지는 이유, 주의 신호와 턱 당기기 등 예방 습관, 병원 신호를 근거 위주로 정리했습니다.",
+    category: "info",
+    date: "2027-01-01",
+    url: "/posts/choking-swallowing.html",
+    image: "/img/choking-swallowing-1.jpg",
+  },
+  {
     id: "greek-yogurt-benefits",
     title: "그릭요거트 효능과 영양·일반 요거트 차이 | 단백질·유산균",
     summary:
