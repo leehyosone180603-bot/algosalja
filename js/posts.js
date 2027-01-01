@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "black-sesame-benefits",
+    title: "흑임자 효능과 영양·먹는 법 | 검은깨 불포화지방·칼슘",
+    summary:
+      "흑임자(검은깨) 효능과 영양, 볶아 갈아 먹는 법과 보관, 열량·칼슘 등 주의점까지 과장 없이 근거 위주로 정리했습니다.",
+    category: "food",
+    date: "2027-01-01",
+    url: "/posts/black-sesame-benefits.html",
+    image: "/img/black-sesame-benefits-1.jpg",
+  },
+  {
     id: "cold-intolerance",
     title: "추위 많이 타는 이유와 관리법 | 갑상선·빈혈·근육량",
     summary:
