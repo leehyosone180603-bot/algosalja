@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "quit-smoking-withdrawal",
+    title: "금연 금단증상 종류와 기간·완화법 | 초기 1~2주",
+    summary:
+      "금연 금단증상의 종류와 시기(초기 1~2주), 갈망 넘기기·보조 요법 등 완화법과 금연클리닉 등 공공 지원을 근거 위주로 정리했습니다.",
+    category: "info",
+    date: "2027-01-01",
+    url: "/posts/quit-smoking-withdrawal.html",
+    image: "/img/quit-smoking-withdrawal-1.jpg",
+  },
+  {
     id: "black-sesame-benefits",
     title: "흑임자 효능과 영양·먹는 법 | 검은깨 불포화지방·칼슘",
     summary:
