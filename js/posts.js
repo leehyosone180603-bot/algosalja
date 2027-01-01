@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "greek-yogurt-benefits",
+    title: "그릭요거트 효능과 영양·일반 요거트 차이 | 단백질·유산균",
+    summary:
+      "그릭요거트 효능과 영양, 일반 요거트와의 차이(단백질·칼슘), 먹는 법·고르는 법과 당류 주의점을 근거 위주로 정리했습니다.",
+    category: "food",
+    date: "2027-01-01",
+    url: "/posts/greek-yogurt-benefits.html",
+    image: "/img/greek-yogurt-benefits-1.jpg",
+  },
+  {
     id: "quit-smoking-withdrawal",
     title: "금연 금단증상 종류와 기간·완화법 | 초기 1~2주",
     summary:
