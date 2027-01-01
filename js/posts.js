@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "cold-intolerance",
+    title: "추위 많이 타는 이유와 관리법 | 갑상선·빈혈·근육량",
+    summary:
+      "추위를 많이 타는 이유(갑상선·빈혈·근육량·혈액순환)와 동반 신호, 보온·근력·식사 등 집에서 하는 관리법과 병원 신호를 근거 위주로 정리했습니다.",
+    category: "info",
+    date: "2027-01-01",
+    url: "/posts/cold-intolerance.html",
+    image: "/img/cold-intolerance-1.jpg",
+  },
+  {
     id: "tteokguk-calories",
     title: "떡국 칼로리와 영양·건강하게 먹는 법 | 나트륨·떡 양",
     summary:
