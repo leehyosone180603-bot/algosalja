@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "lotto-645-1257",
+    title: "로또 1257회 당첨번호 (3·6·15·25·35·42 보너스 21)",
+    summary:
+      "2027년 1월 2일 추첨 로또 6/45 제1257회 당첨번호(3·6·15·25·35·42, 보너스 21)와 등수별 당첨 기준, 다음 회차 일정을 정리했습니다.",
+    category: "lottery",
+    date: "2027-01-02",
+    url: "/posts/lotto-645-1257.html",
+    image: "/img/lotto-645-1257-1.jpg",
+  },
+  {
     id: "spanish-mackerel-benefits",
     title: "삼치 효능과 영양·먹는 법 | 겨울 제철 등푸른 생선",
     summary:
