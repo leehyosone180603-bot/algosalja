@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "megamillions-2027-01-01",
+    title: "메가밀리언 당첨번호 (2027-01-01 추첨, 잭팟 약 $1.1억)",
+    summary:
+      "미국 메가밀리언 2027년 1월 1일 추첨 당첨번호(흰공 15·17·21·41·69, 메가볼 4)와 잭팟 약 1.1억 달러, 다음 추첨(1월 5일) 일정을 정리했습니다.",
+    category: "lottery",
+    date: "2027-01-02",
+    url: "/posts/megamillions-2027-01-01.html",
+    image: "/img/megamillions-2027-01-01-1.jpg",
+  },
+  {
     id: "tuna-benefits",
     title: "참치 효능과 영양·먹는 법 | 고단백·수은 주의",
     summary:
