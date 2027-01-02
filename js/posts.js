@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "tuna-benefits",
+    title: "참치 효능과 영양·먹는 법 | 고단백·수은 주의",
+    summary:
+      "참치 효능과 영양(고단백·오메가3), 수은·나트륨 주의점, 기름 빼기·뚜껑 미리 열기 등 참치캔 먹는 법과 고르는 법을 근거 위주로 정리했습니다.",
+    category: "food",
+    date: "2027-01-02",
+    url: "/posts/tuna-benefits.html",
+    image: "/img/tuna-benefits-1.jpg",
+  },
+  {
     id: "choking-swallowing",
     title: "사레 들리는 이유와 예방법 | 물 사레·노인 삼킴 신호",
     summary:
