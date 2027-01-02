@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "stair-climbing-benefits",
+    title: "계단 오르기 효과와 올바른 방법 | 무릎 주의·칼로리",
+    summary:
+      "계단 오르기 효과(하체 근력·심폐·칼로리)와 올바른 방법·자세, 내려올 때 무릎 부담을 줄이는 법, 주의해야 할 사람을 근거 위주로 정리했습니다.",
+    category: "info",
+    date: "2027-01-02",
+    url: "/posts/stair-climbing-benefits.html",
+    image: "/img/stair-climbing-benefits-1.jpg",
+  },
+  {
     id: "megamillions-2027-01-01",
     title: "메가밀리언 당첨번호 (2027-01-01 추첨, 잭팟 약 $1.1억)",
     summary:
