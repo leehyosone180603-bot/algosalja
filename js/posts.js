@@ -41,6 +41,16 @@ const NAV_ORDER = ["food", "info", "lottery", "exercise", "diet", "disease", "li
  */
 const POSTS = [
   {
+    id: "spanish-mackerel-benefits",
+    title: "삼치 효능과 영양·먹는 법 | 겨울 제철 등푸른 생선",
+    summary:
+      "삼치 효능과 영양(오메가3·단백질), 가을·겨울 제철과 고등어와 차이, 비린내 줄여 맛있게 굽는 법, 신선도·보관 주의점을 근거 위주로 정리했습니다.",
+    category: "food",
+    date: "2027-01-02",
+    url: "/posts/spanish-mackerel-benefits.html",
+    image: "/img/spanish-mackerel-benefits-1.jpg",
+  },
+  {
     id: "stair-climbing-benefits",
     title: "계단 오르기 효과와 올바른 방법 | 무릎 주의·칼로리",
     summary:
